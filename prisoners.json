@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795878392,
- "generated_iso": "2026-11-28T23:06:32+08:00",
+ "generated_at": 1795880190,
+ "generated_iso": "2026-11-28T23:36:30+08:00",
  "demo": false,
- "count": 184,
+ "count": 183,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "asked",
-   "days": 28,
-   "lifetime": false,
-   "start": 1793460678,
-   "end": 1795879878,
-   "start_iso": "2026-10-31T23:31:18+08:00",
-   "end_iso": "2026-11-28T23:31:18+08:00",
-   "reason": "",
-   "title": "[公告] asked 暫行板規 你高興就好",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793460678.A.E32.html",
-   "aid": "M.1793460678.A.E32",
-   "source": "llm"
-  },
   {
    "user": "jackie0414",
    "days": 56,
@@ -2585,6 +2571,16 @@
   }
  ],
  "released": [
+  {
+   "user": "asked",
+   "days": 28,
+   "released_at": 1795879878,
+   "released_iso": "2026-11-28T23:31:18+08:00",
+   "reason": "",
+   "title": "[公告] asked 暫行板規 你高興就好",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793460678.A.E32.html",
+   "aid": "M.1793460678.A.E32"
+  },
   {
    "user": "THE7088",
    "days": 7,
