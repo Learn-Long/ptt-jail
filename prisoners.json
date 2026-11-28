@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795882056,
- "generated_iso": "2026-11-29T00:07:36+08:00",
+ "generated_at": 1795883811,
+ "generated_iso": "2026-11-29T00:36:51+08:00",
  "demo": false,
- "count": 191,
+ "count": 190,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "jackie0414",
-   "days": 56,
-   "lifetime": false,
-   "start": 1791045217,
-   "end": 1795883617,
-   "start_iso": "2026-10-04T00:33:37+08:00",
-   "end_iso": "2026-11-29T00:33:37+08:00",
-   "reason": "2-9",
-   "title": "[公告] jackie0414 2-9 有熊粉就有X粉",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791045217.A.89A.html",
-   "aid": "M.1791045217.A.89A",
-   "source": "llm"
-  },
   {
    "user": "wirewool",
    "days": 7,
@@ -2683,6 +2669,16 @@
   }
  ],
  "released": [
+  {
+   "user": "jackie0414",
+   "days": 56,
+   "released_at": 1795883617,
+   "released_iso": "2026-11-29T00:33:37+08:00",
+   "reason": "2-9",
+   "title": "[公告] jackie0414 2-9 有熊粉就有X粉",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791045217.A.89A.html",
+   "aid": "M.1791045217.A.89A"
+  },
   {
    "user": "asked",
    "days": 28,
