@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795966665,
- "generated_iso": "2026-11-29T23:37:45+08:00",
+ "generated_at": 1795968419,
+ "generated_iso": "2026-11-30T00:06:59+08:00",
  "demo": false,
- "count": 190,
+ "count": 189,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "noesy1123",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794757877,
-   "end": 1795967477,
-   "start_iso": "2026-11-15T23:51:17+08:00",
-   "end_iso": "2026-11-29T23:51:17+08:00",
-   "reason": "2-1 2-2",
-   "title": "[公告] noesy1123 2-1 2-2 門票飛了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794757877.A.B49.html",
-   "aid": "M.1794757877.A.B49",
-   "source": "llm"
-  },
   {
    "user": "ymx3xc",
    "days": 14,
@@ -2669,6 +2655,16 @@
   }
  ],
  "released": [
+  {
+   "user": "noesy1123",
+   "days": 14,
+   "released_at": 1795967477,
+   "released_iso": "2026-11-29T23:51:17+08:00",
+   "reason": "2-1 2-2",
+   "title": "[公告] noesy1123 2-1 2-2 門票飛了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794757877.A.B49.html",
+   "aid": "M.1794757877.A.B49"
+  },
   {
    "user": "zmes50811",
    "days": 14,
