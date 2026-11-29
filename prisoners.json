@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795968419,
- "generated_iso": "2026-11-30T00:06:59+08:00",
+ "generated_at": 1795970247,
+ "generated_iso": "2026-11-30T00:37:27+08:00",
  "demo": false,
- "count": 189,
+ "count": 194,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "ymx3xc",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794759275,
-   "end": 1795968875,
-   "start_iso": "2026-11-16T00:14:35+08:00",
-   "end_iso": "2026-11-30T00:14:35+08:00",
-   "reason": "",
-   "title": "[公告] ymx3xc 暫行板規 XDDDDDDDDDDD",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794759275.A.91E.html",
-   "aid": "M.1794759275.A.91E",
-   "source": "llm"
-  },
-  {
-   "user": "nono168",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794759595,
-   "end": 1795969195,
-   "start_iso": "2026-11-16T00:19:55+08:00",
-   "end_iso": "2026-11-30T00:19:55+08:00",
-   "reason": "",
-   "title": "[公告] nono168 暫行板規 嗚嗚嗚回八卦看開票",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794759595.A.973.html",
-   "aid": "M.1794759595.A.973",
-   "source": "llm"
-  },
   {
    "user": "seguignol",
    "days": 7,
@@ -1324,6 +1296,34 @@
    "source": "llm"
   },
   {
+   "user": "Vansace",
+   "days": 14,
+   "lifetime": false,
+   "start": 1795961450,
+   "end": 1797171050,
+   "start_iso": "2026-11-29T22:10:50+08:00",
+   "end_iso": "2026-12-13T22:10:50+08:00",
+   "reason": "",
+   "title": "[公告] Vansace 暫行板規 0 0 0 0 0",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961450.A.C00.html",
+   "aid": "M.1795961450.A.C00",
+   "source": "llm"
+  },
+  {
+   "user": "goodday362",
+   "days": 14,
+   "lifetime": false,
+   "start": 1795961807,
+   "end": 1797171407,
+   "start_iso": "2026-11-29T22:16:47+08:00",
+   "end_iso": "2026-12-13T22:16:47+08:00",
+   "reason": "",
+   "title": "[公告] goodday362 暫行板規 沒有22:0差評",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961807.A.BB2.html",
+   "aid": "M.1795961807.A.BB2",
+   "source": "llm"
+  },
+  {
    "user": "GY999",
    "days": 56,
    "lifetime": false,
@@ -1674,6 +1674,48 @@
    "source": "llm"
   },
   {
+   "user": "danny2451",
+   "days": 28,
+   "lifetime": false,
+   "start": 1795961101,
+   "end": 1798380301,
+   "start_iso": "2026-11-29T22:05:01+08:00",
+   "end_iso": "2026-12-27T22:05:01+08:00",
+   "reason": "",
+   "title": "[公告] danny2451 暫行板規 無法溝通",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961101.A.557.html",
+   "aid": "M.1795961101.A.557",
+   "source": "llm"
+  },
+  {
+   "user": "jansan",
+   "days": 28,
+   "lifetime": false,
+   "start": 1795961654,
+   "end": 1798380854,
+   "start_iso": "2026-11-29T22:14:14+08:00",
+   "end_iso": "2026-12-27T22:14:14+08:00",
+   "reason": "",
+   "title": "[公告] jansan 暫行板規 洗文開心",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961654.A.ED3.html",
+   "aid": "M.1795961654.A.ED3",
+   "source": "llm"
+  },
+  {
+   "user": "bluenan",
+   "days": 28,
+   "lifetime": false,
+   "start": 1795961999,
+   "end": 1798381199,
+   "start_iso": "2026-11-29T22:19:59+08:00",
+   "end_iso": "2026-12-27T22:19:59+08:00",
+   "reason": "",
+   "title": "[公告] bluenan 暫行板規 激動了!!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961999.A.93C.html",
+   "aid": "M.1795961999.A.93C",
+   "source": "llm"
+  },
+  {
    "user": "beoneg",
    "days": 42,
    "lifetime": false,
@@ -1699,6 +1741,20 @@
    "title": "[公告] Metuzi 3-1 3-2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792751622.A.8B1.html",
    "aid": "M.1792751622.A.8B1",
+   "source": "llm"
+  },
+  {
+   "user": "kaminari22tw",
+   "days": 35,
+   "lifetime": false,
+   "start": 1795964695,
+   "end": 1798988695,
+   "start_iso": "2026-11-29T23:04:55+08:00",
+   "end_iso": "2027-01-03T23:04:55+08:00",
+   "reason": "2-1",
+   "title": "[公告] kaminari22tw 2-1 沒來源是水桶的套路",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795964695.A.6AA.html",
+   "aid": "M.1795964695.A.6AA",
    "source": "llm"
   },
   {
@@ -1814,20 +1870,6 @@
    "source": "llm"
   },
   {
-   "user": "August2006",
-   "days": 56,
-   "lifetime": false,
-   "start": 1795699352,
-   "end": 1800537752,
-   "start_iso": "2026-11-26T21:22:32+08:00",
-   "end_iso": "2027-01-21T21:22:32+08:00",
-   "reason": "2-2",
-   "title": "[公告] August2006 2-2 到底如何當上板主的?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795699352.A.E3B.html",
-   "aid": "M.1795699352.A.E3B",
-   "source": "llm"
-  },
-  {
    "user": "haroldliu",
    "days": 70,
    "lifetime": false,
@@ -1839,6 +1881,20 @@
    "title": "[公告] haroldliu 暫行板規 4組 ...............",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794705989.A.1A4.html",
    "aid": "M.1794705989.A.1A4",
+   "source": "llm"
+  },
+  {
+   "user": "August2006",
+   "days": 56,
+   "lifetime": false,
+   "start": 1795961194,
+   "end": 1800799594,
+   "start_iso": "2026-11-29T22:06:34+08:00",
+   "end_iso": "2027-01-24T22:06:34+08:00",
+   "reason": "2-7",
+   "title": "[公告] August2006 2-7",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961194.A.E96.html",
+   "aid": "M.1795961194.A.E96",
    "source": "llm"
   },
   {
@@ -1951,6 +2007,20 @@
    "title": "[公告] cheng399 暫行板規 6組 要洗多少?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795657854.A.264.html",
    "aid": "M.1795657854.A.264",
+   "source": "llm"
+  },
+  {
+   "user": "Sky77777777",
+   "days": 90,
+   "lifetime": false,
+   "start": 1795962129,
+   "end": 1803738129,
+   "start_iso": "2026-11-29T22:22:09+08:00",
+   "end_iso": "2027-02-27T22:22:09+08:00",
+   "reason": "4-2",
+   "title": "[公告] Sky77777777 4-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795962129.A.942.html",
+   "aid": "M.1795962129.A.942",
    "source": "llm"
   },
   {
@@ -2656,6 +2726,26 @@
  ],
  "released": [
   {
+   "user": "nono168",
+   "days": 14,
+   "released_at": 1795969195,
+   "released_iso": "2026-11-30T00:19:55+08:00",
+   "reason": "",
+   "title": "[公告] nono168 暫行板規 嗚嗚嗚回八卦看開票",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794759595.A.973.html",
+   "aid": "M.1794759595.A.973"
+  },
+  {
+   "user": "ymx3xc",
+   "days": 14,
+   "released_at": 1795968875,
+   "released_iso": "2026-11-30T00:14:35+08:00",
+   "reason": "",
+   "title": "[公告] ymx3xc 暫行板規 XDDDDDDDDDDD",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794759275.A.91E.html",
+   "aid": "M.1794759275.A.91E"
+  },
+  {
    "user": "noesy1123",
    "days": 14,
    "released_at": 1795967477,
@@ -2784,16 +2874,6 @@
    "title": "[公告] penguin7788 2-5-l",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795267712.A.726.html",
    "aid": "M.1795267712.A.726"
-  },
-  {
-   "user": "kaminari22tw",
-   "days": 28,
-   "released_at": 1795858806,
-   "released_iso": "2026-11-28T17:40:06+08:00",
-   "reason": "2-5-d 2-2",
-   "title": "[公告] kaminari22tw 2-5-d 2-2 剛好開票晚!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793439606.A.F45.html",
-   "aid": "M.1793439606.A.F45"
   },
   {
    "user": "DarkKnight",
