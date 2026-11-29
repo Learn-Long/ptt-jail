@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795957672,
- "generated_iso": "2026-11-29T21:07:52+08:00",
+ "generated_at": 1795959425,
+ "generated_iso": "2026-11-29T21:37:05+08:00",
  "demo": false,
- "count": 194,
+ "count": 192,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "wishloveet",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795353745,
-   "end": 1795958545,
-   "start_iso": "2026-11-22T21:22:25+08:00",
-   "end_iso": "2026-11-29T21:22:25+08:00",
-   "reason": "2-2",
-   "title": "[公告] wishloveet 2-2 才上來下去",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795353745.A.D5D.html",
-   "aid": "M.1795353745.A.D5D",
-   "source": "llm"
-  },
-  {
-   "user": "tanted",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795354420,
-   "end": 1795959220,
-   "start_iso": "2026-11-22T21:33:40+08:00",
-   "end_iso": "2026-11-29T21:33:40+08:00",
-   "reason": "2-2",
-   "title": "[公告] tanted 2-2 在八卦好好待著!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795354420.A.831.html",
-   "aid": "M.1795354420.A.831",
-   "source": "llm"
-  },
   {
    "user": "sz2006",
    "days": 7,
@@ -2726,6 +2698,26 @@
  ],
  "released": [
   {
+   "user": "tanted",
+   "days": 7,
+   "released_at": 1795959220,
+   "released_iso": "2026-11-29T21:33:40+08:00",
+   "reason": "2-2",
+   "title": "[公告] tanted 2-2 在八卦好好待著!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795354420.A.831.html",
+   "aid": "M.1795354420.A.831"
+  },
+  {
+   "user": "wishloveet",
+   "days": 7,
+   "released_at": 1795958545,
+   "released_iso": "2026-11-29T21:22:25+08:00",
+   "reason": "2-2",
+   "title": "[公告] wishloveet 2-2 才上來下去",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795353745.A.D5D.html",
+   "aid": "M.1795353745.A.D5D"
+  },
+  {
    "user": "arkman",
    "days": 14,
    "released_at": 1795917208,
@@ -2874,16 +2866,6 @@
    "title": "[公告] wer11 2-1 刪刪哥刪到水桶",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793347404.A.6F0.html",
    "aid": "M.1793347404.A.6F0"
-  },
-  {
-   "user": "h5t6566556",
-   "days": 14,
-   "released_at": 1795699159,
-   "released_iso": "2026-11-26T21:19:19+08:00",
-   "reason": "",
-   "title": "[公告] h5t6566556 暫行板規 PG快來看PG黑水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794489559.A.D7C.html",
-   "aid": "M.1794489559.A.D7C"
   }
  ]
 }
