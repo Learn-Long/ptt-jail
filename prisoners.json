@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795945020,
- "generated_iso": "2026-11-29T17:37:00+08:00",
+ "generated_at": 1795946831,
+ "generated_iso": "2026-11-29T18:07:11+08:00",
  "demo": false,
- "count": 193,
+ "count": 194,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -901,6 +901,20 @@
    "title": "[公告] joyfound 2-9 我也幫你對答案:水桶",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795925537.A.5EC.html",
    "aid": "M.1795925537.A.5EC",
+   "source": "llm"
+  },
+  {
+   "user": "luchgin",
+   "days": 7,
+   "lifetime": false,
+   "start": 1795944373,
+   "end": 1796549173,
+   "start_iso": "2026-11-29T17:26:13+08:00",
+   "end_iso": "2026-12-06T17:26:13+08:00",
+   "reason": "2-1",
+   "title": "[公告] luchgin 2-1 分類被誰吃了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795944373.A.C33.html",
+   "aid": "M.1795944373.A.C33",
    "source": "llm"
   },
   {
