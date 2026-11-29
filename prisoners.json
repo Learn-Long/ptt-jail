@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795961535,
- "generated_iso": "2026-11-29T22:12:15+08:00",
+ "generated_at": 1795963121,
+ "generated_iso": "2026-11-29T22:38:41+08:00",
  "demo": false,
- "count": 192,
+ "count": 190,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "sz2006",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795357215,
-   "end": 1795962015,
-   "start_iso": "2026-11-22T22:20:15+08:00",
-   "end_iso": "2026-11-29T22:20:15+08:00",
-   "reason": "2-2",
-   "title": "[公告] sz2006 2-2 失去門票了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795357215.A.ACB.html",
-   "aid": "M.1795357215.A.ACB",
-   "source": "llm"
-  },
-  {
-   "user": "zmes50811",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794752527,
-   "end": 1795962127,
-   "start_iso": "2026-11-15T22:22:07+08:00",
-   "end_iso": "2026-11-29T22:22:07+08:00",
-   "reason": "1-6",
-   "title": "[公告] ban8566 vbn45660518 1-6",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794752527.A.88F.html",
-   "aid": "M.1794752527.A.88F",
-   "source": "llm"
-  },
   {
    "user": "noesy1123",
    "days": 14,
@@ -2697,6 +2669,26 @@
   }
  ],
  "released": [
+  {
+   "user": "zmes50811",
+   "days": 14,
+   "released_at": 1795962127,
+   "released_iso": "2026-11-29T22:22:07+08:00",
+   "reason": "1-6",
+   "title": "[公告] ban8566 vbn45660518 1-6",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794752527.A.88F.html",
+   "aid": "M.1794752527.A.88F"
+  },
+  {
+   "user": "sz2006",
+   "days": 7,
+   "released_at": 1795962015,
+   "released_iso": "2026-11-29T22:20:15+08:00",
+   "reason": "2-2",
+   "title": "[公告] sz2006 2-2 失去門票了!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795357215.A.ACB.html",
+   "aid": "M.1795357215.A.ACB"
+  },
   {
    "user": "tanted",
    "days": 7,
