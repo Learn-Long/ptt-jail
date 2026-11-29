@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1795932420,
- "generated_iso": "2026-11-29T14:07:00+08:00",
+ "generated_at": 1795934225,
+ "generated_iso": "2026-11-29T14:37:05+08:00",
  "demo": false,
  "count": 193,
  "lifers": 5,
@@ -2880,16 +2880,6 @@
    "title": "[公告] youjunjer 2-1 水桶裡可以打X",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795086486.A.584.html",
    "aid": "M.1795086486.A.584"
-  },
-  {
-   "user": "lulu1305174",
-   "days": 7,
-   "released_at": 1795673349,
-   "released_iso": "2026-11-26T14:09:09+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] lulu1305174 2-5-d 水桶宮不會倒戈",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795068549.A.FAD.html",
-   "aid": "M.1795068549.A.FAD"
   }
  ]
 }
