@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796024219,
- "generated_iso": "2026-11-30T15:36:59+08:00",
+ "generated_at": 1796026023,
+ "generated_iso": "2026-11-30T16:07:03+08:00",
  "demo": false,
- "count": 198,
+ "count": 197,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "invlaw",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794815846,
-   "end": 1796025446,
-   "start_iso": "2026-11-16T15:57:26+08:00",
-   "end_iso": "2026-11-30T15:57:26+08:00",
-   "reason": "2-2",
-   "title": "[公告] invlaw 2-2 搶快沒用",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794815846.A.A20.html",
-   "aid": "M.1794815846.A.A20",
-   "source": "llm"
-  },
   {
    "user": "fhjqwefs",
    "days": 36,
@@ -2782,6 +2768,16 @@
  ],
  "released": [
   {
+   "user": "invlaw",
+   "days": 14,
+   "released_at": 1796025446,
+   "released_iso": "2026-11-30T15:57:26+08:00",
+   "reason": "2-2",
+   "title": "[公告] invlaw 2-2 搶快沒用",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794815846.A.A20.html",
+   "aid": "M.1794815846.A.A20"
+  },
+  {
    "user": "Tsuzichen",
    "days": 7,
    "released_at": 1796009829,
@@ -3000,16 +2996,6 @@
    "title": "[公告] XXXXGAY 2-2 2-5-d 貓貓14天",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794559132.A.479.html",
    "aid": "M.1794559132.A.479"
-  },
-  {
-   "user": "wer11",
-   "days": 28,
-   "released_at": 1795766604,
-   "released_iso": "2026-11-27T16:03:24+08:00",
-   "reason": "2-1",
-   "title": "[公告] wer11 2-1 刪刪哥刪到水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793347404.A.6F0.html",
-   "aid": "M.1793347404.A.6F0"
   }
  ]
 }
