@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796008046,
- "generated_iso": "2026-11-30T11:07:26+08:00",
+ "generated_at": 1796009842,
+ "generated_iso": "2026-11-30T11:37:22+08:00",
  "demo": false,
- "count": 199,
+ "count": 198,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Tsuzichen",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795405029,
-   "end": 1796009829,
-   "start_iso": "2026-11-23T11:37:09+08:00",
-   "end_iso": "2026-11-30T11:37:09+08:00",
-   "reason": "2-2",
-   "title": "[公告] Tsuzichen 2-2 會絕食到投票日嗎?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795405029.A.166.html",
-   "aid": "M.1795405029.A.166",
-   "source": "llm"
-  },
   {
    "user": "invlaw",
    "days": 14,
@@ -2795,6 +2781,16 @@
   }
  ],
  "released": [
+  {
+   "user": "Tsuzichen",
+   "days": 7,
+   "released_at": 1796009829,
+   "released_iso": "2026-11-30T11:37:09+08:00",
+   "reason": "2-2",
+   "title": "[公告] Tsuzichen 2-2 會絕食到投票日嗎?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795405029.A.166.html",
+   "aid": "M.1795405029.A.166"
+  },
   {
    "user": "seguignol",
    "days": 7,
