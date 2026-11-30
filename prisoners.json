@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796026023,
- "generated_iso": "2026-11-30T16:07:03+08:00",
+ "generated_at": 1796027815,
+ "generated_iso": "2026-11-30T16:36:55+08:00",
  "demo": false,
- "count": 197,
+ "count": 196,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "fhjqwefs",
-   "days": 36,
-   "lifetime": false,
-   "start": 1792917116,
-   "end": 1796027516,
-   "start_iso": "2026-10-25T16:31:56+08:00",
-   "end_iso": "2026-11-30T16:31:56+08:00",
-   "reason": "3-1",
-   "title": "[公告] fhjqwefs 3-1 唉錯過趴替",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792917116.A.215.html",
-   "aid": "M.1792917116.A.215",
-   "source": "llm"
-  },
   {
    "user": "potabaw",
    "days": 7,
@@ -2767,6 +2753,16 @@
   }
  ],
  "released": [
+  {
+   "user": "fhjqwefs",
+   "days": 36,
+   "released_at": 1796027516,
+   "released_iso": "2026-11-30T16:31:56+08:00",
+   "reason": "3-1",
+   "title": "[公告] fhjqwefs 3-1 唉錯過趴替",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792917116.A.215.html",
+   "aid": "M.1792917116.A.215"
+  },
   {
    "user": "invlaw",
    "days": 14,
