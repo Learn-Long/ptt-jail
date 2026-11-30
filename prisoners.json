@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796004438,
- "generated_iso": "2026-11-30T10:07:18+08:00",
+ "generated_at": 1796006252,
+ "generated_iso": "2026-11-30T10:37:32+08:00",
  "demo": false,
- "count": 194,
+ "count": 199,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "seguignol",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795400940,
-   "end": 1796005740,
-   "start_iso": "2026-11-23T10:29:00+08:00",
-   "end_iso": "2026-11-30T10:29:00+08:00",
-   "reason": "2-1",
-   "title": "[公告] seguignol 2-1 絕食到底",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795400940.A.E8D.html",
-   "aid": "M.1795400940.A.E8D",
-   "source": "llm"
-  },
   {
    "user": "Tsuzichen",
    "days": 7,
@@ -862,6 +848,48 @@
    "source": "llm"
   },
   {
+   "user": "ysl0927",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796000327,
+   "end": 1796605127,
+   "start_iso": "2026-11-30T08:58:47+08:00",
+   "end_iso": "2026-12-07T08:58:47+08:00",
+   "reason": "2-2",
+   "title": "[公告] ysl0927 2-2 這樣要我們看什麼?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000327.A.E2D.html",
+   "aid": "M.1796000327.A.E2D",
+   "source": "llm"
+  },
+  {
+   "user": "Lpjer",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796000632,
+   "end": 1796605432,
+   "start_iso": "2026-11-30T09:03:52+08:00",
+   "end_iso": "2026-12-07T09:03:52+08:00",
+   "reason": "2-9",
+   "title": "[公告] Lpjer 2-9 可以收心了選舉過了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000632.A.1B9.html",
+   "aid": "M.1796000632.A.1B9",
+   "source": "llm"
+  },
+  {
+   "user": "a4855858",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796000829,
+   "end": 1796605629,
+   "start_iso": "2026-11-30T09:07:09+08:00",
+   "end_iso": "2026-12-07T09:07:09+08:00",
+   "reason": "2-9",
+   "title": "[公告] a4855858 2-9 可以在水桶裡加油!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000829.A.127.html",
+   "aid": "M.1796000829.A.127",
+   "source": "llm"
+  },
+  {
    "user": "MrTaxes",
    "days": 14,
    "lifetime": false,
@@ -1338,6 +1366,34 @@
    "source": "llm"
   },
   {
+   "user": "goodman1985",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796000480,
+   "end": 1797210080,
+   "start_iso": "2026-11-30T09:01:20+08:00",
+   "end_iso": "2026-12-14T09:01:20+08:00",
+   "reason": "2-1 2-2",
+   "title": "[公告] goodman1985 2-1 2-2 無字天書",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000480.A.1A5.html",
+   "aid": "M.1796000480.A.1A5",
+   "source": "llm"
+  },
+  {
+   "user": "fim",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796004591,
+   "end": 1797214191,
+   "start_iso": "2026-11-30T10:09:51+08:00",
+   "end_iso": "2026-12-14T10:09:51+08:00",
+   "reason": "",
+   "title": "[公告] fim 暫行板規 沈柏洋謝謝你",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796004591.A.6AB.html",
+   "aid": "M.1796004591.A.6AB",
+   "source": "llm"
+  },
+  {
    "user": "ban8566",
    "days": 28,
    "lifetime": false,
@@ -1713,6 +1769,20 @@
    "title": "[公告] bluenan 暫行板規 激動了!!!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961999.A.93C.html",
    "aid": "M.1795961999.A.93C",
+   "source": "llm"
+  },
+  {
+   "user": "iamstrong706",
+   "days": 28,
+   "lifetime": false,
+   "start": 1796004376,
+   "end": 1798423576,
+   "start_iso": "2026-11-30T10:06:16+08:00",
+   "end_iso": "2026-12-28T10:06:16+08:00",
+   "reason": "",
+   "title": "[公告] iamstrong706 暫行板規 2組 可以下去等2028了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796004376.A.AFF.html",
+   "aid": "M.1796004376.A.AFF",
    "source": "llm"
   },
   {
@@ -2725,6 +2795,16 @@
   }
  ],
  "released": [
+  {
+   "user": "seguignol",
+   "days": 7,
+   "released_at": 1796005740,
+   "released_iso": "2026-11-30T10:29:00+08:00",
+   "reason": "2-1",
+   "title": "[公告] seguignol 2-1 絕食到底",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795400940.A.E8D.html",
+   "aid": "M.1795400940.A.E8D"
+  },
   {
    "user": "nono168",
    "days": 14,
