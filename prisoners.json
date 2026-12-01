@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796140259,
- "generated_iso": "2026-12-01T23:50:59+08:00",
+ "generated_at": 1796143749,
+ "generated_iso": "2026-12-02T00:49:09+08:00",
  "demo": false,
- "count": 194,
+ "count": 197,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -918,6 +918,20 @@
    "source": "llm"
   },
   {
+   "user": "dd44611",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796141943,
+   "end": 1796746743,
+   "start_iso": "2026-12-02T00:19:03+08:00",
+   "end_iso": "2026-12-09T00:19:03+08:00",
+   "reason": "2-2",
+   "title": "[公告] dd44611 2-2 當然支持 水桶裡支持",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141943.A.8DA.html",
+   "aid": "M.1796141943.A.8DA",
+   "source": "llm"
+  },
+  {
    "user": "beaverz",
    "days": 14,
    "lifetime": false,
@@ -1363,6 +1377,34 @@
    "title": "[公告] lookers 暫行板規 2組 完了不能開趴",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918330.A.97E.html",
    "aid": "M.1794918330.A.97E",
+   "source": "llm"
+  },
+  {
+   "user": "myIDis7",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796141237,
+   "end": 1797350837,
+   "start_iso": "2026-12-02T00:07:17+08:00",
+   "end_iso": "2026-12-16T00:07:17+08:00",
+   "reason": "2-9",
+   "title": "[公告] myIDis7 2-9 選完放個假",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141237.A.CC3.html",
+   "aid": "M.1796141237.A.CC3",
+   "source": "llm"
+  },
+  {
+   "user": "omanorboyo",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796141685,
+   "end": 1797351285,
+   "start_iso": "2026-12-02T00:14:45+08:00",
+   "end_iso": "2026-12-16T00:14:45+08:00",
+   "reason": "2-2",
+   "title": "[公告] omanorboyo 2-2 選完還離不開沈伯洋",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141685.A.085.html",
+   "aid": "M.1796141685.A.085",
    "source": "llm"
   },
   {
@@ -2924,16 +2966,6 @@
    "title": "[公告] wirewool 2-2 一看就知道隔壁來的",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795310416.A.DEE.html",
    "aid": "M.1795310416.A.DEE"
-  },
-  {
-   "user": "jackie0414",
-   "days": 56,
-   "released_at": 1795883617,
-   "released_iso": "2026-11-29T00:33:37+08:00",
-   "reason": "2-9",
-   "title": "[公告] jackie0414 2-9 有熊粉就有X粉",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791045217.A.89A.html",
-   "aid": "M.1791045217.A.89A"
   }
  ]
 }
