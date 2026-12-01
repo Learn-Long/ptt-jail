@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796112293,
- "generated_iso": "2026-12-01T16:04:53+08:00",
+ "generated_at": 1796115591,
+ "generated_iso": "2026-12-01T16:59:51+08:00",
  "demo": false,
  "count": 198,
  "lifers": 5,
@@ -2980,16 +2980,6 @@
    "title": "[公告] penguin7788 2-5-l",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795267712.A.726.html",
    "aid": "M.1795267712.A.726"
-  },
-  {
-   "user": "DarkKnight",
-   "days": 7,
-   "released_at": 1795855757,
-   "released_iso": "2026-11-28T16:49:17+08:00",
-   "reason": "2-2",
-   "title": "[公告] DarkKnight 2-2 國昌體不可取",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795250957.A.F3F.html",
-   "aid": "M.1795250957.A.F3F"
   }
  ]
 }
