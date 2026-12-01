@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796138240,
- "generated_iso": "2026-12-01T23:17:20+08:00",
+ "generated_at": 1796140259,
+ "generated_iso": "2026-12-01T23:50:59+08:00",
  "demo": false,
  "count": 194,
  "lifers": 5,
@@ -2934,16 +2934,6 @@
    "title": "[公告] jackie0414 2-9 有熊粉就有X粉",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791045217.A.89A.html",
    "aid": "M.1791045217.A.89A"
-  },
-  {
-   "user": "asked",
-   "days": 28,
-   "released_at": 1795879878,
-   "released_iso": "2026-11-28T23:31:18+08:00",
-   "reason": "",
-   "title": "[公告] asked 暫行板規 你高興就好",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793460678.A.E32.html",
-   "aid": "M.1793460678.A.E32"
   }
  ]
 }
