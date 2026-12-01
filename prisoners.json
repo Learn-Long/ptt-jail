@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796089960,
- "generated_iso": "2026-12-01T09:52:40+08:00",
+ "generated_at": 1796092765,
+ "generated_iso": "2026-12-01T10:39:25+08:00",
  "demo": false,
- "count": 197,
+ "count": 198,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -957,6 +957,20 @@
    "title": "[公告] SAMON5566 暫行板規 慘，錯過party",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1790648143.A.E6E.html",
    "aid": "M.1790648143.A.E6E",
+   "source": "llm"
+  },
+  {
+   "user": "T800",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796091813,
+   "end": 1796696613,
+   "start_iso": "2026-12-01T10:23:33+08:00",
+   "end_iso": "2026-12-08T10:23:33+08:00",
+   "reason": "2-1",
+   "title": "[公告] T800 2-1 共匪還沒打就先進水桶",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796091813.A.842.html",
+   "aid": "M.1796091813.A.842",
    "source": "llm"
   },
   {
