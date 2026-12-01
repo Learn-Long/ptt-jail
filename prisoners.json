@@ -1,54 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796126989,
- "generated_iso": "2026-12-01T20:09:49+08:00",
+ "generated_at": 1796129874,
+ "generated_iso": "2026-12-01T20:57:54+08:00",
  "demo": false,
- "count": 198,
+ "count": 195,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "kissung",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794918527,
-   "end": 1796128127,
-   "start_iso": "2026-11-17T20:28:47+08:00",
-   "end_iso": "2026-12-01T20:28:47+08:00",
-   "reason": "",
-   "title": "[公告] kissung 暫行板規 提早放假",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918527.A.005.html",
-   "aid": "M.1794918527.A.005",
-   "source": "llm"
-  },
-  {
-   "user": "pippen456",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794918979,
-   "end": 1796128579,
-   "start_iso": "2026-11-17T20:36:19+08:00",
-   "end_iso": "2026-12-01T20:36:19+08:00",
-   "reason": "",
-   "title": "[公告] pippen456 暫行板規 辛苦了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918979.A.7DC.html",
-   "aid": "M.1794918979.A.7DC",
-   "source": "llm"
-  },
-  {
-   "user": "lookforyou",
-   "days": 14,
-   "lifetime": false,
-   "start": 1794919637,
-   "end": 1796129237,
-   "start_iso": "2026-11-17T20:47:17+08:00",
-   "end_iso": "2026-12-01T20:47:17+08:00",
-   "reason": "",
-   "title": "[公告] lookforyou 暫行板規 很重要講三次",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794919637.A.B4E.html",
-   "aid": "M.1794919637.A.B4E",
-   "source": "llm"
-  },
   {
    "user": "cheninher",
    "days": 21,
@@ -2781,6 +2739,36 @@
   }
  ],
  "released": [
+  {
+   "user": "lookforyou",
+   "days": 14,
+   "released_at": 1796129237,
+   "released_iso": "2026-12-01T20:47:17+08:00",
+   "reason": "",
+   "title": "[公告] lookforyou 暫行板規 很重要講三次",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794919637.A.B4E.html",
+   "aid": "M.1794919637.A.B4E"
+  },
+  {
+   "user": "pippen456",
+   "days": 14,
+   "released_at": 1796128579,
+   "released_iso": "2026-12-01T20:36:19+08:00",
+   "reason": "",
+   "title": "[公告] pippen456 暫行板規 辛苦了!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918979.A.7DC.html",
+   "aid": "M.1794918979.A.7DC"
+  },
+  {
+   "user": "kissung",
+   "days": 14,
+   "released_at": 1796128127,
+   "released_iso": "2026-12-01T20:28:47+08:00",
+   "reason": "",
+   "title": "[公告] kissung 暫行板規 提早放假",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918527.A.005.html",
+   "aid": "M.1794918527.A.005"
+  },
   {
    "user": "potabaw",
    "days": 7,
