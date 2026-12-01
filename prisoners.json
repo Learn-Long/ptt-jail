@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796134861,
- "generated_iso": "2026-12-01T22:21:01+08:00",
+ "generated_at": 1796138240,
+ "generated_iso": "2026-12-01T23:17:20+08:00",
  "demo": false,
- "count": 195,
+ "count": 194,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "cheninher",
-   "days": 21,
-   "lifetime": false,
-   "start": 1794320573,
-   "end": 1796134973,
-   "start_iso": "2026-11-10T22:22:53+08:00",
-   "end_iso": "2026-12-01T22:22:53+08:00",
-   "reason": "2-2",
-   "title": "[公告] cheninher 2-2 選後才能相見了 嗚嗚嗚",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794320573.A.DDA.html",
-   "aid": "M.1794320573.A.DDA",
-   "source": "llm"
-  },
   {
    "user": "akiranon",
    "days": 7,
@@ -2740,6 +2726,16 @@
  ],
  "released": [
   {
+   "user": "cheninher",
+   "days": 21,
+   "released_at": 1796134973,
+   "released_iso": "2026-12-01T22:22:53+08:00",
+   "reason": "2-2",
+   "title": "[公告] cheninher 2-2 選後才能相見了 嗚嗚嗚",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794320573.A.DDA.html",
+   "aid": "M.1794320573.A.DDA"
+  },
+  {
    "user": "lookforyou",
    "days": 14,
    "released_at": 1796129237,
@@ -2948,16 +2944,6 @@
    "title": "[公告] asked 暫行板規 你高興就好",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793460678.A.E32.html",
    "aid": "M.1793460678.A.E32"
-  },
-  {
-   "user": "THE7088",
-   "days": 7,
-   "released_at": 1795878392,
-   "released_iso": "2026-11-28T23:06:32+08:00",
-   "reason": "2-1",
-   "title": "[公告] THE7088 2-1 謝謝你的提醒 大家不要被詐",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795273592.A.A3F.html",
-   "aid": "M.1795273592.A.A3F"
   }
  ]
 }
