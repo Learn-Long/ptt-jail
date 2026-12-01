@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796129874,
- "generated_iso": "2026-12-01T20:57:54+08:00",
+ "generated_at": 1796131961,
+ "generated_iso": "2026-12-01T21:32:41+08:00",
  "demo": false,
  "count": 195,
  "lifers": 5,
@@ -2958,16 +2958,6 @@
    "title": "[公告] THE7088 2-1 謝謝你的提醒 大家不要被詐",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795273592.A.A3F.html",
    "aid": "M.1795273592.A.A3F"
-  },
-  {
-   "user": "penguin7788",
-   "days": 7,
-   "released_at": 1795872512,
-   "released_iso": "2026-11-28T21:28:32+08:00",
-   "reason": "2-5-l",
-   "title": "[公告] penguin7788 2-5-l",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795267712.A.726.html",
-   "aid": "M.1795267712.A.726"
   }
  ]
 }
