@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796226318,
- "generated_iso": "2026-12-02T23:45:18+08:00",
+ "generated_at": 1796229046,
+ "generated_iso": "2026-12-03T00:30:46+08:00",
  "demo": false,
- "count": 194,
+ "count": 192,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "ryannieh",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795622014,
-   "end": 1796226814,
-   "start_iso": "2026-11-25T23:53:34+08:00",
-   "end_iso": "2026-12-02T23:53:34+08:00",
-   "reason": "2-1",
-   "title": "[公告] ryannieh 2-1 市民之夜被取消了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795622014.A.7CE.html",
-   "aid": "M.1795622014.A.7CE",
-   "source": "llm"
-  },
-  {
-   "user": "dyanhansye",
-   "days": 60,
-   "lifetime": false,
-   "start": 1791044537,
-   "end": 1796228537,
-   "start_iso": "2026-10-04T00:22:17+08:00",
-   "end_iso": "2026-12-03T00:22:17+08:00",
-   "reason": "",
-   "title": "[公告] dyanhansye 暫行板規 5組 選後見",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791044537.A.9C8.html",
-   "aid": "M.1791044537.A.9C8",
-   "source": "llm"
-  },
   {
    "user": "UOIJK",
    "days": 28,
@@ -2726,6 +2698,26 @@
  ],
  "released": [
   {
+   "user": "dyanhansye",
+   "days": 60,
+   "released_at": 1796228537,
+   "released_iso": "2026-12-03T00:22:17+08:00",
+   "reason": "",
+   "title": "[公告] dyanhansye 暫行板規 5組 選後見",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791044537.A.9C8.html",
+   "aid": "M.1791044537.A.9C8"
+  },
+  {
+   "user": "ryannieh",
+   "days": 7,
+   "released_at": 1796226814,
+   "released_iso": "2026-12-02T23:53:34+08:00",
+   "reason": "2-1",
+   "title": "[公告] ryannieh 2-1 市民之夜被取消了!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795622014.A.7CE.html",
+   "aid": "M.1795622014.A.7CE"
+  },
+  {
    "user": "lalacoa",
    "days": 7,
    "released_at": 1796223440,
@@ -2864,36 +2856,6 @@
    "title": "[公告] seguignol 2-1 絕食到底",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795400940.A.E8D.html",
    "aid": "M.1795400940.A.E8D"
-  },
-  {
-   "user": "nono168",
-   "days": 14,
-   "released_at": 1795969195,
-   "released_iso": "2026-11-30T00:19:55+08:00",
-   "reason": "",
-   "title": "[公告] nono168 暫行板規 嗚嗚嗚回八卦看開票",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794759595.A.973.html",
-   "aid": "M.1794759595.A.973"
-  },
-  {
-   "user": "ymx3xc",
-   "days": 14,
-   "released_at": 1795968875,
-   "released_iso": "2026-11-30T00:14:35+08:00",
-   "reason": "",
-   "title": "[公告] ymx3xc 暫行板規 XDDDDDDDDDDD",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794759275.A.91E.html",
-   "aid": "M.1794759275.A.91E"
-  },
-  {
-   "user": "noesy1123",
-   "days": 14,
-   "released_at": 1795967477,
-   "released_iso": "2026-11-29T23:51:17+08:00",
-   "reason": "2-1 2-2",
-   "title": "[公告] noesy1123 2-1 2-2 門票飛了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794757877.A.B49.html",
-   "aid": "M.1794757877.A.B49"
   }
  ]
 }
