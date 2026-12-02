@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796172960,
- "generated_iso": "2026-12-02T08:56:00+08:00",
+ "generated_at": 1796175892,
+ "generated_iso": "2026-12-02T09:44:52+08:00",
  "demo": false,
  "count": 197,
  "lifers": 5,
@@ -2936,36 +2936,6 @@
    "title": "[公告] arkman 暫行板規 水桶吉不吉利?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794707608.A.E70.html",
    "aid": "M.1794707608.A.E70"
-  },
-  {
-   "user": "stuartfamily",
-   "days": 14,
-   "released_at": 1795916177,
-   "released_iso": "2026-11-29T09:36:17+08:00",
-   "reason": "",
-   "title": "[公告] stuartfamily 政黑暫行板規 門票-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794706577.A.F77.html",
-   "aid": "M.1794706577.A.F77"
-  },
-  {
-   "user": "tpkgo",
-   "days": 14,
-   "released_at": 1795915707,
-   "released_iso": "2026-11-29T09:28:27+08:00",
-   "reason": "",
-   "title": "[公告] tpkgo 暫行板規 門票-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794706107.A.CEC.html",
-   "aid": "M.1794706107.A.CEC"
-  },
-  {
-   "user": "wirewool",
-   "days": 7,
-   "released_at": 1795915216,
-   "released_iso": "2026-11-29T09:20:16+08:00",
-   "reason": "2-2",
-   "title": "[公告] wirewool 2-2 一看就知道隔壁來的",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795310416.A.DEE.html",
-   "aid": "M.1795310416.A.DEE"
   }
  ]
 }
