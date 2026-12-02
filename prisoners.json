@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796216862,
- "generated_iso": "2026-12-02T21:07:42+08:00",
+ "generated_at": 1796218966,
+ "generated_iso": "2026-12-02T21:42:46+08:00",
  "demo": false,
  "count": 194,
  "lifers": 5,
@@ -2894,26 +2894,6 @@
    "title": "[公告] sz2006 2-2 失去門票了!!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795357215.A.ACB.html",
    "aid": "M.1795357215.A.ACB"
-  },
-  {
-   "user": "tanted",
-   "days": 7,
-   "released_at": 1795959220,
-   "released_iso": "2026-11-29T21:33:40+08:00",
-   "reason": "2-2",
-   "title": "[公告] tanted 2-2 在八卦好好待著!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795354420.A.831.html",
-   "aid": "M.1795354420.A.831"
-  },
-  {
-   "user": "wishloveet",
-   "days": 7,
-   "released_at": 1795958545,
-   "released_iso": "2026-11-29T21:22:25+08:00",
-   "reason": "2-2",
-   "title": "[公告] wishloveet 2-2 才上來下去",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795353745.A.D5D.html",
-   "aid": "M.1795353745.A.D5D"
   }
  ]
 }
