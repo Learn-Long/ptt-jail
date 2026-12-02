@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796192129,
- "generated_iso": "2026-12-02T14:15:29+08:00",
+ "generated_at": 1796194242,
+ "generated_iso": "2026-12-02T14:50:42+08:00",
  "demo": false,
- "count": 195,
+ "count": 194,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "DONNY",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795588638,
-   "end": 1796193438,
-   "start_iso": "2026-11-25T14:37:18+08:00",
-   "end_iso": "2026-12-02T14:37:18+08:00",
-   "reason": "2-1",
-   "title": "[公告] DONNY 2-1 結果都是水桶拉",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588638.A.E6B.html",
-   "aid": "M.1795588638.A.E6B",
-   "source": "llm"
-  },
   {
    "user": "nimi2124",
    "days": 7,
@@ -2739,6 +2725,16 @@
   }
  ],
  "released": [
+  {
+   "user": "DONNY",
+   "days": 7,
+   "released_at": 1796193438,
+   "released_iso": "2026-12-02T14:37:18+08:00",
+   "reason": "2-1",
+   "title": "[公告] DONNY 2-1 結果都是水桶拉",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588638.A.E6B.html",
+   "aid": "M.1795588638.A.E6B"
+  },
   {
    "user": "HappyKH",
    "days": 35,
