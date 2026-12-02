@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796179303,
- "generated_iso": "2026-12-02T10:41:43+08:00",
+ "generated_at": 1796181459,
+ "generated_iso": "2026-12-02T11:17:39+08:00",
  "demo": false,
- "count": 196,
+ "count": 195,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "HappyKH",
-   "days": 35,
-   "lifetime": false,
-   "start": 1793155787,
-   "end": 1796179787,
-   "start_iso": "2026-10-28T10:49:47+08:00",
-   "end_iso": "2026-12-02T10:49:47+08:00",
-   "reason": "3-1",
-   "title": "[公告] HappyKH 3-1 出來票都開完了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793155787.A.7D6.html",
-   "aid": "M.1793155787.A.7D6",
-   "source": "llm"
-  },
   {
    "user": "DONNY",
    "days": 7,
@@ -2753,6 +2739,16 @@
   }
  ],
  "released": [
+  {
+   "user": "HappyKH",
+   "days": 35,
+   "released_at": 1796179787,
+   "released_iso": "2026-12-02T10:49:47+08:00",
+   "reason": "3-1",
+   "title": "[公告] HappyKH 3-1 出來票都開完了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793155787.A.7D6.html",
+   "aid": "M.1793155787.A.7D6"
+  },
   {
    "user": "akiranon",
    "days": 7,
