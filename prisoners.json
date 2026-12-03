@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796274999,
- "generated_iso": "2026-12-03T13:16:39+08:00",
+ "generated_at": 1796277764,
+ "generated_iso": "2026-12-03T14:02:44+08:00",
  "demo": false,
- "count": 187,
+ "count": 186,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Nick87061319",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795671771,
-   "end": 1796276571,
-   "start_iso": "2026-11-26T13:42:51+08:00",
-   "end_iso": "2026-12-03T13:42:51+08:00",
-   "reason": "2-2",
-   "title": "[公告] Nick87061319 2-2 他會說恭喜你水桶了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795671771.A.788.html",
-   "aid": "M.1795671771.A.788",
-   "source": "llm"
-  },
   {
    "user": "MarkZuck",
    "days": 7,
@@ -2627,6 +2613,16 @@
   }
  ],
  "released": [
+  {
+   "user": "Nick87061319",
+   "days": 7,
+   "released_at": 1796276571,
+   "released_iso": "2026-12-03T13:42:51+08:00",
+   "reason": "2-2",
+   "title": "[公告] Nick87061319 2-2 他會說恭喜你水桶了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795671771.A.788.html",
+   "aid": "M.1795671771.A.788"
+  },
   {
    "user": "mancuteboy",
    "days": 14,
