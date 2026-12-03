@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796269780,
- "generated_iso": "2026-12-03T11:49:40+08:00",
+ "generated_at": 1796273077,
+ "generated_iso": "2026-12-03T12:44:37+08:00",
  "demo": false,
- "count": 189,
+ "count": 188,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "LinuxKernel",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795667542,
-   "end": 1796272342,
-   "start_iso": "2026-11-26T12:32:22+08:00",
-   "end_iso": "2026-12-03T12:32:22+08:00",
-   "reason": "2-2",
-   "title": "[公告] LinuxKernel 2-2 有比我水桶快嗎",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795667542.A.333.html",
-   "aid": "M.1795667542.A.333",
-   "source": "llm"
-  },
   {
    "user": "mancuteboy",
    "days": 14,
@@ -2655,6 +2641,16 @@
   }
  ],
  "released": [
+  {
+   "user": "LinuxKernel",
+   "days": 7,
+   "released_at": 1796272342,
+   "released_iso": "2026-12-03T12:32:22+08:00",
+   "reason": "2-2",
+   "title": "[公告] LinuxKernel 2-2 有比我水桶快嗎",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795667542.A.333.html",
+   "aid": "M.1795667542.A.333"
+  },
   {
    "user": "cystal",
    "days": 14,
