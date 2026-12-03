@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796273077,
- "generated_iso": "2026-12-03T12:44:37+08:00",
+ "generated_at": 1796274999,
+ "generated_iso": "2026-12-03T13:16:39+08:00",
  "demo": false,
- "count": 188,
+ "count": 187,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "mancuteboy",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795064518,
-   "end": 1796274118,
-   "start_iso": "2026-11-19T13:01:58+08:00",
-   "end_iso": "2026-12-03T13:01:58+08:00",
-   "reason": "2-2",
-   "title": "[公告] mancuteboy 2-2 躺到進水桶也是贏",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795064518.A.94D.html",
-   "aid": "M.1795064518.A.94D",
-   "source": "llm"
-  },
   {
    "user": "Nick87061319",
    "days": 7,
@@ -2641,6 +2627,16 @@
   }
  ],
  "released": [
+  {
+   "user": "mancuteboy",
+   "days": 14,
+   "released_at": 1796274118,
+   "released_iso": "2026-12-03T13:01:58+08:00",
+   "reason": "2-2",
+   "title": "[公告] mancuteboy 2-2 躺到進水桶也是贏",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795064518.A.94D.html",
+   "aid": "M.1795064518.A.94D"
+  },
   {
    "user": "LinuxKernel",
    "days": 7,
