@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796300434,
- "generated_iso": "2026-12-03T20:20:34+08:00",
+ "generated_at": 1796302482,
+ "generated_iso": "2026-12-03T20:54:42+08:00",
  "demo": false,
  "count": 182,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "asdfgigi",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795697605,
-   "end": 1796302405,
-   "start_iso": "2026-11-26T20:53:25+08:00",
-   "end_iso": "2026-12-03T20:53:25+08:00",
-   "reason": "2-2",
-   "title": "[公告] asdfgigi 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795697605.A.048.html",
-   "aid": "M.1795697605.A.048",
-   "source": "llm"
-  },
   {
    "user": "tspnittaku",
    "days": 7,
@@ -1660,6 +1646,20 @@
    "source": "llm"
   },
   {
+   "user": "dct817",
+   "days": 42,
+   "lifetime": false,
+   "start": 1796299520,
+   "end": 1799928320,
+   "start_iso": "2026-12-03T20:05:20+08:00",
+   "end_iso": "2027-01-14T20:05:20+08:00",
+   "reason": "4-7",
+   "title": "[公告] dct817 4-7",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796299520.A.5E4.html",
+   "aid": "M.1796299520.A.5E4",
+   "source": "llm"
+  },
+  {
    "user": "shotholisi",
    "days": 56,
    "lifetime": false,
@@ -2557,6 +2557,16 @@
   }
  ],
  "released": [
+  {
+   "user": "asdfgigi",
+   "days": 7,
+   "released_at": 1796302405,
+   "released_iso": "2026-12-03T20:53:25+08:00",
+   "reason": "2-2",
+   "title": "[公告] asdfgigi 2-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795697605.A.048.html",
+   "aid": "M.1795697605.A.048"
+  },
   {
    "user": "icrose",
    "days": 21,
