@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796262586,
- "generated_iso": "2026-12-03T09:49:46+08:00",
+ "generated_at": 1796265340,
+ "generated_iso": "2026-12-03T10:35:40+08:00",
  "demo": false,
- "count": 193,
+ "count": 191,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "UOIJK",
-   "days": 28,
-   "lifetime": false,
-   "start": 1793843733,
-   "end": 1796262933,
-   "start_iso": "2026-11-05T09:55:33+08:00",
-   "end_iso": "2026-12-03T09:55:33+08:00",
-   "reason": "",
-   "title": "[公告] UOIJK 暫行板規 等選後歡迎再來",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793843733.A.409.html",
-   "aid": "M.1793843733.A.409",
-   "source": "llm"
-  },
-  {
-   "user": "siahlin",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795659783,
-   "end": 1796264583,
-   "start_iso": "2026-11-26T10:23:03+08:00",
-   "end_iso": "2026-12-03T10:23:03+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] siahlin 2-5-d",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795659783.A.58F.html",
-   "aid": "M.1795659783.A.58F",
-   "source": "llm"
-  },
   {
    "user": "lpsa",
    "days": 7,
@@ -2712,6 +2684,26 @@
  ],
  "released": [
   {
+   "user": "siahlin",
+   "days": 7,
+   "released_at": 1796264583,
+   "released_iso": "2026-12-03T10:23:03+08:00",
+   "reason": "2-5-d",
+   "title": "[公告] siahlin 2-5-d",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795659783.A.58F.html",
+   "aid": "M.1795659783.A.58F"
+  },
+  {
+   "user": "UOIJK",
+   "days": 28,
+   "released_at": 1796262933,
+   "released_iso": "2026-12-03T09:55:33+08:00",
+   "reason": "",
+   "title": "[公告] UOIJK 暫行板規 等選後歡迎再來",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793843733.A.409.html",
+   "aid": "M.1793843733.A.409"
+  },
+  {
    "user": "dyanhansye",
    "days": 60,
    "released_at": 1796228537,
@@ -2860,16 +2852,6 @@
    "title": "[公告] Tsuzichen 2-2 會絕食到投票日嗎?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795405029.A.166.html",
    "aid": "M.1795405029.A.166"
-  },
-  {
-   "user": "seguignol",
-   "days": 7,
-   "released_at": 1796005740,
-   "released_iso": "2026-11-30T10:29:00+08:00",
-   "reason": "2-1",
-   "title": "[公告] seguignol 2-1 絕食到底",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795400940.A.E8D.html",
-   "aid": "M.1795400940.A.E8D"
   }
  ]
 }
