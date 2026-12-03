@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796284324,
- "generated_iso": "2026-12-03T15:52:04+08:00",
+ "generated_at": 1796286094,
+ "generated_iso": "2026-12-03T16:21:34+08:00",
  "demo": false,
- "count": 186,
+ "count": 185,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "MarkZuck",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795679562,
-   "end": 1796284362,
-   "start_iso": "2026-11-26T15:52:42+08:00",
-   "end_iso": "2026-12-03T15:52:42+08:00",
-   "reason": "2-2",
-   "title": "[公告] MarkZuck 2-2 確實",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795679562.A.985.html",
-   "aid": "M.1795679562.A.985",
-   "source": "llm"
-  },
   {
    "user": "va1kyrie",
    "days": 7,
@@ -2614,6 +2600,16 @@
  ],
  "released": [
   {
+   "user": "MarkZuck",
+   "days": 7,
+   "released_at": 1796284362,
+   "released_iso": "2026-12-03T15:52:42+08:00",
+   "reason": "2-2",
+   "title": "[公告] MarkZuck 2-2 確實",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795679562.A.985.html",
+   "aid": "M.1795679562.A.985"
+  },
+  {
    "user": "Nick87061319",
    "days": 7,
    "released_at": 1796276571,
@@ -2812,16 +2808,6 @@
    "title": "[公告] fhjqwefs 3-1 唉錯過趴替",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792917116.A.215.html",
    "aid": "M.1792917116.A.215"
-  },
-  {
-   "user": "invlaw",
-   "days": 14,
-   "released_at": 1796025446,
-   "released_iso": "2026-11-30T15:57:26+08:00",
-   "reason": "2-2",
-   "title": "[公告] invlaw 2-2 搶快沒用",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794815846.A.A20.html",
-   "aid": "M.1794815846.A.A20"
   }
  ]
 }
