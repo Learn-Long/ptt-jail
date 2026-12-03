@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796317126,
- "generated_iso": "2026-12-04T00:58:46+08:00",
+ "generated_at": 1796319769,
+ "generated_iso": "2026-12-04T01:42:49+08:00",
  "demo": false,
- "count": 180,
+ "count": 183,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -764,6 +764,20 @@
    "source": "llm"
   },
   {
+   "user": "heavenlyken",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796311785,
+   "end": 1796916585,
+   "start_iso": "2026-12-03T23:29:45+08:00",
+   "end_iso": "2026-12-10T23:29:45+08:00",
+   "reason": "2-2",
+   "title": "[公告] heavenlyken 2-2 頂級遮陽傘喵喵喵",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311785.A.C19.html",
+   "aid": "M.1796311785.A.C19",
+   "source": "llm"
+  },
+  {
    "user": "ocwandu",
    "days": 14,
    "lifetime": false,
@@ -1212,6 +1226,20 @@
    "source": "llm"
   },
   {
+   "user": "G4321",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796310741,
+   "end": 1797520341,
+   "start_iso": "2026-12-03T23:12:21+08:00",
+   "end_iso": "2026-12-17T23:12:21+08:00",
+   "reason": "2-5-d",
+   "title": "[公告] G4321 2-5-d 村長好會告",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796310741.A.BA1.html",
+   "aid": "M.1796310741.A.BA1",
+   "source": "llm"
+  },
+  {
    "user": "piggybill",
    "days": 35,
    "lifetime": false,
@@ -1363,6 +1391,20 @@
    "title": "[公告] k1025hung 暫行板規 洗圖仔88",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663486.A.5B2.html",
    "aid": "M.1795663486.A.5B2",
+   "source": "llm"
+  },
+  {
+   "user": "supercilious",
+   "days": 21,
+   "lifetime": false,
+   "start": 1796311199,
+   "end": 1798125599,
+   "start_iso": "2026-12-03T23:19:59+08:00",
+   "end_iso": "2026-12-24T23:19:59+08:00",
+   "reason": "2-1 2-2",
+   "title": "[公告] supercilious 2-1 2-2 排斥視頻",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311199.A.57C.html",
+   "aid": "M.1796311199.A.57C",
    "source": "llm"
   },
   {
