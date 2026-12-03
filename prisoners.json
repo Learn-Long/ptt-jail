@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796258678,
- "generated_iso": "2026-12-03T08:44:38+08:00",
+ "generated_at": 1796260672,
+ "generated_iso": "2026-12-03T09:17:52+08:00",
  "demo": false,
- "count": 192,
+ "count": 193,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -873,6 +873,20 @@
    "title": "[公告] linx210145 2-2 2篇 笑你被水桶 選後見",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794409143.A.647.html",
    "aid": "M.1794409143.A.647",
+   "source": "llm"
+  },
+  {
+   "user": "fuxup",
+   "days": 7,
+   "lifetime": false,
+   "start": 1796259094,
+   "end": 1796863894,
+   "start_iso": "2026-12-03T08:51:34+08:00",
+   "end_iso": "2026-12-10T08:51:34+08:00",
+   "reason": "2-9",
+   "title": "[公告] fuxup 2-9 每日五篇",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796259094.A.106.html",
+   "aid": "M.1796259094.A.106",
    "source": "llm"
   },
   {
