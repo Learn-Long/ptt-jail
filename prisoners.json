@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796313523,
- "generated_iso": "2026-12-03T23:58:43+08:00",
+ "generated_at": 1796317126,
+ "generated_iso": "2026-12-04T00:58:46+08:00",
  "demo": false,
- "count": 181,
+ "count": 180,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "cogi",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795708991,
-   "end": 1796313791,
-   "start_iso": "2026-11-27T00:03:11+08:00",
-   "end_iso": "2026-12-04T00:03:11+08:00",
-   "reason": "1-1",
-   "title": "[公告] cogi 暫行板規 蔣完了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795708991.A.F24.html",
-   "aid": "M.1795708991.A.F24",
-   "source": "llm"
-  },
   {
    "user": "js1986",
    "days": 14,
@@ -2544,6 +2530,16 @@
  ],
  "released": [
   {
+   "user": "cogi",
+   "days": 7,
+   "released_at": 1796313791,
+   "released_iso": "2026-12-04T00:03:11+08:00",
+   "reason": "1-1",
+   "title": "[公告] cogi 暫行板規 蔣完了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795708991.A.F24.html",
+   "aid": "M.1795708991.A.F24"
+  },
+  {
    "user": "tspnittaku",
    "days": 7,
    "released_at": 1796312359,
@@ -2782,16 +2778,6 @@
    "title": "[公告] kissung 暫行板規 提早放假",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918527.A.005.html",
    "aid": "M.1794918527.A.005"
-  },
-  {
-   "user": "potabaw",
-   "days": 7,
-   "released_at": 1796054912,
-   "released_iso": "2026-12-01T00:08:32+08:00",
-   "reason": "2-2",
-   "title": "[公告] potabaw 2-2 高下立判 好 水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795450112.A.C95.html",
-   "aid": "M.1795450112.A.C95"
   }
  ]
 }
