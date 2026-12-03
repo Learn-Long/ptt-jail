@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796267204,
- "generated_iso": "2026-12-03T11:06:44+08:00",
+ "generated_at": 1796269780,
+ "generated_iso": "2026-12-03T11:49:40+08:00",
  "demo": false,
- "count": 190,
+ "count": 189,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "cystal",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795059240,
-   "end": 1796268840,
-   "start_iso": "2026-11-19T11:34:00+08:00",
-   "end_iso": "2026-12-03T11:34:00+08:00",
-   "reason": "",
-   "title": "[公告] cystal 暫行板規 討厭台灣 可以移民中國",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795059240.A.AE6.html",
-   "aid": "M.1795059240.A.AE6",
-   "source": "llm"
-  },
   {
    "user": "LinuxKernel",
    "days": 7,
@@ -2670,6 +2656,16 @@
  ],
  "released": [
   {
+   "user": "cystal",
+   "days": 14,
+   "released_at": 1796268840,
+   "released_iso": "2026-12-03T11:34:00+08:00",
+   "reason": "",
+   "title": "[公告] cystal 暫行板規 討厭台灣 可以移民中國",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795059240.A.AE6.html",
+   "aid": "M.1795059240.A.AE6"
+  },
+  {
    "user": "lpsa",
    "days": 7,
    "released_at": 1796265622,
@@ -2838,16 +2834,6 @@
    "title": "[公告] invlaw 2-2 搶快沒用",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794815846.A.A20.html",
    "aid": "M.1794815846.A.A20"
-  },
-  {
-   "user": "Tsuzichen",
-   "days": 7,
-   "released_at": 1796009829,
-   "released_iso": "2026-11-30T11:37:09+08:00",
-   "reason": "2-2",
-   "title": "[公告] Tsuzichen 2-2 會絕食到投票日嗎?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795405029.A.166.html",
-   "aid": "M.1795405029.A.166"
   }
  ]
 }
