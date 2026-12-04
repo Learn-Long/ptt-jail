@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796384484,
- "generated_iso": "2026-12-04T19:41:24+08:00",
+ "generated_at": 1796387965,
+ "generated_iso": "2026-12-04T20:39:25+08:00",
  "demo": false,
- "count": 178,
+ "count": 177,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "rainfruit",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795780123,
-   "end": 1796384923,
-   "start_iso": "2026-11-27T19:48:43+08:00",
-   "end_iso": "2026-12-04T19:48:43+08:00",
-   "reason": "2-2",
-   "title": "[公告] rainfruit 2-2 你也可以回家了 88",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780123.A.CB0.html",
-   "aid": "M.1795780123.A.CB0",
-   "source": "llm"
-  },
   {
    "user": "homeaki",
    "days": 14,
@@ -2502,6 +2488,16 @@
  ],
  "released": [
   {
+   "user": "rainfruit",
+   "days": 7,
+   "released_at": 1796384923,
+   "released_iso": "2026-12-04T19:48:43+08:00",
+   "reason": "2-2",
+   "title": "[公告] rainfruit 2-2 你也可以回家了 88",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780123.A.CB0.html",
+   "aid": "M.1795780123.A.CB0"
+  },
+  {
    "user": "zakijudelo",
    "days": 14,
    "released_at": 1796366609,
@@ -2780,26 +2776,6 @@
    "title": "[公告] lookforyou 暫行板規 很重要講三次",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794919637.A.B4E.html",
    "aid": "M.1794919637.A.B4E"
-  },
-  {
-   "user": "pippen456",
-   "days": 14,
-   "released_at": 1796128579,
-   "released_iso": "2026-12-01T20:36:19+08:00",
-   "reason": "",
-   "title": "[公告] pippen456 暫行板規 辛苦了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918979.A.7DC.html",
-   "aid": "M.1794918979.A.7DC"
-  },
-  {
-   "user": "kissung",
-   "days": 14,
-   "released_at": 1796128127,
-   "released_iso": "2026-12-01T20:28:47+08:00",
-   "reason": "",
-   "title": "[公告] kissung 暫行板規 提早放假",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918527.A.005.html",
-   "aid": "M.1794918527.A.005"
   }
  ]
 }
