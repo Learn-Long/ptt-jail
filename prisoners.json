@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796390726,
- "generated_iso": "2026-12-04T21:25:26+08:00",
+ "generated_at": 1796393199,
+ "generated_iso": "2026-12-04T22:06:39+08:00",
  "demo": false,
- "count": 177,
+ "count": 176,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "homeaki",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795181395,
-   "end": 1796390995,
-   "start_iso": "2026-11-20T21:29:55+08:00",
-   "end_iso": "2026-12-04T21:29:55+08:00",
-   "reason": "",
-   "title": "[公告] homeaki 暫行板規 普發兩萬=舉債風險",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795181395.A.898.html",
-   "aid": "M.1795181395.A.898",
-   "source": "llm"
-  },
   {
    "user": "qq950078",
    "days": 7,
@@ -2487,6 +2473,16 @@
   }
  ],
  "released": [
+  {
+   "user": "homeaki",
+   "days": 14,
+   "released_at": 1796390995,
+   "released_iso": "2026-12-04T21:29:55+08:00",
+   "reason": "",
+   "title": "[公告] homeaki 暫行板規 普發兩萬=舉債風險",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795181395.A.898.html",
+   "aid": "M.1795181395.A.898"
+  },
   {
    "user": "rainfruit",
    "days": 7,
