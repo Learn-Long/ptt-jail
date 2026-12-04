@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796365599,
- "generated_iso": "2026-12-04T14:26:39+08:00",
+ "generated_at": 1796368653,
+ "generated_iso": "2026-12-04T15:17:33+08:00",
  "demo": false,
- "count": 179,
+ "count": 178,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "zakijudelo",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795157009,
-   "end": 1796366609,
-   "start_iso": "2026-11-20T14:43:29+08:00",
-   "end_iso": "2026-12-04T14:43:29+08:00",
-   "reason": "",
-   "title": "[公告] zakijudelo 暫行板規 跌跌跌到水桶裡",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157009.A.FD1.html",
-   "aid": "M.1795157009.A.FD1",
-   "source": "llm"
-  },
   {
    "user": "rainfruit",
    "days": 7,
@@ -2515,6 +2501,16 @@
   }
  ],
  "released": [
+  {
+   "user": "zakijudelo",
+   "days": 14,
+   "released_at": 1796366609,
+   "released_iso": "2026-12-04T14:43:29+08:00",
+   "reason": "",
+   "title": "[公告] zakijudelo 暫行板規 跌跌跌到水桶裡",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157009.A.FD1.html",
+   "aid": "M.1795157009.A.FD1"
+  },
   {
    "user": "tinmar",
    "days": 14,
