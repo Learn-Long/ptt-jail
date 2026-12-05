@@ -1,54 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796471475,
- "generated_iso": "2026-12-05T19:51:15+08:00",
+ "generated_at": 1796474416,
+ "generated_iso": "2026-12-05T20:40:16+08:00",
  "demo": false,
- "count": 174,
+ "count": 171,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Saitoasuka11",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795867465,
-   "end": 1796472265,
-   "start_iso": "2026-11-28T20:04:25+08:00",
-   "end_iso": "2026-12-05T20:04:25+08:00",
-   "reason": "2-2",
-   "title": "[公告] Saitoasuka11 2-1 水桶也沒有輸",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795867465.A.2E9.html",
-   "aid": "M.1795867465.A.2E9",
-   "source": "llm"
-  },
-  {
-   "user": "e104401e",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795867657,
-   "end": 1796472457,
-   "start_iso": "2026-11-28T20:07:37+08:00",
-   "end_iso": "2026-12-05T20:07:37+08:00",
-   "reason": "2-2",
-   "title": "[公告] e104401e 2-2 可能你在水桶聽不見吧",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795867657.A.5BE.html",
-   "aid": "M.1795867657.A.5BE",
-   "source": "llm"
-  },
-  {
-   "user": "joke0709",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795868470,
-   "end": 1796473270,
-   "start_iso": "2026-11-28T20:21:10+08:00",
-   "end_iso": "2026-12-05T20:21:10+08:00",
-   "reason": "2-1",
-   "title": "[公告] joke0709 2-1 幻想你的分類",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795868470.A.D51.html",
-   "aid": "M.1795868470.A.D51",
-   "source": "llm"
-  },
   {
    "user": "bogy26",
    "days": 7,
@@ -2445,6 +2403,36 @@
   }
  ],
  "released": [
+  {
+   "user": "joke0709",
+   "days": 7,
+   "released_at": 1796473270,
+   "released_iso": "2026-12-05T20:21:10+08:00",
+   "reason": "2-1",
+   "title": "[公告] joke0709 2-1 幻想你的分類",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795868470.A.D51.html",
+   "aid": "M.1795868470.A.D51"
+  },
+  {
+   "user": "e104401e",
+   "days": 7,
+   "released_at": 1796472457,
+   "released_iso": "2026-12-05T20:07:37+08:00",
+   "reason": "2-2",
+   "title": "[公告] e104401e 2-2 可能你在水桶聽不見吧",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795867657.A.5BE.html",
+   "aid": "M.1795867657.A.5BE"
+  },
+  {
+   "user": "Saitoasuka11",
+   "days": 7,
+   "released_at": 1796472265,
+   "released_iso": "2026-12-05T20:04:25+08:00",
+   "reason": "2-2",
+   "title": "[公告] Saitoasuka11 2-1 水桶也沒有輸",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795867465.A.2E9.html",
+   "aid": "M.1795867465.A.2E9"
+  },
   {
    "user": "toto123",
    "days": 35,
