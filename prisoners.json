@@ -1,54 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796477431,
- "generated_iso": "2026-12-05T21:30:31+08:00",
+ "generated_at": 1796480423,
+ "generated_iso": "2026-12-05T22:20:23+08:00",
  "demo": false,
- "count": 171,
+ "count": 168,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "bogy26",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795873173,
-   "end": 1796477973,
-   "start_iso": "2026-11-28T21:39:33+08:00",
-   "end_iso": "2026-12-05T21:39:33+08:00",
-   "reason": "2-2",
-   "title": "[公告] bogy26 2-2 水桶的水滾了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795873173.A.F1D.html",
-   "aid": "M.1795873173.A.F1D",
-   "source": "llm"
-  },
-  {
-   "user": "taiwannext",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795874770,
-   "end": 1796479570,
-   "start_iso": "2026-11-28T22:06:10+08:00",
-   "end_iso": "2026-12-05T22:06:10+08:00",
-   "reason": "2-1",
-   "title": "[公告] taiwannext 2-1 已無60%",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795874770.A.6C6.html",
-   "aid": "M.1795874770.A.6C6",
-   "source": "llm"
-  },
-  {
-   "user": "jielin7818",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795875441,
-   "end": 1796480241,
-   "start_iso": "2026-11-28T22:17:21+08:00",
-   "end_iso": "2026-12-05T22:17:21+08:00",
-   "reason": "2-2",
-   "title": "[公告] jielin7818 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795875441.A.0FA.html",
-   "aid": "M.1795875441.A.0FA",
-   "source": "llm"
-  },
   {
    "user": "pttttq",
    "days": 7,
@@ -2403,6 +2361,36 @@
   }
  ],
  "released": [
+  {
+   "user": "jielin7818",
+   "days": 7,
+   "released_at": 1796480241,
+   "released_iso": "2026-12-05T22:17:21+08:00",
+   "reason": "2-2",
+   "title": "[公告] jielin7818 2-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795875441.A.0FA.html",
+   "aid": "M.1795875441.A.0FA"
+  },
+  {
+   "user": "taiwannext",
+   "days": 7,
+   "released_at": 1796479570,
+   "released_iso": "2026-12-05T22:06:10+08:00",
+   "reason": "2-1",
+   "title": "[公告] taiwannext 2-1 已無60%",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795874770.A.6C6.html",
+   "aid": "M.1795874770.A.6C6"
+  },
+  {
+   "user": "bogy26",
+   "days": 7,
+   "released_at": 1796477973,
+   "released_iso": "2026-12-05T21:39:33+08:00",
+   "reason": "2-2",
+   "title": "[公告] bogy26 2-2 水桶的水滾了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795873173.A.F1D.html",
+   "aid": "M.1795873173.A.F1D"
+  },
   {
    "user": "joke0709",
    "days": 7,
