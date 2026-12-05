@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796450661,
- "generated_iso": "2026-12-05T14:04:21+08:00",
+ "generated_at": 1796453300,
+ "generated_iso": "2026-12-05T14:48:20+08:00",
  "demo": false,
  "count": 175,
  "lifers": 5,
@@ -2728,16 +2728,6 @@
    "title": "[公告] nimi2124 2-1             (tn00270144)",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795616827.A.146.html",
    "aid": "M.1795616827.A.146"
-  },
-  {
-   "user": "DONNY",
-   "days": 7,
-   "released_at": 1796193438,
-   "released_iso": "2026-12-02T14:37:18+08:00",
-   "reason": "2-1",
-   "title": "[公告] DONNY 2-1 結果都是水桶拉",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588638.A.E6B.html",
-   "aid": "M.1795588638.A.E6B"
   }
  ]
 }
