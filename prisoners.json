@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796453300,
- "generated_iso": "2026-12-05T14:48:20+08:00",
+ "generated_at": 1796456293,
+ "generated_iso": "2026-12-05T15:38:13+08:00",
  "demo": false,
- "count": 175,
+ "count": 174,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "toto123",
-   "days": 35,
-   "lifetime": false,
-   "start": 1793430456,
-   "end": 1796454456,
-   "start_iso": "2026-10-31T15:07:36+08:00",
-   "end_iso": "2026-12-05T15:07:36+08:00",
-   "reason": "2-9",
-   "title": "[公告] toto123 2-9 10篇的代價就是不能開趴",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793430456.A.2A3.html",
-   "aid": "M.1793430456.A.2A3",
-   "source": "llm"
-  },
   {
    "user": "Saitoasuka11",
    "days": 7,
@@ -2459,6 +2445,16 @@
   }
  ],
  "released": [
+  {
+   "user": "toto123",
+   "days": 35,
+   "released_at": 1796454456,
+   "released_iso": "2026-12-05T15:07:36+08:00",
+   "reason": "2-9",
+   "title": "[公告] toto123 2-9 10篇的代價就是不能開趴",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793430456.A.2A3.html",
+   "aid": "M.1793430456.A.2A3"
+  },
   {
    "user": "Borges",
    "days": 7,
