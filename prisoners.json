@@ -1,82 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796480423,
- "generated_iso": "2026-12-05T22:20:23+08:00",
+ "generated_at": 1796483420,
+ "generated_iso": "2026-12-05T23:10:20+08:00",
  "demo": false,
- "count": 168,
+ "count": 163,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "pttttq",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795876341,
-   "end": 1796481141,
-   "start_iso": "2026-11-28T22:32:21+08:00",
-   "end_iso": "2026-12-05T22:32:21+08:00",
-   "reason": "2-2",
-   "title": "[公告] pttttq 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876341.A.93B.html",
-   "aid": "M.1795876341.A.93B",
-   "source": "llm"
-  },
-  {
-   "user": "dream0821",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795876502,
-   "end": 1796481302,
-   "start_iso": "2026-11-28T22:35:02+08:00",
-   "end_iso": "2026-12-05T22:35:02+08:00",
-   "reason": "2-1",
-   "title": "[公告] dream0821 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876502.A.271.html",
-   "aid": "M.1795876502.A.271",
-   "source": "llm"
-  },
-  {
-   "user": "idontcare",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795878100,
-   "end": 1796482900,
-   "start_iso": "2026-11-28T23:01:40+08:00",
-   "end_iso": "2026-12-05T23:01:40+08:00",
-   "reason": "2-2",
-   "title": "[公告] idontcare 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878100.A.ACD.html",
-   "aid": "M.1795878100.A.ACD",
-   "source": "llm"
-  },
-  {
-   "user": "tskcuit",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795878236,
-   "end": 1796483036,
-   "start_iso": "2026-11-28T23:03:56+08:00",
-   "end_iso": "2026-12-05T23:03:56+08:00",
-   "reason": "2-1",
-   "title": "[公告] tskcuit 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878236.A.DFE.html",
-   "aid": "M.1795878236.A.DFE",
-   "source": "llm"
-  },
-  {
-   "user": "NTUT56",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795878424,
-   "end": 1796483224,
-   "start_iso": "2026-11-28T23:07:04+08:00",
-   "end_iso": "2026-12-05T23:07:04+08:00",
-   "reason": "2-2",
-   "title": "[公告] NTUT56 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878424.A.FA1.html",
-   "aid": "M.1795878424.A.FA1",
-   "source": "llm"
-  },
   {
    "user": "sinkerwang40",
    "days": 7,
@@ -2362,6 +2292,56 @@
  ],
  "released": [
   {
+   "user": "NTUT56",
+   "days": 7,
+   "released_at": 1796483224,
+   "released_iso": "2026-12-05T23:07:04+08:00",
+   "reason": "2-2",
+   "title": "[公告] NTUT56 2-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878424.A.FA1.html",
+   "aid": "M.1795878424.A.FA1"
+  },
+  {
+   "user": "tskcuit",
+   "days": 7,
+   "released_at": 1796483036,
+   "released_iso": "2026-12-05T23:03:56+08:00",
+   "reason": "2-1",
+   "title": "[公告] tskcuit 2-1",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878236.A.DFE.html",
+   "aid": "M.1795878236.A.DFE"
+  },
+  {
+   "user": "idontcare",
+   "days": 7,
+   "released_at": 1796482900,
+   "released_iso": "2026-12-05T23:01:40+08:00",
+   "reason": "2-2",
+   "title": "[公告] idontcare 2-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878100.A.ACD.html",
+   "aid": "M.1795878100.A.ACD"
+  },
+  {
+   "user": "dream0821",
+   "days": 7,
+   "released_at": 1796481302,
+   "released_iso": "2026-12-05T22:35:02+08:00",
+   "reason": "2-1",
+   "title": "[公告] dream0821 2-1",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876502.A.271.html",
+   "aid": "M.1795876502.A.271"
+  },
+  {
+   "user": "pttttq",
+   "days": 7,
+   "released_at": 1796481141,
+   "released_iso": "2026-12-05T22:32:21+08:00",
+   "reason": "2-2",
+   "title": "[公告] pttttq 2-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876341.A.93B.html",
+   "aid": "M.1795876341.A.93B"
+  },
+  {
    "user": "jielin7818",
    "days": 7,
    "released_at": 1796480241,
@@ -2680,26 +2660,6 @@
    "title": "[公告] ryannieh 2-1 市民之夜被取消了!!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795622014.A.7CE.html",
    "aid": "M.1795622014.A.7CE"
-  },
-  {
-   "user": "lalacoa",
-   "days": 7,
-   "released_at": 1796223440,
-   "released_iso": "2026-12-02T22:57:20+08:00",
-   "reason": "2-2",
-   "title": "[公告] lalacoa 2-2 市民之夜取消",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795618640.A.8BC.html",
-   "aid": "M.1795618640.A.8BC"
-  },
-  {
-   "user": "nimi2124",
-   "days": 7,
-   "released_at": 1796221627,
-   "released_iso": "2026-12-02T22:27:07+08:00",
-   "reason": "2-1",
-   "title": "[公告] nimi2124 2-1             (tn00270144)",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795616827.A.146.html",
-   "aid": "M.1795616827.A.146"
   }
  ]
 }
