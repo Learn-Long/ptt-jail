@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796437279,
- "generated_iso": "2026-12-05T10:21:19+08:00",
+ "generated_at": 1796440342,
+ "generated_iso": "2026-12-05T11:12:22+08:00",
  "demo": false,
  "count": 175,
  "lifers": 5,
@@ -2728,26 +2728,6 @@
    "title": "[公告] DONNY 2-1 結果都是水桶拉",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588638.A.E6B.html",
    "aid": "M.1795588638.A.E6B"
-  },
-  {
-   "user": "HappyKH",
-   "days": 35,
-   "released_at": 1796179787,
-   "released_iso": "2026-12-02T10:49:47+08:00",
-   "reason": "3-1",
-   "title": "[公告] HappyKH 3-1 出來票都開完了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793155787.A.7D6.html",
-   "aid": "M.1793155787.A.7D6"
-  },
-  {
-   "user": "akiranon",
-   "days": 7,
-   "released_at": 1796179159,
-   "released_iso": "2026-12-02T10:39:19+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] akiranon 2-5-d 我笑了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795574359.A.C21.html",
-   "aid": "M.1795574359.A.C21"
   }
  ]
 }
