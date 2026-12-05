@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796485636,
- "generated_iso": "2026-12-05T23:47:16+08:00",
+ "generated_at": 1796488344,
+ "generated_iso": "2026-12-06T00:32:24+08:00",
  "demo": false,
- "count": 163,
+ "count": 161,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "sinkerwang40",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795881791,
-   "end": 1796486591,
-   "start_iso": "2026-11-29T00:03:11+08:00",
-   "end_iso": "2026-12-06T00:03:11+08:00",
-   "reason": "2-9",
-   "title": "[公告] sinkerwang40 2-9 整個政黑都你家",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795881791.A.738.html",
-   "aid": "M.1795881791.A.738",
-   "source": "llm"
-  },
-  {
-   "user": "ryan823520",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795881979,
-   "end": 1796486779,
-   "start_iso": "2026-11-29T00:06:19+08:00",
-   "end_iso": "2026-12-06T00:06:19+08:00",
-   "reason": "2-1",
-   "title": "[公告] ryan823520 2-1 70%好強",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795881979.A.C5E.html",
-   "aid": "M.1795881979.A.C5E",
-   "source": "llm"
-  },
   {
    "user": "ericisfish",
    "days": 7,
@@ -2292,6 +2264,26 @@
  ],
  "released": [
   {
+   "user": "ryan823520",
+   "days": 7,
+   "released_at": 1796486779,
+   "released_iso": "2026-12-06T00:06:19+08:00",
+   "reason": "2-1",
+   "title": "[公告] ryan823520 2-1 70%好強",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795881979.A.C5E.html",
+   "aid": "M.1795881979.A.C5E"
+  },
+  {
+   "user": "sinkerwang40",
+   "days": 7,
+   "released_at": 1796486591,
+   "released_iso": "2026-12-06T00:03:11+08:00",
+   "reason": "2-9",
+   "title": "[公告] sinkerwang40 2-9 整個政黑都你家",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795881791.A.738.html",
+   "aid": "M.1795881791.A.738"
+  },
+  {
    "user": "NTUT56",
    "days": 7,
    "released_at": 1796483224,
@@ -2640,26 +2632,6 @@
    "title": "[公告] UOIJK 暫行板規 等選後歡迎再來",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793843733.A.409.html",
    "aid": "M.1793843733.A.409"
-  },
-  {
-   "user": "dyanhansye",
-   "days": 60,
-   "released_at": 1796228537,
-   "released_iso": "2026-12-03T00:22:17+08:00",
-   "reason": "",
-   "title": "[公告] dyanhansye 暫行板規 5組 選後見",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791044537.A.9C8.html",
-   "aid": "M.1791044537.A.9C8"
-  },
-  {
-   "user": "ryannieh",
-   "days": 7,
-   "released_at": 1796226814,
-   "released_iso": "2026-12-02T23:53:34+08:00",
-   "reason": "2-1",
-   "title": "[公告] ryannieh 2-1 市民之夜被取消了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795622014.A.7CE.html",
-   "aid": "M.1795622014.A.7CE"
   }
  ]
 }
