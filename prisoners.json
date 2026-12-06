@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796560026,
- "generated_iso": "2026-12-06T20:27:06+08:00",
+ "generated_at": 1796562918,
+ "generated_iso": "2026-12-06T21:15:18+08:00",
  "demo": false,
  "count": 156,
  "lifers": 5,
@@ -2492,16 +2492,6 @@
    "title": "[公告] tspnittaku 2-2 真的蠻可怕",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795707559.A.9FC.html",
    "aid": "M.1795707559.A.9FC"
-  },
-  {
-   "user": "asdfgigi",
-   "days": 7,
-   "released_at": 1796302405,
-   "released_iso": "2026-12-03T20:53:25+08:00",
-   "reason": "2-2",
-   "title": "[公告] asdfgigi 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795697605.A.048.html",
-   "aid": "M.1795697605.A.048"
   }
  ]
 }
