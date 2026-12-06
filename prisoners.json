@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796549778,
- "generated_iso": "2026-12-06T17:36:18+08:00",
+ "generated_at": 1796551690,
+ "generated_iso": "2026-12-06T18:08:10+08:00",
  "demo": false,
  "count": 156,
  "lifers": 5,
@@ -2512,26 +2512,6 @@
    "title": "[公告] icrose 2-9",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794483687.A.AD6.html",
    "aid": "M.1794483687.A.AD6"
-  },
-  {
-   "user": "snake2017",
-   "days": 7,
-   "released_at": 1796291113,
-   "released_iso": "2026-12-03T17:45:13+08:00",
-   "reason": "2-1",
-   "title": "[公告] snake2017 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795686313.A.E4A.html",
-   "aid": "M.1795686313.A.E4A"
-  },
-  {
-   "user": "va1kyrie",
-   "days": 7,
-   "released_at": 1796290929,
-   "released_iso": "2026-12-03T17:42:09+08:00",
-   "reason": "2-1",
-   "title": "[公告] va1kyrie 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795686129.A.899.html",
-   "aid": "M.1795686129.A.899"
   }
  ]
 }
