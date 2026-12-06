@@ -1,54 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796526013,
- "generated_iso": "2026-12-06T11:00:13+08:00",
+ "generated_at": 1796528837,
+ "generated_iso": "2026-12-06T11:47:17+08:00",
  "demo": false,
- "count": 161,
+ "count": 158,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "ericisfish",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795922799,
-   "end": 1796527599,
-   "start_iso": "2026-11-29T11:26:39+08:00",
-   "end_iso": "2026-12-06T11:26:39+08:00",
-   "reason": "2-9",
-   "title": "[公告] ericisfish 2-9 謝謝你關心選舉",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795922799.A.A56.html",
-   "aid": "M.1795922799.A.A56",
-   "source": "llm"
-  },
-  {
-   "user": "piggy79511",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795923164,
-   "end": 1796527964,
-   "start_iso": "2026-11-29T11:32:44+08:00",
-   "end_iso": "2026-12-06T11:32:44+08:00",
-   "reason": "2-9",
-   "title": "[公告] piggy79511 2-9 冷靜阿",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923164.A.F2C.html",
-   "aid": "M.1795923164.A.F2C",
-   "source": "llm"
-  },
-  {
-   "user": "proprome",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795923402,
-   "end": 1796528202,
-   "start_iso": "2026-11-29T11:36:42+08:00",
-   "end_iso": "2026-12-06T11:36:42+08:00",
-   "reason": "2-9",
-   "title": "[公告] proprome 2-9 有開趴到值得了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923402.A.C7A.html",
-   "aid": "M.1795923402.A.C7A",
-   "source": "llm"
-  },
   {
    "user": "joyfound",
    "days": 7,
@@ -2264,6 +2222,36 @@
  ],
  "released": [
   {
+   "user": "proprome",
+   "days": 7,
+   "released_at": 1796528202,
+   "released_iso": "2026-12-06T11:36:42+08:00",
+   "reason": "2-9",
+   "title": "[公告] proprome 2-9 有開趴到值得了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923402.A.C7A.html",
+   "aid": "M.1795923402.A.C7A"
+  },
+  {
+   "user": "piggy79511",
+   "days": 7,
+   "released_at": 1796527964,
+   "released_iso": "2026-12-06T11:32:44+08:00",
+   "reason": "2-9",
+   "title": "[公告] piggy79511 2-9 冷靜阿",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923164.A.F2C.html",
+   "aid": "M.1795923164.A.F2C"
+  },
+  {
+   "user": "ericisfish",
+   "days": 7,
+   "released_at": 1796527599,
+   "released_iso": "2026-12-06T11:26:39+08:00",
+   "reason": "2-9",
+   "title": "[公告] ericisfish 2-9 謝謝你關心選舉",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795922799.A.A56.html",
+   "aid": "M.1795922799.A.A56"
+  },
+  {
    "user": "ryan823520",
    "days": 7,
    "released_at": 1796486779,
@@ -2592,16 +2580,6 @@
    "title": "[公告] LinuxKernel 2-2 有比我水桶快嗎",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795667542.A.333.html",
    "aid": "M.1795667542.A.333"
-  },
-  {
-   "user": "cystal",
-   "days": 14,
-   "released_at": 1796268840,
-   "released_iso": "2026-12-03T11:34:00+08:00",
-   "reason": "",
-   "title": "[公告] cystal 暫行板規 討厭台灣 可以移民中國",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795059240.A.AE6.html",
-   "aid": "M.1795059240.A.AE6"
   }
  ]
 }
