@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796569758,
- "generated_iso": "2026-12-06T23:09:18+08:00",
+ "generated_at": 1796572041,
+ "generated_iso": "2026-12-06T23:47:21+08:00",
  "demo": false,
  "count": 153,
  "lifers": 5,
@@ -2470,16 +2470,6 @@
    "title": "[公告] cogi 暫行板規 蔣完了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795708991.A.F24.html",
    "aid": "M.1795708991.A.F24"
-  },
-  {
-   "user": "tspnittaku",
-   "days": 7,
-   "released_at": 1796312359,
-   "released_iso": "2026-12-03T23:39:19+08:00",
-   "reason": "2-2",
-   "title": "[公告] tspnittaku 2-2 真的蠻可怕",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795707559.A.9FC.html",
-   "aid": "M.1795707559.A.9FC"
   }
  ]
 }
