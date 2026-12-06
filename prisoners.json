@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796547914,
- "generated_iso": "2026-12-06T17:05:14+08:00",
+ "generated_at": 1796549778,
+ "generated_iso": "2026-12-06T17:36:18+08:00",
  "demo": false,
- "count": 157,
+ "count": 156,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "luchgin",
-   "days": 7,
-   "lifetime": false,
-   "start": 1795944373,
-   "end": 1796549173,
-   "start_iso": "2026-11-29T17:26:13+08:00",
-   "end_iso": "2026-12-06T17:26:13+08:00",
-   "reason": "2-1",
-   "title": "[公告] luchgin 2-1 分類被誰吃了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795944373.A.C33.html",
-   "aid": "M.1795944373.A.C33",
-   "source": "llm"
-  },
   {
    "user": "DJSHD2",
    "days": 14,
@@ -2207,6 +2193,16 @@
   }
  ],
  "released": [
+  {
+   "user": "luchgin",
+   "days": 7,
+   "released_at": 1796549173,
+   "released_iso": "2026-12-06T17:26:13+08:00",
+   "reason": "2-1",
+   "title": "[公告] luchgin 2-1 分類被誰吃了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795944373.A.C33.html",
+   "aid": "M.1795944373.A.C33"
+  },
   {
    "user": "joyfound",
    "days": 7,
