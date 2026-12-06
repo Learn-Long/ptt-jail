@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796520801,
- "generated_iso": "2026-12-06T09:33:21+08:00",
+ "generated_at": 1796523492,
+ "generated_iso": "2026-12-06T10:18:12+08:00",
  "demo": false,
  "count": 161,
  "lifers": 5,
@@ -2622,16 +2622,6 @@
    "title": "[公告] siahlin 2-5-d",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795659783.A.58F.html",
    "aid": "M.1795659783.A.58F"
-  },
-  {
-   "user": "UOIJK",
-   "days": 28,
-   "released_at": 1796262933,
-   "released_iso": "2026-12-03T09:55:33+08:00",
-   "reason": "",
-   "title": "[公告] UOIJK 暫行板規 等選後歡迎再來",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793843733.A.409.html",
-   "aid": "M.1793843733.A.409"
   }
  ]
 }
