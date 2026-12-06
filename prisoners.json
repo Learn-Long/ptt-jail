@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796572041,
- "generated_iso": "2026-12-06T23:47:21+08:00",
+ "generated_at": 1796575271,
+ "generated_iso": "2026-12-07T00:41:11+08:00",
  "demo": false,
  "count": 153,
  "lifers": 5,
@@ -2460,16 +2460,6 @@
    "title": "[公告] js1986 2-1 2-2 被水桶捅了一刀",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795141351.A.0B8.html",
    "aid": "M.1795141351.A.0B8"
-  },
-  {
-   "user": "cogi",
-   "days": 7,
-   "released_at": 1796313791,
-   "released_iso": "2026-12-04T00:03:11+08:00",
-   "reason": "1-1",
-   "title": "[公告] cogi 暫行板規 蔣完了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795708991.A.F24.html",
-   "aid": "M.1795708991.A.F24"
   }
  ]
 }
