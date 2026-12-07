@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796613143,
- "generated_iso": "2026-12-07T11:12:23+08:00",
+ "generated_at": 1796615352,
+ "generated_iso": "2026-12-07T11:49:12+08:00",
  "demo": false,
- "count": 147,
+ "count": 146,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "stevencool",
-   "days": 28,
-   "lifetime": false,
-   "start": 1794194339,
-   "end": 1796613539,
-   "start_iso": "2026-11-09T11:18:59+08:00",
-   "end_iso": "2026-12-07T11:18:59+08:00",
-   "reason": "2-2",
-   "title": "[公告] stevencool 2-2 選後再來對答案了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794194339.A.506.html",
-   "aid": "M.1794194339.A.506",
-   "source": "llm"
-  },
   {
    "user": "xulzj524",
    "days": 28,
@@ -2067,6 +2053,16 @@
   }
  ],
  "released": [
+  {
+   "user": "stevencool",
+   "days": 28,
+   "released_at": 1796613539,
+   "released_iso": "2026-12-07T11:18:59+08:00",
+   "reason": "2-2",
+   "title": "[公告] stevencool 2-2 選後再來對答案了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794194339.A.506.html",
+   "aid": "M.1794194339.A.506"
+  },
   {
    "user": "kcboy123",
    "days": 28,
