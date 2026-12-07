@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796607558,
- "generated_iso": "2026-12-07T09:39:18+08:00",
+ "generated_at": 1796611038,
+ "generated_iso": "2026-12-07T10:37:18+08:00",
  "demo": false,
  "count": 147,
  "lifers": 5,
@@ -2396,46 +2396,6 @@
    "title": "[公告] zakijudelo 暫行板規 跌跌跌到水桶裡",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157009.A.FD1.html",
    "aid": "M.1795157009.A.FD1"
-  },
-  {
-   "user": "tinmar",
-   "days": 14,
-   "released_at": 1796351827,
-   "released_iso": "2026-12-04T10:37:07+08:00",
-   "reason": "",
-   "title": "[公告] tinmar 暫行板規 龍山寺是國定古蹟",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795142227.A.2EE.html",
-   "aid": "M.1795142227.A.2EE"
-  },
-  {
-   "user": "KaedeRed",
-   "days": 14,
-   "released_at": 1796351626,
-   "released_iso": "2026-12-04T10:33:46+08:00",
-   "reason": "",
-   "title": "[公告] KaedeRed 暫行板規 貼圖正確洗圖不正確",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795142026.A.A06.html",
-   "aid": "M.1795142026.A.A06"
-  },
-  {
-   "user": "sackingsss",
-   "days": 14,
-   "released_at": 1796351187,
-   "released_iso": "2026-12-04T10:26:27+08:00",
-   "reason": "",
-   "title": "[公告] sackingsss 暫行板規 嗚嗚被水桶教訓",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795141587.A.D57.html",
-   "aid": "M.1795141587.A.D57"
-  },
-  {
-   "user": "js1986",
-   "days": 14,
-   "released_at": 1796350951,
-   "released_iso": "2026-12-04T10:22:31+08:00",
-   "reason": "2-1 2-2",
-   "title": "[公告] js1986 2-1 2-2 被水桶捅了一刀",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795141351.A.0B8.html",
-   "aid": "M.1795141351.A.0B8"
   }
  ]
 }
