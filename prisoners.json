@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796655219,
- "generated_iso": "2026-12-07T22:53:39+08:00",
+ "generated_at": 1796658387,
+ "generated_iso": "2026-12-07T23:46:27+08:00",
  "demo": false,
- "count": 149,
+ "count": 148,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "wamng",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795447180,
-   "end": 1796656780,
-   "start_iso": "2026-11-23T23:19:40+08:00",
-   "end_iso": "2026-12-07T23:19:40+08:00",
-   "reason": "2-2",
-   "title": "[公告] wamng 2-2 水桶崩潰阿",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795447180.A.CE2.html",
-   "aid": "M.1795447180.A.CE2",
-   "source": "llm"
-  },
   {
    "user": "enlong777",
    "days": 7,
@@ -2095,6 +2081,16 @@
   }
  ],
  "released": [
+  {
+   "user": "wamng",
+   "days": 14,
+   "released_at": 1796656780,
+   "released_iso": "2026-12-07T23:19:40+08:00",
+   "reason": "2-2",
+   "title": "[公告] wamng 2-2 水桶崩潰阿",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795447180.A.CE2.html",
+   "aid": "M.1795447180.A.CE2"
+  },
   {
    "user": "xulzj524",
    "days": 28,
