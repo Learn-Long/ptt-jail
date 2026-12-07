@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796646734,
- "generated_iso": "2026-12-07T20:32:14+08:00",
+ "generated_at": 1796649607,
+ "generated_iso": "2026-12-07T21:20:07+08:00",
  "demo": false,
- "count": 146,
+ "count": 145,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "xulzj524",
-   "days": 28,
-   "lifetime": false,
-   "start": 1794229448,
-   "end": 1796648648,
-   "start_iso": "2026-11-09T21:04:08+08:00",
-   "end_iso": "2026-12-07T21:04:08+08:00",
-   "reason": "",
-   "title": "[公告] xulzj524 暫行板規 等開票完再回來這笑死",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794229448.A.895.html",
-   "aid": "M.1794229448.A.895",
-   "source": "llm"
-  },
   {
    "user": "wamng",
    "days": 14,
@@ -2053,6 +2039,16 @@
   }
  ],
  "released": [
+  {
+   "user": "xulzj524",
+   "days": 28,
+   "released_at": 1796648648,
+   "released_iso": "2026-12-07T21:04:08+08:00",
+   "reason": "",
+   "title": "[公告] xulzj524 暫行板規 等開票完再回來這笑死",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794229448.A.895.html",
+   "aid": "M.1794229448.A.895"
+  },
   {
    "user": "stevencool",
    "days": 28,
