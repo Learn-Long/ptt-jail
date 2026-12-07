@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796643901,
- "generated_iso": "2026-12-07T19:45:01+08:00",
+ "generated_at": 1796646734,
+ "generated_iso": "2026-12-07T20:32:14+08:00",
  "demo": false,
  "count": 146,
  "lifers": 5,
@@ -2372,16 +2372,6 @@
    "title": "[公告] homeaki 暫行板規 普發兩萬=舉債風險",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795181395.A.898.html",
    "aid": "M.1795181395.A.898"
-  },
-  {
-   "user": "rainfruit",
-   "days": 7,
-   "released_at": 1796384923,
-   "released_iso": "2026-12-04T19:48:43+08:00",
-   "reason": "2-2",
-   "title": "[公告] rainfruit 2-2 你也可以回家了 88",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780123.A.CB0.html",
-   "aid": "M.1795780123.A.CB0"
   }
  ]
 }
