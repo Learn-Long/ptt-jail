@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796683818,
- "generated_iso": "2026-12-08T06:50:18+08:00",
+ "generated_at": 1796686932,
+ "generated_iso": "2026-12-08T07:42:12+08:00",
  "demo": false,
- "count": 148,
+ "count": 147,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "enlong777",
-   "days": 7,
-   "lifetime": false,
-   "start": 1796081727,
-   "end": 1796686527,
-   "start_iso": "2026-12-01T07:35:27+08:00",
-   "end_iso": "2026-12-08T07:35:27+08:00",
-   "reason": "2-9",
-   "title": "[公告] enlong777 2-9 在水桶裡看藍白合",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796081727.A.0C6.html",
-   "aid": "M.1796081727.A.0C6",
-   "source": "llm"
-  },
   {
    "user": "janhon",
    "days": 35,
@@ -2081,6 +2067,16 @@
   }
  ],
  "released": [
+  {
+   "user": "enlong777",
+   "days": 7,
+   "released_at": 1796686527,
+   "released_iso": "2026-12-08T07:35:27+08:00",
+   "reason": "2-9",
+   "title": "[公告] enlong777 2-9 在水桶裡看藍白合",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796081727.A.0C6.html",
+   "aid": "M.1796081727.A.0C6"
+  },
   {
    "user": "wamng",
    "days": 14,
