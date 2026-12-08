@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796744793,
- "generated_iso": "2026-12-08T23:46:33+08:00",
+ "generated_at": 1796747724,
+ "generated_iso": "2026-12-09T00:35:24+08:00",
  "demo": false,
- "count": 146,
+ "count": 145,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "dd44611",
-   "days": 7,
-   "lifetime": false,
-   "start": 1796141943,
-   "end": 1796746743,
-   "start_iso": "2026-12-02T00:19:03+08:00",
-   "end_iso": "2026-12-09T00:19:03+08:00",
-   "reason": "2-2",
-   "title": "[公告] dd44611 2-2 當然支持 水桶裡支持",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141943.A.8DA.html",
-   "aid": "M.1796141943.A.8DA",
-   "source": "llm"
-  },
   {
    "user": "beaverz",
    "days": 14,
@@ -2054,6 +2040,16 @@
  ],
  "released": [
   {
+   "user": "dd44611",
+   "days": 7,
+   "released_at": 1796746743,
+   "released_iso": "2026-12-09T00:19:03+08:00",
+   "reason": "2-2",
+   "title": "[公告] dd44611 2-2 當然支持 水桶裡支持",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141943.A.8DA.html",
+   "aid": "M.1796141943.A.8DA"
+  },
+  {
    "user": "T800",
    "days": 7,
    "released_at": 1796696613,
@@ -2262,26 +2258,6 @@
    "title": "[公告] ericisfish 2-9 謝謝你關心選舉",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795922799.A.A56.html",
    "aid": "M.1795922799.A.A56"
-  },
-  {
-   "user": "ryan823520",
-   "days": 7,
-   "released_at": 1796486779,
-   "released_iso": "2026-12-06T00:06:19+08:00",
-   "reason": "2-1",
-   "title": "[公告] ryan823520 2-1 70%好強",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795881979.A.C5E.html",
-   "aid": "M.1795881979.A.C5E"
-  },
-  {
-   "user": "sinkerwang40",
-   "days": 7,
-   "released_at": 1796486591,
-   "released_iso": "2026-12-06T00:03:11+08:00",
-   "reason": "2-9",
-   "title": "[公告] sinkerwang40 2-9 整個政黑都你家",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795881791.A.738.html",
-   "aid": "M.1795881791.A.738"
   }
  ]
 }
