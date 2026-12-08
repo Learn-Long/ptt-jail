@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796735055,
- "generated_iso": "2026-12-08T21:04:15+08:00",
+ "generated_at": 1796738476,
+ "generated_iso": "2026-12-08T22:01:16+08:00",
  "demo": false,
  "count": 145,
  "lifers": 5,
@@ -2338,16 +2338,6 @@
    "title": "[公告] taiwannext 2-1 已無60%",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795874770.A.6C6.html",
    "aid": "M.1795874770.A.6C6"
-  },
-  {
-   "user": "bogy26",
-   "days": 7,
-   "released_at": 1796477973,
-   "released_iso": "2026-12-05T21:39:33+08:00",
-   "reason": "2-2",
-   "title": "[公告] bogy26 2-2 水桶的水滾了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795873173.A.F1D.html",
-   "aid": "M.1795873173.A.F1D"
   }
  ]
 }
