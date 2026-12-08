@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796738476,
- "generated_iso": "2026-12-08T22:01:16+08:00",
+ "generated_at": 1796741410,
+ "generated_iso": "2026-12-08T22:50:10+08:00",
  "demo": false,
  "count": 145,
  "lifers": 5,
@@ -2298,46 +2298,6 @@
    "title": "[公告] idontcare 2-2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795878100.A.ACD.html",
    "aid": "M.1795878100.A.ACD"
-  },
-  {
-   "user": "dream0821",
-   "days": 7,
-   "released_at": 1796481302,
-   "released_iso": "2026-12-05T22:35:02+08:00",
-   "reason": "2-1",
-   "title": "[公告] dream0821 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876502.A.271.html",
-   "aid": "M.1795876502.A.271"
-  },
-  {
-   "user": "pttttq",
-   "days": 7,
-   "released_at": 1796481141,
-   "released_iso": "2026-12-05T22:32:21+08:00",
-   "reason": "2-2",
-   "title": "[公告] pttttq 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876341.A.93B.html",
-   "aid": "M.1795876341.A.93B"
-  },
-  {
-   "user": "jielin7818",
-   "days": 7,
-   "released_at": 1796480241,
-   "released_iso": "2026-12-05T22:17:21+08:00",
-   "reason": "2-2",
-   "title": "[公告] jielin7818 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795875441.A.0FA.html",
-   "aid": "M.1795875441.A.0FA"
-  },
-  {
-   "user": "taiwannext",
-   "days": 7,
-   "released_at": 1796479570,
-   "released_iso": "2026-12-05T22:06:10+08:00",
-   "reason": "2-1",
-   "title": "[公告] taiwannext 2-1 已無60%",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795874770.A.6C6.html",
-   "aid": "M.1795874770.A.6C6"
   }
  ]
 }
