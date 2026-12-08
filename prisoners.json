@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796696409,
- "generated_iso": "2026-12-08T10:20:09+08:00",
+ "generated_at": 1796698756,
+ "generated_iso": "2026-12-08T10:59:16+08:00",
  "demo": false,
  "count": 145,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "T800",
-   "days": 7,
-   "lifetime": false,
-   "start": 1796091813,
-   "end": 1796696613,
-   "start_iso": "2026-12-01T10:23:33+08:00",
-   "end_iso": "2026-12-08T10:23:33+08:00",
-   "reason": "2-1",
-   "title": "[公告] T800 2-1 共匪還沒打就先進水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796091813.A.842.html",
-   "aid": "M.1796091813.A.842",
-   "source": "llm"
-  },
   {
    "user": "dd44611",
    "days": 7,
@@ -1156,6 +1142,20 @@
    "source": "llm"
   },
   {
+   "user": "toto123",
+   "days": 42,
+   "lifetime": false,
+   "start": 1796694592,
+   "end": 1800323392,
+   "start_iso": "2026-12-08T09:49:52+08:00",
+   "end_iso": "2027-01-19T09:49:52+08:00",
+   "reason": "2-9",
+   "title": "[公告] toto123 2-9 前科有夠多",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796694592.A.35B.html",
+   "aid": "M.1796694592.A.35B",
+   "source": "llm"
+  },
+  {
    "user": "kymco9999",
    "days": 90,
    "lifetime": false,
@@ -2040,6 +2040,16 @@
  ],
  "released": [
   {
+   "user": "T800",
+   "days": 7,
+   "released_at": 1796696613,
+   "released_iso": "2026-12-08T10:23:33+08:00",
+   "reason": "2-1",
+   "title": "[公告] T800 2-1 共匪還沒打就先進水桶",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796091813.A.842.html",
+   "aid": "M.1796091813.A.842"
+  },
+  {
    "user": "SAMON5566",
    "days": 70,
    "released_at": 1796696143,
@@ -2368,16 +2378,6 @@
    "title": "[公告] Saitoasuka11 2-1 水桶也沒有輸",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795867465.A.2E9.html",
    "aid": "M.1795867465.A.2E9"
-  },
-  {
-   "user": "toto123",
-   "days": 35,
-   "released_at": 1796454456,
-   "released_iso": "2026-12-05T15:07:36+08:00",
-   "reason": "2-9",
-   "title": "[公告] toto123 2-9 10篇的代價就是不能開趴",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793430456.A.2A3.html",
-   "aid": "M.1793430456.A.2A3"
   },
   {
    "user": "Borges",
