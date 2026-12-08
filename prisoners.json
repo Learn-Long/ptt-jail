@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796692814,
- "generated_iso": "2026-12-08T09:20:14+08:00",
+ "generated_at": 1796696409,
+ "generated_iso": "2026-12-08T10:20:09+08:00",
  "demo": false,
- "count": 147,
+ "count": 145,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "janhon",
-   "days": 35,
-   "lifetime": false,
-   "start": 1793671679,
-   "end": 1796695679,
-   "start_iso": "2026-11-03T10:07:59+08:00",
-   "end_iso": "2026-12-08T10:07:59+08:00",
-   "reason": "2-5-b 2-9",
-   "title": "[公告] janhon 2-5-b 2-9 2項都超貼也是厲害",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793671679.A.073.html",
-   "aid": "M.1793671679.A.073",
-   "source": "llm"
-  },
-  {
-   "user": "SAMON5566",
-   "days": 70,
-   "lifetime": false,
-   "start": 1790648143,
-   "end": 1796696143,
-   "start_iso": "2026-09-29T10:15:43+08:00",
-   "end_iso": "2026-12-08T10:15:43+08:00",
-   "reason": "",
-   "title": "[公告] SAMON5566 暫行板規 慘，錯過party",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1790648143.A.E6E.html",
-   "aid": "M.1790648143.A.E6E",
-   "source": "llm"
-  },
   {
    "user": "T800",
    "days": 7,
@@ -2067,6 +2039,26 @@
   }
  ],
  "released": [
+  {
+   "user": "SAMON5566",
+   "days": 70,
+   "released_at": 1796696143,
+   "released_iso": "2026-12-08T10:15:43+08:00",
+   "reason": "",
+   "title": "[公告] SAMON5566 暫行板規 慘，錯過party",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1790648143.A.E6E.html",
+   "aid": "M.1790648143.A.E6E"
+  },
+  {
+   "user": "janhon",
+   "days": 35,
+   "released_at": 1796695679,
+   "released_iso": "2026-12-08T10:07:59+08:00",
+   "reason": "2-5-b 2-9",
+   "title": "[公告] janhon 2-5-b 2-9 2項都超貼也是厲害",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1793671679.A.073.html",
+   "aid": "M.1793671679.A.073"
+  },
   {
    "user": "enlong777",
    "days": 7,
