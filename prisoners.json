@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796698756,
- "generated_iso": "2026-12-08T10:59:16+08:00",
+ "generated_at": 1796701990,
+ "generated_iso": "2026-12-08T11:53:10+08:00",
  "demo": false,
  "count": 145,
  "lifers": 5,
@@ -2378,16 +2378,6 @@
    "title": "[公告] Saitoasuka11 2-1 水桶也沒有輸",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795867465.A.2E9.html",
    "aid": "M.1795867465.A.2E9"
-  },
-  {
-   "user": "Borges",
-   "days": 7,
-   "released_at": 1796442320,
-   "released_iso": "2026-12-05T11:45:20+08:00",
-   "reason": "2-2",
-   "title": "[公告] Borges 2-2 只剩水桶可以去",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795837520.A.648.html",
-   "aid": "M.1795837520.A.648"
   }
  ]
 }
