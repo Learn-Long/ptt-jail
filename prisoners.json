@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796788074,
- "generated_iso": "2026-12-09T11:47:54+08:00",
+ "generated_at": 1796790243,
+ "generated_iso": "2026-12-09T12:24:03+08:00",
  "demo": false,
  "count": 144,
  "lifers": 5,
@@ -2224,16 +2224,6 @@
    "title": "[公告] luchgin 2-1 分類被誰吃了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795944373.A.C33.html",
    "aid": "M.1795944373.A.C33"
-  },
-  {
-   "user": "joyfound",
-   "days": 7,
-   "released_at": 1796530337,
-   "released_iso": "2026-12-06T12:12:17+08:00",
-   "reason": "2-2",
-   "title": "[公告] joyfound 2-9 我也幫你對答案:水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795925537.A.5EC.html",
-   "aid": "M.1795925537.A.5EC"
   }
  ]
 }
