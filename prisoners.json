@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796822223,
- "generated_iso": "2026-12-09T21:17:03+08:00",
+ "generated_at": 1796824678,
+ "generated_iso": "2026-12-09T21:57:58+08:00",
  "demo": false,
  "count": 144,
  "lifers": 5,
@@ -2204,16 +2204,6 @@
    "title": "[公告] LLSe01 2-1 2-5-i",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795356072.A.7D6.html",
    "aid": "M.1795356072.A.7D6"
-  },
-  {
-   "user": "DJSHD2",
-   "days": 14,
-   "released_at": 1796565237,
-   "released_iso": "2026-12-06T21:53:57+08:00",
-   "reason": "2-5-b",
-   "title": "[公告] DJSHD2 2-5-b 嗨過頭嗎?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795355637.A.4B3.html",
-   "aid": "M.1795355637.A.4B3"
   }
  ]
 }
