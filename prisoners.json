@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796826961,
- "generated_iso": "2026-12-09T22:36:01+08:00",
+ "generated_at": 1796829412,
+ "generated_iso": "2026-12-09T23:16:52+08:00",
  "demo": false,
- "count": 144,
+ "count": 143,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "linx210145",
-   "days": 28,
-   "lifetime": false,
-   "start": 1794409143,
-   "end": 1796828343,
-   "start_iso": "2026-11-11T22:59:03+08:00",
-   "end_iso": "2026-12-09T22:59:03+08:00",
-   "reason": "2-2",
-   "title": "[公告] linx210145 2-2 2篇 笑你被水桶 選後見",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794409143.A.647.html",
-   "aid": "M.1794409143.A.647",
-   "source": "llm"
-  },
   {
    "user": "fuxup",
    "days": 7,
@@ -2025,6 +2011,16 @@
   }
  ],
  "released": [
+  {
+   "user": "linx210145",
+   "days": 28,
+   "released_at": 1796828343,
+   "released_iso": "2026-12-09T22:59:03+08:00",
+   "reason": "2-2",
+   "title": "[公告] linx210145 2-2 2篇 笑你被水桶 選後見",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794409143.A.647.html",
+   "aid": "M.1794409143.A.647"
+  },
   {
    "user": "TWTP2018",
    "days": 35,
