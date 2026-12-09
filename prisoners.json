@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796806075,
- "generated_iso": "2026-12-09T16:47:55+08:00",
+ "generated_at": 1796809559,
+ "generated_iso": "2026-12-09T17:45:59+08:00",
  "demo": false,
  "count": 144,
  "lifers": 5,
@@ -2214,16 +2214,6 @@
    "title": "[公告] DJSHD2 2-5-b 嗨過頭嗎?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795355637.A.4B3.html",
    "aid": "M.1795355637.A.4B3"
-  },
-  {
-   "user": "luchgin",
-   "days": 7,
-   "released_at": 1796549173,
-   "released_iso": "2026-12-06T17:26:13+08:00",
-   "reason": "2-1",
-   "title": "[公告] luchgin 2-1 分類被誰吃了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795944373.A.C33.html",
-   "aid": "M.1795944373.A.C33"
   }
  ]
 }
