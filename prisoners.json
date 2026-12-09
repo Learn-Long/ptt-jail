@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796782028,
- "generated_iso": "2026-12-09T10:07:08+08:00",
+ "generated_at": 1796785383,
+ "generated_iso": "2026-12-09T11:03:03+08:00",
  "demo": false,
- "count": 144,
+ "count": 145,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -747,6 +747,20 @@
    "title": "[公告] ga023630 多篇 3-1 3-2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791940172.A.EA7.html",
    "aid": "M.1791940172.A.EA7",
+   "source": "llm"
+  },
+  {
+   "user": "abcd5566",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796781406,
+   "end": 1797991006,
+   "start_iso": "2026-12-09T09:56:46+08:00",
+   "end_iso": "2026-12-23T09:56:46+08:00",
+   "reason": "2-9",
+   "title": "[公告] abcd5566 2-9 算術還好嗎?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796781406.A.8ED.html",
+   "aid": "M.1796781406.A.8ED",
    "source": "llm"
   },
   {
