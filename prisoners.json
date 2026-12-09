@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796824678,
- "generated_iso": "2026-12-09T21:57:58+08:00",
+ "generated_at": 1796826961,
+ "generated_iso": "2026-12-09T22:36:01+08:00",
  "demo": false,
  "count": 144,
  "lifers": 5,
@@ -2184,26 +2184,6 @@
    "title": "[公告] ysl0927 2-2 這樣要我們看什麼?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000327.A.E2D.html",
    "aid": "M.1796000327.A.E2D"
-  },
-  {
-   "user": "a2379928",
-   "days": 14,
-   "released_at": 1796565973,
-   "released_iso": "2026-12-06T22:06:13+08:00",
-   "reason": "2-1",
-   "title": "[公告] a2379928 2-1 提早下課!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795356373.A.99D.html",
-   "aid": "M.1795356373.A.99D"
-  },
-  {
-   "user": "LLSe01",
-   "days": 14,
-   "released_at": 1796565672,
-   "released_iso": "2026-12-06T22:01:12+08:00",
-   "reason": "2-1,2-5-i",
-   "title": "[公告] LLSe01 2-1 2-5-i",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795356072.A.7D6.html",
-   "aid": "M.1795356072.A.7D6"
   }
  ]
 }
