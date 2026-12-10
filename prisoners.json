@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796915940,
- "generated_iso": "2026-12-10T23:19:00+08:00",
+ "generated_at": 1796919114,
+ "generated_iso": "2026-12-11T00:11:54+08:00",
  "demo": false,
- "count": 139,
+ "count": 137,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "heavenlyken",
-   "days": 7,
-   "lifetime": false,
-   "start": 1796311785,
-   "end": 1796916585,
-   "start_iso": "2026-12-03T23:29:45+08:00",
-   "end_iso": "2026-12-10T23:29:45+08:00",
-   "reason": "2-2",
-   "title": "[公告] heavenlyken 2-2 頂級遮陽傘喵喵喵",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311785.A.C19.html",
-   "aid": "M.1796311785.A.C19",
-   "source": "llm"
-  },
-  {
-   "user": "ocwandu",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795707962,
-   "end": 1796917562,
-   "start_iso": "2026-11-26T23:46:02+08:00",
-   "end_iso": "2026-12-10T23:46:02+08:00",
-   "reason": "暫行板規",
-   "title": "[公告] ocwandu 暫行板規 洗圖仔 下去",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795707962.A.CB1.html",
-   "aid": "M.1795707962.A.CB1",
-   "source": "llm"
-  },
   {
    "user": "luciffar",
    "days": 14,
@@ -1956,6 +1928,26 @@
  ],
  "released": [
   {
+   "user": "ocwandu",
+   "days": 14,
+   "released_at": 1796917562,
+   "released_iso": "2026-12-10T23:46:02+08:00",
+   "reason": "暫行板規",
+   "title": "[公告] ocwandu 暫行板規 洗圖仔 下去",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795707962.A.CB1.html",
+   "aid": "M.1795707962.A.CB1"
+  },
+  {
+   "user": "heavenlyken",
+   "days": 7,
+   "released_at": 1796916585,
+   "released_iso": "2026-12-10T23:29:45+08:00",
+   "reason": "2-2",
+   "title": "[公告] heavenlyken 2-2 頂級遮陽傘喵喵喵",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311785.A.C19.html",
+   "aid": "M.1796311785.A.C19"
+  },
+  {
    "user": "tmac829925",
    "days": 14,
    "released_at": 1796909854,
@@ -2094,16 +2086,6 @@
    "title": "[公告] enlong777 2-9 在水桶裡看藍白合",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796081727.A.0C6.html",
    "aid": "M.1796081727.A.0C6"
-  },
-  {
-   "user": "wamng",
-   "days": 14,
-   "released_at": 1796656780,
-   "released_iso": "2026-12-07T23:19:40+08:00",
-   "reason": "2-2",
-   "title": "[公告] wamng 2-2 水桶崩潰阿",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795447180.A.CE2.html",
-   "aid": "M.1795447180.A.CE2"
   }
  ]
 }
