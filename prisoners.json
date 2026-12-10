@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796863192,
- "generated_iso": "2026-12-10T08:39:52+08:00",
+ "generated_at": 1796865173,
+ "generated_iso": "2026-12-10T09:12:53+08:00",
  "demo": false,
- "count": 143,
+ "count": 142,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "fuxup",
-   "days": 7,
-   "lifetime": false,
-   "start": 1796259094,
-   "end": 1796863894,
-   "start_iso": "2026-12-03T08:51:34+08:00",
-   "end_iso": "2026-12-10T08:51:34+08:00",
-   "reason": "2-9",
-   "title": "[公告] fuxup 2-9 每日五篇",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796259094.A.106.html",
-   "aid": "M.1796259094.A.106",
-   "source": "llm"
-  },
   {
    "user": "carterdunk",
    "days": 14,
@@ -2012,6 +1998,16 @@
  ],
  "released": [
   {
+   "user": "fuxup",
+   "days": 7,
+   "released_at": 1796863894,
+   "released_iso": "2026-12-10T08:51:34+08:00",
+   "reason": "2-9",
+   "title": "[公告] fuxup 2-9 每日五篇",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796259094.A.106.html",
+   "aid": "M.1796259094.A.106"
+  },
+  {
    "user": "linx210145",
    "days": 28,
    "released_at": 1796828343,
@@ -2150,36 +2146,6 @@
    "title": "[公告] MrTaxes 2-5-d 要幾篇一起發?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795396487.A.00D.html",
    "aid": "M.1795396487.A.00D"
-  },
-  {
-   "user": "a4855858",
-   "days": 7,
-   "released_at": 1796605629,
-   "released_iso": "2026-12-07T09:07:09+08:00",
-   "reason": "2-9",
-   "title": "[公告] a4855858 2-9 可以在水桶裡加油!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000829.A.127.html",
-   "aid": "M.1796000829.A.127"
-  },
-  {
-   "user": "Lpjer",
-   "days": 7,
-   "released_at": 1796605432,
-   "released_iso": "2026-12-07T09:03:52+08:00",
-   "reason": "2-9",
-   "title": "[公告] Lpjer 2-9 可以收心了選舉過了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000632.A.1B9.html",
-   "aid": "M.1796000632.A.1B9"
-  },
-  {
-   "user": "ysl0927",
-   "days": 7,
-   "released_at": 1796605127,
-   "released_iso": "2026-12-07T08:58:47+08:00",
-   "reason": "2-2",
-   "title": "[公告] ysl0927 2-2 這樣要我們看什麼?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000327.A.E2D.html",
-   "aid": "M.1796000327.A.E2D"
   }
  ]
 }
