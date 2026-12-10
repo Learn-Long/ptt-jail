@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796873090,
- "generated_iso": "2026-12-10T11:24:50+08:00",
+ "generated_at": 1796876447,
+ "generated_iso": "2026-12-10T12:20:47+08:00",
  "demo": false,
- "count": 140,
+ "count": 138,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "indexcome",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795663668,
-   "end": 1796873268,
-   "start_iso": "2026-11-26T11:27:48+08:00",
-   "end_iso": "2026-12-10T11:27:48+08:00",
-   "reason": "",
-   "title": "[公告] indexcome 暫行板規 國民黨真的很爛",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663668.A.280.html",
-   "aid": "M.1795663668.A.280",
-   "source": "llm"
-  },
-  {
-   "user": "jimabc",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795663845,
-   "end": 1796873445,
-   "start_iso": "2026-11-26T11:30:45+08:00",
-   "end_iso": "2026-12-10T11:30:45+08:00",
-   "reason": "",
-   "title": "[公告] jimabc 暫行板規 洗圖仔都哪來的?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663845.A.F71.html",
-   "aid": "M.1795663845.A.F71",
-   "source": "llm"
-  },
   {
    "user": "tmac829925",
    "days": 14,
@@ -1969,6 +1941,26 @@
   }
  ],
  "released": [
+  {
+   "user": "jimabc",
+   "days": 14,
+   "released_at": 1796873445,
+   "released_iso": "2026-12-10T11:30:45+08:00",
+   "reason": "",
+   "title": "[公告] jimabc 暫行板規 洗圖仔都哪來的?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663845.A.F71.html",
+   "aid": "M.1795663845.A.F71"
+  },
+  {
+   "user": "indexcome",
+   "days": 14,
+   "released_at": 1796873268,
+   "released_iso": "2026-12-10T11:27:48+08:00",
+   "reason": "",
+   "title": "[公告] indexcome 暫行板規 國民黨真的很爛",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663668.A.280.html",
+   "aid": "M.1795663668.A.280"
+  },
   {
    "user": "likeyousmile",
    "days": 14,
