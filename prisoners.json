@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796908495,
- "generated_iso": "2026-12-10T21:14:55+08:00",
+ "generated_at": 1796910353,
+ "generated_iso": "2026-12-10T21:45:53+08:00",
  "demo": false,
- "count": 139,
+ "count": 138,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "tmac829925",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795700254,
-   "end": 1796909854,
-   "start_iso": "2026-11-26T21:37:34+08:00",
-   "end_iso": "2026-12-10T21:37:34+08:00",
-   "reason": "暫行板規",
-   "title": "[公告] tmac829925 暫行板規 卑鄙源之助",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795700254.A.4E2.html",
-   "aid": "M.1795700254.A.4E2",
-   "source": "llm"
-  },
   {
    "user": "heavenlyken",
    "days": 7,
@@ -1955,6 +1941,16 @@
   }
  ],
  "released": [
+  {
+   "user": "tmac829925",
+   "days": 14,
+   "released_at": 1796909854,
+   "released_iso": "2026-12-10T21:37:34+08:00",
+   "reason": "暫行板規",
+   "title": "[公告] tmac829925 暫行板規 卑鄙源之助",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795700254.A.4E2.html",
+   "aid": "M.1795700254.A.4E2"
+  },
   {
    "user": "jimabc",
    "days": 14,
