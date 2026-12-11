@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796999987,
- "generated_iso": "2026-12-11T22:39:47+08:00",
+ "generated_at": 1797002625,
+ "generated_iso": "2026-12-11T23:23:45+08:00",
  "demo": false,
- "count": 135,
+ "count": 133,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "webster1112",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795791459,
-   "end": 1797001059,
-   "start_iso": "2026-11-27T22:57:39+08:00",
-   "end_iso": "2026-12-11T22:57:39+08:00",
-   "reason": "",
-   "title": "[公告] webster1112 暫行板規 激動了!!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795791459.A.07C.html",
-   "aid": "M.1795791459.A.07C",
-   "source": "llm"
-  },
-  {
-   "user": "sbilor",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795792938,
-   "end": 1797002538,
-   "start_iso": "2026-11-27T23:22:18+08:00",
-   "end_iso": "2026-12-11T23:22:18+08:00",
-   "reason": "1-1",
-   "title": "[公告] sbilor 暫行板規 數學真好",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795792938.A.EAB.html",
-   "aid": "M.1795792938.A.EAB",
-   "source": "llm"
-  },
   {
    "user": "haopig",
    "days": 14,
@@ -1899,6 +1871,26 @@
   }
  ],
  "released": [
+  {
+   "user": "sbilor",
+   "days": 14,
+   "released_at": 1797002538,
+   "released_iso": "2026-12-11T23:22:18+08:00",
+   "reason": "1-1",
+   "title": "[公告] sbilor 暫行板規 數學真好",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795792938.A.EAB.html",
+   "aid": "M.1795792938.A.EAB"
+  },
+  {
+   "user": "webster1112",
+   "days": 14,
+   "released_at": 1797001059,
+   "released_iso": "2026-12-11T22:57:39+08:00",
+   "reason": "",
+   "title": "[公告] webster1112 暫行板規 激動了!!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795791459.A.07C.html",
+   "aid": "M.1795791459.A.07C"
+  },
   {
    "user": "Ken963420",
    "days": 14,
