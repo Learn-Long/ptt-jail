@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796995006,
- "generated_iso": "2026-12-11T21:16:46+08:00",
+ "generated_at": 1796997889,
+ "generated_iso": "2026-12-11T22:04:49+08:00",
  "demo": false,
- "count": 134,
+ "count": 135,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -649,6 +649,20 @@
    "title": "[公告] charles0939 2-9 倒在最後一刻",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157892.A.7BC.html",
    "aid": "M.1795157892.A.7BC",
+   "source": "llm"
+  },
+  {
+   "user": "lovepork",
+   "days": 14,
+   "lifetime": false,
+   "start": 1796997440,
+   "end": 1798207040,
+   "start_iso": "2026-12-11T21:57:20+08:00",
+   "end_iso": "2026-12-25T21:57:20+08:00",
+   "reason": "2-1",
+   "title": "[公告] lovepork 2-1 暴戾之氣啊!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796997440.A.70B.html",
+   "aid": "M.1796997440.A.70B",
    "source": "llm"
   },
   {
