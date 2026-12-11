@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796989539,
- "generated_iso": "2026-12-11T19:45:39+08:00",
+ "generated_at": 1796991881,
+ "generated_iso": "2026-12-11T20:24:41+08:00",
  "demo": false,
- "count": 136,
+ "count": 134,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "GQ38",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795780323,
-   "end": 1796989923,
-   "start_iso": "2026-11-27T19:52:03+08:00",
-   "end_iso": "2026-12-11T19:52:03+08:00",
-   "reason": "",
-   "title": "[公告] GQ38 暫行板規 穩的 穩的 穩的",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780323.A.C1D.html",
-   "aid": "M.1795780323.A.C1D",
-   "source": "llm"
-  },
-  {
-   "user": "Ken963420",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795780542,
-   "end": 1796990142,
-   "start_iso": "2026-11-27T19:55:42+08:00",
-   "end_iso": "2026-12-11T19:55:42+08:00",
-   "reason": "",
-   "title": "[公告] Ken963420 暫行板規 哭了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780542.A.ECA.html",
-   "aid": "M.1795780542.A.ECA",
-   "source": "llm"
-  },
   {
    "user": "webster1112",
    "days": 14,
@@ -1913,6 +1885,26 @@
   }
  ],
  "released": [
+  {
+   "user": "Ken963420",
+   "days": 14,
+   "released_at": 1796990142,
+   "released_iso": "2026-12-11T19:55:42+08:00",
+   "reason": "",
+   "title": "[公告] Ken963420 暫行板規 哭了!!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780542.A.ECA.html",
+   "aid": "M.1795780542.A.ECA"
+  },
+  {
+   "user": "GQ38",
+   "days": 14,
+   "released_at": 1796989923,
+   "released_iso": "2026-12-11T19:52:03+08:00",
+   "reason": "",
+   "title": "[公告] GQ38 暫行板規 穩的 穩的 穩的",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780323.A.C1D.html",
+   "aid": "M.1795780323.A.C1D"
+  },
   {
    "user": "venson",
    "days": 21,
