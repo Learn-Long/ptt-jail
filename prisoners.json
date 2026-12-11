@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797002625,
- "generated_iso": "2026-12-11T23:23:45+08:00",
+ "generated_at": 1797005444,
+ "generated_iso": "2026-12-12T00:10:44+08:00",
  "demo": false,
- "count": 133,
+ "count": 132,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "haopig",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795793169,
-   "end": 1797002769,
-   "start_iso": "2026-11-27T23:26:09+08:00",
-   "end_iso": "2026-12-11T23:26:09+08:00",
-   "reason": "1-1",
-   "title": "[公告] haopig 暫行板規 感謝賜票",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795793169.A.CBD.html",
-   "aid": "M.1795793169.A.CBD",
-   "source": "llm"
-  },
-  {
-   "user": "quiet93",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795794909,
-   "end": 1797004509,
-   "start_iso": "2026-11-27T23:55:09+08:00",
-   "end_iso": "2026-12-11T23:55:09+08:00",
-   "reason": "1-2",
-   "title": "[公告] quiet93 暫行板規 蔣萬安活動辦好辦滿",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795794909.A.9FF.html",
-   "aid": "M.1795794909.A.9FF",
-   "source": "llm"
-  },
   {
    "user": "O300",
    "days": 14,
@@ -1184,6 +1156,20 @@
    "source": "llm"
   },
   {
+   "user": "Blastodern",
+   "days": 90,
+   "lifetime": false,
+   "start": 1797000654,
+   "end": 1804776654,
+   "start_iso": "2026-12-11T22:50:54+08:00",
+   "end_iso": "2027-03-11T22:50:54+08:00",
+   "reason": "4-4",
+   "title": "[公告] Blastodern 4-4",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797000654.A.3CF.html",
+   "aid": "M.1797000654.A.3CF",
+   "source": "llm"
+  },
+  {
    "user": "glo6e",
    "days": 1295,
    "lifetime": false,
@@ -1871,6 +1857,26 @@
   }
  ],
  "released": [
+  {
+   "user": "quiet93",
+   "days": 14,
+   "released_at": 1797004509,
+   "released_iso": "2026-12-11T23:55:09+08:00",
+   "reason": "1-2",
+   "title": "[公告] quiet93 暫行板規 蔣萬安活動辦好辦滿",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795794909.A.9FF.html",
+   "aid": "M.1795794909.A.9FF"
+  },
+  {
+   "user": "haopig",
+   "days": 14,
+   "released_at": 1797002769,
+   "released_iso": "2026-12-11T23:26:09+08:00",
+   "reason": "1-1",
+   "title": "[公告] haopig 暫行板規 感謝賜票",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795793169.A.CBD.html",
+   "aid": "M.1795793169.A.CBD"
+  },
   {
    "user": "sbilor",
    "days": 14,
