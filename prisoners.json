@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796948872,
- "generated_iso": "2026-12-11T08:27:52+08:00",
+ "generated_at": 1796952463,
+ "generated_iso": "2026-12-11T09:27:43+08:00",
  "demo": false,
- "count": 137,
+ "count": 136,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "luciffar",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795741278,
-   "end": 1796950878,
-   "start_iso": "2026-11-27T09:01:18+08:00",
-   "end_iso": "2026-12-11T09:01:18+08:00",
-   "reason": "1-1",
-   "title": "[公告] luciffar 暫行板規 AI智庫有BUG",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795741278.A.DF4.html",
-   "aid": "M.1795741278.A.DF4",
-   "source": "llm"
-  },
   {
    "user": "venson",
    "days": 21,
@@ -1927,6 +1913,16 @@
   }
  ],
  "released": [
+  {
+   "user": "luciffar",
+   "days": 14,
+   "released_at": 1796950878,
+   "released_iso": "2026-12-11T09:01:18+08:00",
+   "reason": "1-1",
+   "title": "[公告] luciffar 暫行板規 AI智庫有BUG",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795741278.A.DF4.html",
+   "aid": "M.1795741278.A.DF4"
+  },
   {
    "user": "ocwandu",
    "days": 14,
