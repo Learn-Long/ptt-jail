@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1796978506,
- "generated_iso": "2026-12-11T16:41:46+08:00",
+ "generated_at": 1796981632,
+ "generated_iso": "2026-12-11T17:33:52+08:00",
  "demo": false,
- "count": 135,
+ "count": 136,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -957,6 +957,20 @@
    "title": "[公告] dct817 4-7",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796299520.A.5E4.html",
    "aid": "M.1796299520.A.5E4",
+   "source": "llm"
+  },
+  {
+   "user": "jack6192002",
+   "days": 35,
+   "lifetime": false,
+   "start": 1796977525,
+   "end": 1800001525,
+   "start_iso": "2026-12-11T16:25:25+08:00",
+   "end_iso": "2027-01-15T16:25:25+08:00",
+   "reason": "3-1,3-2",
+   "title": "[公告] jack6192002 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796977525.A.A9F.html",
+   "aid": "M.1796977525.A.A9F",
    "source": "llm"
   },
   {
