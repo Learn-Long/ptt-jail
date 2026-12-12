@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797084520,
- "generated_iso": "2026-12-12T22:08:40+08:00",
+ "generated_at": 1797087455,
+ "generated_iso": "2026-12-12T22:57:35+08:00",
  "demo": false,
- "count": 129,
+ "count": 130,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -1125,6 +1125,20 @@
    "title": "[公告] Blastodern 4-4",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797000654.A.3CF.html",
    "aid": "M.1797000654.A.3CF",
+   "source": "llm"
+  },
+  {
+   "user": "jeanvanjohn",
+   "days": 90,
+   "lifetime": false,
+   "start": 1797083966,
+   "end": 1804859966,
+   "start_iso": "2026-12-12T21:59:26+08:00",
+   "end_iso": "2027-03-12T21:59:26+08:00",
+   "reason": "4-4",
+   "title": "[公告] jeanvanjohn 4-4",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797083966.A.9AA.html",
+   "aid": "M.1797083966.A.9AA",
    "source": "llm"
   },
   {
