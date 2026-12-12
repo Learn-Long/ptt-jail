@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797079654,
- "generated_iso": "2026-12-12T20:47:34+08:00",
+ "generated_at": 1797082476,
+ "generated_iso": "2026-12-12T21:34:36+08:00",
  "demo": false,
- "count": 131,
+ "count": 129,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "undeadmask",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795871493,
-   "end": 1797081093,
-   "start_iso": "2026-11-28T21:11:33+08:00",
-   "end_iso": "2026-12-12T21:11:33+08:00",
-   "reason": "",
-   "title": "[公告] undeadmask 暫行板規 選完了還洗圖?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795871493.A.81B.html",
-   "aid": "M.1795871493.A.81B",
-   "source": "llm"
-  },
-  {
-   "user": "rodion",
-   "days": 35,
-   "lifetime": false,
-   "start": 1794057607,
-   "end": 1797081607,
-   "start_iso": "2026-11-07T21:20:07+08:00",
-   "end_iso": "2026-12-12T21:20:07+08:00",
-   "reason": "3-1",
-   "title": "[公告] rodion 3-1 小組裁定。",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794057607.A.7C7.html",
-   "aid": "M.1794057607.A.7C7",
-   "source": "llm"
-  },
   {
    "user": "roger844a",
    "days": 14,
@@ -1843,6 +1815,26 @@
   }
  ],
  "released": [
+  {
+   "user": "rodion",
+   "days": 35,
+   "released_at": 1797081607,
+   "released_iso": "2026-12-12T21:20:07+08:00",
+   "reason": "3-1",
+   "title": "[公告] rodion 3-1 小組裁定。",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794057607.A.7C7.html",
+   "aid": "M.1794057607.A.7C7"
+  },
+  {
+   "user": "undeadmask",
+   "days": 14,
+   "released_at": 1797081093,
+   "released_iso": "2026-12-12T21:11:33+08:00",
+   "reason": "",
+   "title": "[公告] undeadmask 暫行板規 選完了還洗圖?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795871493.A.81B.html",
+   "aid": "M.1795871493.A.81B"
+  },
   {
    "user": "gn7722",
    "days": 28,
