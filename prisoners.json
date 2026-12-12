@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797066814,
- "generated_iso": "2026-12-12T17:13:34+08:00",
+ "generated_at": 1797070007,
+ "generated_iso": "2026-12-12T18:06:47+08:00",
  "demo": false,
- "count": 132,
+ "count": 131,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "gn7722",
-   "days": 28,
-   "lifetime": false,
-   "start": 1794648696,
-   "end": 1797067896,
-   "start_iso": "2026-11-14T17:31:36+08:00",
-   "end_iso": "2026-12-12T17:31:36+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] gn7722 2-5-d 哇靠!!開趴門票掉了!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794648696.A.103.html",
-   "aid": "M.1794648696.A.103",
-   "source": "llm"
-  },
   {
    "user": "undeadmask",
    "days": 14,
@@ -1857,6 +1843,16 @@
   }
  ],
  "released": [
+  {
+   "user": "gn7722",
+   "days": 28,
+   "released_at": 1797067896,
+   "released_iso": "2026-12-12T17:31:36+08:00",
+   "reason": "2-5-d",
+   "title": "[公告] gn7722 2-5-d 哇靠!!開趴門票掉了!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794648696.A.103.html",
+   "aid": "M.1794648696.A.103"
+  },
   {
    "user": "O300",
    "days": 14,
