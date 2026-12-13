@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797120037,
- "generated_iso": "2026-12-13T08:00:37+08:00",
+ "generated_at": 1797123151,
+ "generated_iso": "2026-12-13T08:52:31+08:00",
  "demo": false,
  "count": 129,
  "lifers": 5,
@@ -2014,16 +2014,6 @@
    "title": "[公告] carterdunk 2-2 真的鬧到水桶了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795656159.A.4B2.html",
    "aid": "M.1795656159.A.4B2"
-  },
-  {
-   "user": "fuxup",
-   "days": 7,
-   "released_at": 1796863894,
-   "released_iso": "2026-12-10T08:51:34+08:00",
-   "reason": "2-9",
-   "title": "[公告] fuxup 2-9 每日五篇",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796259094.A.106.html",
-   "aid": "M.1796259094.A.106"
   }
  ]
 }
