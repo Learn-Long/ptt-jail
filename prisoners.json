@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797132513,
- "generated_iso": "2026-12-13T11:28:33+08:00",
+ "generated_at": 1797134496,
+ "generated_iso": "2026-12-13T12:01:36+08:00",
  "demo": false,
- "count": 129,
+ "count": 128,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "lcic",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795923011,
-   "end": 1797132611,
-   "start_iso": "2026-11-29T11:30:11+08:00",
-   "end_iso": "2026-12-13T11:30:11+08:00",
-   "reason": "2-9",
-   "title": "[公告] lcic 2-9 好好休息",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923011.A.12C.html",
-   "aid": "M.1795923011.A.12C",
-   "source": "llm"
-  },
   {
    "user": "Vansace",
    "days": 14,
@@ -1816,6 +1802,16 @@
  ],
  "released": [
   {
+   "user": "lcic",
+   "days": 14,
+   "released_at": 1797132611,
+   "released_iso": "2026-12-13T11:30:11+08:00",
+   "reason": "2-9",
+   "title": "[公告] lcic 2-9 好好休息",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923011.A.12C.html",
+   "aid": "M.1795923011.A.12C"
+  },
+  {
    "user": "roger844a",
    "days": 14,
    "released_at": 1797087517,
@@ -1974,16 +1970,6 @@
    "title": "[公告] tmac829925 暫行板規 卑鄙源之助",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795700254.A.4E2.html",
    "aid": "M.1795700254.A.4E2"
-  },
-  {
-   "user": "jimabc",
-   "days": 14,
-   "released_at": 1796873445,
-   "released_iso": "2026-12-10T11:30:45+08:00",
-   "reason": "",
-   "title": "[公告] jimabc 暫行板規 洗圖仔都哪來的?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663845.A.F71.html",
-   "aid": "M.1795663845.A.F71"
   }
  ]
 }
