@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797170674,
- "generated_iso": "2026-12-13T22:04:34+08:00",
+ "generated_at": 1797172894,
+ "generated_iso": "2026-12-13T22:41:34+08:00",
  "demo": false,
- "count": 128,
+ "count": 126,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Vansace",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795961450,
-   "end": 1797171050,
-   "start_iso": "2026-11-29T22:10:50+08:00",
-   "end_iso": "2026-12-13T22:10:50+08:00",
-   "reason": "",
-   "title": "[公告] Vansace 暫行板規 0 0 0 0 0",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961450.A.C00.html",
-   "aid": "M.1795961450.A.C00",
-   "source": "llm"
-  },
-  {
-   "user": "goodday362",
-   "days": 14,
-   "lifetime": false,
-   "start": 1795961807,
-   "end": 1797171407,
-   "start_iso": "2026-11-29T22:16:47+08:00",
-   "end_iso": "2026-12-13T22:16:47+08:00",
-   "reason": "",
-   "title": "[公告] goodday362 暫行板規 沒有22:0差評",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961807.A.BB2.html",
-   "aid": "M.1795961807.A.BB2",
-   "source": "llm"
-  },
   {
    "user": "GY999",
    "days": 56,
@@ -1801,6 +1773,26 @@
   }
  ],
  "released": [
+  {
+   "user": "goodday362",
+   "days": 14,
+   "released_at": 1797171407,
+   "released_iso": "2026-12-13T22:16:47+08:00",
+   "reason": "",
+   "title": "[公告] goodday362 暫行板規 沒有22:0差評",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961807.A.BB2.html",
+   "aid": "M.1795961807.A.BB2"
+  },
+  {
+   "user": "Vansace",
+   "days": 14,
+   "released_at": 1797171050,
+   "released_iso": "2026-12-13T22:10:50+08:00",
+   "reason": "",
+   "title": "[公告] Vansace 暫行板規 0 0 0 0 0",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961450.A.C00.html",
+   "aid": "M.1795961450.A.C00"
+  },
   {
    "user": "lcic",
    "days": 14,
