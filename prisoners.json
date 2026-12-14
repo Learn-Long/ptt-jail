@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797217768,
- "generated_iso": "2026-12-14T11:09:28+08:00",
+ "generated_at": 1797220462,
+ "generated_iso": "2026-12-14T11:54:22+08:00",
  "demo": false,
  "count": 123,
  "lifers": 5,
@@ -1900,16 +1900,6 @@
    "title": "[公告] GQ38 暫行板規 穩的 穩的 穩的",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780323.A.C1D.html",
    "aid": "M.1795780323.A.C1D"
-  },
-  {
-   "user": "venson",
-   "days": 21,
-   "released_at": 1796959171,
-   "released_iso": "2026-12-11T11:19:31+08:00",
-   "reason": "2-5-c",
-   "title": "[公告] venson 2-5-c 下去找連結21天",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795144771.A.52B.html",
-   "aid": "M.1795144771.A.52B"
   }
  ]
 }
