@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797259891,
- "generated_iso": "2026-12-14T22:51:31+08:00",
+ "generated_at": 1797262874,
+ "generated_iso": "2026-12-14T23:41:14+08:00",
  "demo": false,
  "count": 118,
  "lifers": 5,
@@ -1830,36 +1830,6 @@
    "title": "[公告] quiet93 暫行板規 蔣萬安活動辦好辦滿",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795794909.A.9FF.html",
    "aid": "M.1795794909.A.9FF"
-  },
-  {
-   "user": "haopig",
-   "days": 14,
-   "released_at": 1797002769,
-   "released_iso": "2026-12-11T23:26:09+08:00",
-   "reason": "1-1",
-   "title": "[公告] haopig 暫行板規 感謝賜票",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795793169.A.CBD.html",
-   "aid": "M.1795793169.A.CBD"
-  },
-  {
-   "user": "sbilor",
-   "days": 14,
-   "released_at": 1797002538,
-   "released_iso": "2026-12-11T23:22:18+08:00",
-   "reason": "1-1",
-   "title": "[公告] sbilor 暫行板規 數學真好",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795792938.A.EAB.html",
-   "aid": "M.1795792938.A.EAB"
-  },
-  {
-   "user": "webster1112",
-   "days": 14,
-   "released_at": 1797001059,
-   "released_iso": "2026-12-11T22:57:39+08:00",
-   "reason": "",
-   "title": "[公告] webster1112 暫行板規 激動了!!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795791459.A.07C.html",
-   "aid": "M.1795791459.A.07C"
   }
  ]
 }
