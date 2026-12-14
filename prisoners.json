@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797248907,
- "generated_iso": "2026-12-14T19:48:27+08:00",
+ "generated_at": 1797251784,
+ "generated_iso": "2026-12-14T20:36:24+08:00",
  "demo": false,
  "count": 123,
  "lifers": 5,
@@ -1880,26 +1880,6 @@
    "title": "[公告] webster1112 暫行板規 激動了!!!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795791459.A.07C.html",
    "aid": "M.1795791459.A.07C"
-  },
-  {
-   "user": "Ken963420",
-   "days": 14,
-   "released_at": 1796990142,
-   "released_iso": "2026-12-11T19:55:42+08:00",
-   "reason": "",
-   "title": "[公告] Ken963420 暫行板規 哭了!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780542.A.ECA.html",
-   "aid": "M.1795780542.A.ECA"
-  },
-  {
-   "user": "GQ38",
-   "days": 14,
-   "released_at": 1796989923,
-   "released_iso": "2026-12-11T19:52:03+08:00",
-   "reason": "",
-   "title": "[公告] GQ38 暫行板規 穩的 穩的 穩的",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795780323.A.C1D.html",
-   "aid": "M.1795780323.A.C1D"
   }
  ]
 }
