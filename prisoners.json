@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797262874,
- "generated_iso": "2026-12-14T23:41:14+08:00",
+ "generated_at": 1797266073,
+ "generated_iso": "2026-12-15T00:34:33+08:00",
  "demo": false,
  "count": 118,
  "lifers": 5,
@@ -1820,16 +1820,6 @@
    "title": "[公告] O300 暫行板規 我被影響了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795825949.A.C64.html",
    "aid": "M.1795825949.A.C64"
-  },
-  {
-   "user": "quiet93",
-   "days": 14,
-   "released_at": 1797004509,
-   "released_iso": "2026-12-11T23:55:09+08:00",
-   "reason": "1-2",
-   "title": "[公告] quiet93 暫行板規 蔣萬安活動辦好辦滿",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795794909.A.9FF.html",
-   "aid": "M.1795794909.A.9FF"
   }
  ]
 }
