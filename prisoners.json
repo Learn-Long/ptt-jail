@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797351258,
- "generated_iso": "2026-12-16T00:14:18+08:00",
+ "generated_at": 1797354420,
+ "generated_iso": "2026-12-16T01:07:00+08:00",
  "demo": false,
- "count": 117,
+ "count": 116,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "omanorboyo",
-   "days": 14,
-   "lifetime": false,
-   "start": 1796141685,
-   "end": 1797351285,
-   "start_iso": "2026-12-02T00:14:45+08:00",
-   "end_iso": "2026-12-16T00:14:45+08:00",
-   "reason": "2-2",
-   "title": "[公告] omanorboyo 2-2 選完還離不開沈伯洋",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141685.A.085.html",
-   "aid": "M.1796141685.A.085",
-   "source": "llm"
-  },
   {
    "user": "Behind4",
    "days": 90,
@@ -1647,6 +1633,16 @@
   }
  ],
  "released": [
+  {
+   "user": "omanorboyo",
+   "days": 14,
+   "released_at": 1797351285,
+   "released_iso": "2026-12-16T00:14:45+08:00",
+   "reason": "2-2",
+   "title": "[公告] omanorboyo 2-2 選完還離不開沈伯洋",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141685.A.085.html",
+   "aid": "M.1796141685.A.085"
+  },
   {
    "user": "myIDis7",
    "days": 14,
