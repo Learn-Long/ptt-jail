@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797344576,
- "generated_iso": "2026-12-15T22:22:56+08:00",
+ "generated_at": 1797347208,
+ "generated_iso": "2026-12-15T23:06:48+08:00",
  "demo": false,
  "count": 118,
  "lifers": 5,
@@ -1780,16 +1780,6 @@
    "title": "[公告] lcic 2-9 好好休息",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923011.A.12C.html",
    "aid": "M.1795923011.A.12C"
-  },
-  {
-   "user": "roger844a",
-   "days": 14,
-   "released_at": 1797087517,
-   "released_iso": "2026-12-12T22:58:37+08:00",
-   "reason": "2-2",
-   "title": "[公告] roger844a 2-2 X2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795877917.A.07D.html",
-   "aid": "M.1795877917.A.07D"
   }
  ]
 }
