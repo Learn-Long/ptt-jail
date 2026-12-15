@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797340278,
- "generated_iso": "2026-12-15T21:11:18+08:00",
+ "generated_at": 1797344576,
+ "generated_iso": "2026-12-15T22:22:56+08:00",
  "demo": false,
  "count": 118,
  "lifers": 5,
@@ -1790,26 +1790,6 @@
    "title": "[公告] roger844a 2-2 X2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795877917.A.07D.html",
    "aid": "M.1795877917.A.07D"
-  },
-  {
-   "user": "rodion",
-   "days": 35,
-   "released_at": 1797081607,
-   "released_iso": "2026-12-12T21:20:07+08:00",
-   "reason": "3-1",
-   "title": "[公告] rodion 3-1 小組裁定。",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794057607.A.7C7.html",
-   "aid": "M.1794057607.A.7C7"
-  },
-  {
-   "user": "undeadmask",
-   "days": 14,
-   "released_at": 1797081093,
-   "released_iso": "2026-12-12T21:11:33+08:00",
-   "reason": "",
-   "title": "[公告] undeadmask 暫行板規 選完了還洗圖?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795871493.A.81B.html",
-   "aid": "M.1795871493.A.81B"
   }
  ]
 }
