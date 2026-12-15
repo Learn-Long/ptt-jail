@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797349504,
- "generated_iso": "2026-12-15T23:45:04+08:00",
+ "generated_at": 1797351258,
+ "generated_iso": "2026-12-16T00:14:18+08:00",
  "demo": false,
- "count": 118,
+ "count": 117,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "myIDis7",
-   "days": 14,
-   "lifetime": false,
-   "start": 1796141237,
-   "end": 1797350837,
-   "start_iso": "2026-12-02T00:07:17+08:00",
-   "end_iso": "2026-12-16T00:07:17+08:00",
-   "reason": "2-9",
-   "title": "[公告] myIDis7 2-9 選完放個假",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141237.A.CC3.html",
-   "aid": "M.1796141237.A.CC3",
-   "source": "llm"
-  },
   {
    "user": "omanorboyo",
    "days": 14,
@@ -1661,6 +1647,16 @@
   }
  ],
  "released": [
+  {
+   "user": "myIDis7",
+   "days": 14,
+   "released_at": 1797350837,
+   "released_iso": "2026-12-16T00:07:17+08:00",
+   "reason": "2-9",
+   "title": "[公告] myIDis7 2-9 選完放個假",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141237.A.CC3.html",
+   "aid": "M.1796141237.A.CC3"
+  },
   {
    "user": "lookers",
    "days": 28,
