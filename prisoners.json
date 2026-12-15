@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797334944,
- "generated_iso": "2026-12-15T19:42:24+08:00",
+ "generated_at": 1797337763,
+ "generated_iso": "2026-12-15T20:29:23+08:00",
  "demo": false,
- "count": 119,
+ "count": 118,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "lookers",
-   "days": 28,
-   "lifetime": false,
-   "start": 1794918330,
-   "end": 1797337530,
-   "start_iso": "2026-11-17T20:25:30+08:00",
-   "end_iso": "2026-12-15T20:25:30+08:00",
-   "reason": "",
-   "title": "[公告] lookers 暫行板規 2組 完了不能開趴",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918330.A.97E.html",
-   "aid": "M.1794918330.A.97E",
-   "source": "llm"
-  },
   {
    "user": "myIDis7",
    "days": 14,
@@ -1675,6 +1661,16 @@
   }
  ],
  "released": [
+  {
+   "user": "lookers",
+   "days": 28,
+   "released_at": 1797337530,
+   "released_iso": "2026-12-15T20:25:30+08:00",
+   "reason": "",
+   "title": "[公告] lookers 暫行板規 2組 完了不能開趴",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918330.A.97E.html",
+   "aid": "M.1794918330.A.97E"
+  },
   {
    "user": "Usana",
    "days": 7,
