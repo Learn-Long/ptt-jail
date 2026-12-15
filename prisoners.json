@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797294330,
- "generated_iso": "2026-12-15T08:25:30+08:00",
+ "generated_at": 1797297442,
+ "generated_iso": "2026-12-15T09:17:22+08:00",
  "demo": false,
  "count": 118,
  "lifers": 5,
@@ -1810,16 +1810,6 @@
    "title": "[公告] gn7722 2-5-d 哇靠!!開趴門票掉了!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794648696.A.103.html",
    "aid": "M.1794648696.A.103"
-  },
-  {
-   "user": "O300",
-   "days": 14,
-   "released_at": 1797035549,
-   "released_iso": "2026-12-12T08:32:29+08:00",
-   "reason": "1",
-   "title": "[公告] O300 暫行板規 我被影響了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795825949.A.C64.html",
-   "aid": "M.1795825949.A.C64"
   }
  ]
 }
