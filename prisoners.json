@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797433326,
- "generated_iso": "2026-12-16T23:02:06+08:00",
+ "generated_at": 1797436932,
+ "generated_iso": "2026-12-17T00:02:12+08:00",
  "demo": false,
- "count": 114,
+ "count": 116,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -260,6 +260,20 @@
    "source": "llm"
   },
   {
+   "user": "Jaline5566",
+   "days": 7,
+   "lifetime": false,
+   "start": 1797428702,
+   "end": 1798033502,
+   "start_iso": "2026-12-16T21:45:02+08:00",
+   "end_iso": "2026-12-23T21:45:02+08:00",
+   "reason": "2-1",
+   "title": "[公告] Jaline5566 2-1",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428702.A.8FE.html",
+   "aid": "M.1797428702.A.8FE",
+   "source": "llm"
+  },
+  {
    "user": "defu",
    "days": 28,
    "lifetime": false,
@@ -439,6 +453,20 @@
    "title": "[公告] iamstrong706 暫行板規 2組 可以下去等2028了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796004376.A.AFF.html",
    "aid": "M.1796004376.A.AFF",
+   "source": "llm"
+  },
+  {
+   "user": "ssisters",
+   "days": 14,
+   "lifetime": false,
+   "start": 1797428866,
+   "end": 1798638466,
+   "start_iso": "2026-12-16T21:47:46+08:00",
+   "end_iso": "2026-12-30T21:47:46+08:00",
+   "reason": "4-7",
+   "title": "[公告] ssisters 4-7",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428866.A.031.html",
+   "aid": "M.1797428866.A.031",
    "source": "llm"
   },
   {
@@ -1734,16 +1762,6 @@
    "title": "[公告] goodman1985 2-1 2-2 無字天書",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000480.A.1A5.html",
    "aid": "M.1796000480.A.1A5"
-  },
-  {
-   "user": "GY999",
-   "days": 56,
-   "released_at": 1797177141,
-   "released_iso": "2026-12-13T23:52:21+08:00",
-   "reason": "1",
-   "title": "[公告] GY999 暫行板規 4組 被美鳳水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792338741.A.230.html",
-   "aid": "M.1792338741.A.230"
   }
  ]
 }
