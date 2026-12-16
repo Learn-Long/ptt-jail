@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797429304,
- "generated_iso": "2026-12-16T21:55:04+08:00",
+ "generated_at": 1797431675,
+ "generated_iso": "2026-12-16T22:34:35+08:00",
  "demo": false,
- "count": 116,
+ "count": 115,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Akun",
-   "days": 14,
-   "lifetime": false,
-   "start": 1796220587,
-   "end": 1797430187,
-   "start_iso": "2026-12-02T22:09:47+08:00",
-   "end_iso": "2026-12-16T22:09:47+08:00",
-   "reason": "2-1",
-   "title": "[公告] Akun 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796220587.A.D61.html",
-   "aid": "M.1796220587.A.D61",
-   "source": "llm"
-  },
   {
    "user": "teeo",
    "days": 28,
@@ -1634,6 +1620,16 @@
  ],
  "released": [
   {
+   "user": "Akun",
+   "days": 14,
+   "released_at": 1797430187,
+   "released_iso": "2026-12-16T22:09:47+08:00",
+   "reason": "2-1",
+   "title": "[公告] Akun 2-1",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796220587.A.D61.html",
+   "aid": "M.1796220587.A.D61"
+  },
+  {
    "user": "Behind4",
    "days": 90,
    "released_at": 1797410251,
@@ -1752,26 +1748,6 @@
    "title": "[公告] GY999 暫行板規 4組 被美鳳水桶",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792338741.A.230.html",
    "aid": "M.1792338741.A.230"
-  },
-  {
-   "user": "goodday362",
-   "days": 14,
-   "released_at": 1797171407,
-   "released_iso": "2026-12-13T22:16:47+08:00",
-   "reason": "",
-   "title": "[公告] goodday362 暫行板規 沒有22:0差評",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961807.A.BB2.html",
-   "aid": "M.1795961807.A.BB2"
-  },
-  {
-   "user": "Vansace",
-   "days": 14,
-   "released_at": 1797171050,
-   "released_iso": "2026-12-13T22:10:50+08:00",
-   "reason": "",
-   "title": "[公告] Vansace 暫行板規 0 0 0 0 0",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961450.A.C00.html",
-   "aid": "M.1795961450.A.C00"
   }
  ]
 }
