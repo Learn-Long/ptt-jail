@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797389221,
- "generated_iso": "2026-12-16T10:47:01+08:00",
+ "generated_at": 1797392052,
+ "generated_iso": "2026-12-16T11:34:12+08:00",
  "demo": false,
  "count": 116,
  "lifers": 5,
@@ -1762,16 +1762,6 @@
    "title": "[公告] Vansace 暫行板規 0 0 0 0 0",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961450.A.C00.html",
    "aid": "M.1795961450.A.C00"
-  },
-  {
-   "user": "lcic",
-   "days": 14,
-   "released_at": 1797132611,
-   "released_iso": "2026-12-13T11:30:11+08:00",
-   "reason": "2-9",
-   "title": "[公告] lcic 2-9 好好休息",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795923011.A.12C.html",
-   "aid": "M.1795923011.A.12C"
   }
  ]
 }
