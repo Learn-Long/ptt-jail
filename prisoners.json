@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797431675,
- "generated_iso": "2026-12-16T22:34:35+08:00",
+ "generated_at": 1797433326,
+ "generated_iso": "2026-12-16T23:02:06+08:00",
  "demo": false,
- "count": 115,
+ "count": 114,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "teeo",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795012495,
-   "end": 1797431695,
-   "start_iso": "2026-11-18T22:34:55+08:00",
-   "end_iso": "2026-12-16T22:34:55+08:00",
-   "reason": "2-5-e",
-   "title": "[公告] teeo 2-5-e 嗚嗚，門票飛了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795012495.A.106.html",
-   "aid": "M.1795012495.A.106",
-   "source": "llm"
-  },
   {
    "user": "aponla",
    "days": 28,
@@ -1619,6 +1605,16 @@
   }
  ],
  "released": [
+  {
+   "user": "teeo",
+   "days": 28,
+   "released_at": 1797431695,
+   "released_iso": "2026-12-16T22:34:55+08:00",
+   "reason": "2-5-e",
+   "title": "[公告] teeo 2-5-e 嗚嗚，門票飛了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795012495.A.106.html",
+   "aid": "M.1795012495.A.106"
+  },
   {
    "user": "Akun",
    "days": 14,
