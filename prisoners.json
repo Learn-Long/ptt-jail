@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797512650,
- "generated_iso": "2026-12-17T21:04:10+08:00",
+ "generated_at": 1797515332,
+ "generated_iso": "2026-12-17T21:48:52+08:00",
  "demo": false,
- "count": 115,
+ "count": 114,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Supasizeit",
-   "days": 7,
-   "lifetime": false,
-   "start": 1796908078,
-   "end": 1797512878,
-   "start_iso": "2026-12-10T21:07:58+08:00",
-   "end_iso": "2026-12-17T21:07:58+08:00",
-   "reason": "2-2",
-   "title": "[公告] Supasizeit 2-2 字數不夠準只能水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796908078.A.809.html",
-   "aid": "M.1796908078.A.809",
-   "source": "llm"
-  },
   {
    "user": "G4321",
    "days": 14,
@@ -1619,6 +1605,16 @@
   }
  ],
  "released": [
+  {
+   "user": "Supasizeit",
+   "days": 7,
+   "released_at": 1797512878,
+   "released_iso": "2026-12-17T21:07:58+08:00",
+   "reason": "2-2",
+   "title": "[公告] Supasizeit 2-2 字數不夠準只能水桶",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796908078.A.809.html",
+   "aid": "M.1796908078.A.809"
+  },
   {
    "user": "a221877890",
    "days": 35,
