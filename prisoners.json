@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797509949,
- "generated_iso": "2026-12-17T20:19:09+08:00",
+ "generated_at": 1797512650,
+ "generated_iso": "2026-12-17T21:04:10+08:00",
  "demo": false,
- "count": 113,
+ "count": 115,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -260,6 +260,20 @@
    "source": "llm"
   },
   {
+   "user": "wolf125",
+   "days": 7,
+   "lifetime": false,
+   "start": 1797504074,
+   "end": 1798108874,
+   "start_iso": "2026-12-17T18:41:14+08:00",
+   "end_iso": "2026-12-24T18:41:14+08:00",
+   "reason": "2-2",
+   "title": "[公告] wolf125 2-2 水桶也沒人挑戰",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797504074.A.F32.html",
+   "aid": "M.1797504074.A.F32",
+   "source": "llm"
+  },
+  {
    "user": "supercilious",
    "days": 21,
    "lifetime": false,
@@ -509,6 +523,20 @@
    "title": "[公告] lumeat 暫行板規 2組 水桶你也是責任",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795658265.A.CCD.html",
    "aid": "M.1795658265.A.CCD",
+   "source": "llm"
+  },
+  {
+   "user": "jobli",
+   "days": 21,
+   "lifetime": false,
+   "start": 1797507822,
+   "end": 1799322222,
+   "start_iso": "2026-12-17T19:43:42+08:00",
+   "end_iso": "2027-01-07T19:43:42+08:00",
+   "reason": "2-1",
+   "title": "[公告] jobli 2-1 真的好笑 我是說水桶",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797507822.A.0DB.html",
+   "aid": "M.1797507822.A.0DB",
    "source": "llm"
   },
   {
