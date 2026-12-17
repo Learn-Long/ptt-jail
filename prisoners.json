@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797515332,
- "generated_iso": "2026-12-17T21:48:52+08:00",
+ "generated_at": 1797518814,
+ "generated_iso": "2026-12-17T22:46:54+08:00",
  "demo": false,
  "count": 114,
  "lifers": 5,
@@ -1704,56 +1704,6 @@
    "title": "[公告] lookers 暫行板規 2組 完了不能開趴",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794918330.A.97E.html",
    "aid": "M.1794918330.A.97E"
-  },
-  {
-   "user": "Usana",
-   "days": 7,
-   "released_at": 1797258209,
-   "released_iso": "2026-12-14T22:23:29+08:00",
-   "reason": "3-6",
-   "title": "[公告] Usana 3-6",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796653409.A.0B7.html",
-   "aid": "M.1796653409.A.0B7"
-  },
-  {
-   "user": "loser1",
-   "days": 7,
-   "released_at": 1797257936,
-   "released_iso": "2026-12-14T22:18:56+08:00",
-   "reason": "2-1",
-   "title": "[公告] loser1 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796653136.A.A2C.html",
-   "aid": "M.1796653136.A.A2C"
-  },
-  {
-   "user": "ban8566",
-   "days": 28,
-   "released_at": 1797257814,
-   "released_iso": "2026-12-14T22:16:54+08:00",
-   "reason": "1-6",
-   "title": "[公告] vbn45660518 sp17555 ban8566 1-6",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794838614.A.DE9.html",
-   "aid": "M.1794838614.A.DE9"
-  },
-  {
-   "user": "vbn45660518",
-   "days": 28,
-   "released_at": 1797257814,
-   "released_iso": "2026-12-14T22:16:54+08:00",
-   "reason": "1-6",
-   "title": "[公告] vbn45660518 sp17555 ban8566 1-6",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794838614.A.DE9.html",
-   "aid": "M.1794838614.A.DE9"
-  },
-  {
-   "user": "sp17555",
-   "days": 28,
-   "released_at": 1797257814,
-   "released_iso": "2026-12-14T22:16:54+08:00",
-   "reason": "1-6",
-   "title": "[公告] vbn45660518 sp17555 ban8566 1-6",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794838614.A.DE9.html",
-   "aid": "M.1794838614.A.DE9"
   }
  ]
 }
