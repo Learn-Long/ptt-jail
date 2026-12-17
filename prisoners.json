@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797466321,
- "generated_iso": "2026-12-17T08:12:01+08:00",
+ "generated_at": 1797469807,
+ "generated_iso": "2026-12-17T09:10:07+08:00",
  "demo": false,
  "count": 116,
  "lifers": 5,
@@ -1752,16 +1752,6 @@
    "title": "[公告] fim 暫行板規 沈柏洋謝謝你",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796004591.A.6AB.html",
    "aid": "M.1796004591.A.6AB"
-  },
-  {
-   "user": "goodman1985",
-   "days": 14,
-   "released_at": 1797210080,
-   "released_iso": "2026-12-14T09:01:20+08:00",
-   "reason": "2-1 2-2",
-   "title": "[公告] goodman1985 2-1 2-2 無字天書",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796000480.A.1A5.html",
-   "aid": "M.1796000480.A.1A5"
   }
  ]
 }
