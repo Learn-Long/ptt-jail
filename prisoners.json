@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797518814,
- "generated_iso": "2026-12-17T22:46:54+08:00",
+ "generated_at": 1797521276,
+ "generated_iso": "2026-12-17T23:27:56+08:00",
  "demo": false,
- "count": 114,
+ "count": 113,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "G4321",
-   "days": 14,
-   "lifetime": false,
-   "start": 1796310741,
-   "end": 1797520341,
-   "start_iso": "2026-12-03T23:12:21+08:00",
-   "end_iso": "2026-12-17T23:12:21+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] G4321 2-5-d 村長好會告",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796310741.A.BA1.html",
-   "aid": "M.1796310741.A.BA1",
-   "source": "llm"
-  },
   {
    "user": "piggybill",
    "days": 35,
@@ -1605,6 +1591,16 @@
   }
  ],
  "released": [
+  {
+   "user": "G4321",
+   "days": 14,
+   "released_at": 1797520341,
+   "released_iso": "2026-12-17T23:12:21+08:00",
+   "reason": "2-5-d",
+   "title": "[公告] G4321 2-5-d 村長好會告",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796310741.A.BA1.html",
+   "aid": "M.1796310741.A.BA1"
+  },
   {
    "user": "Supasizeit",
    "days": 7,
