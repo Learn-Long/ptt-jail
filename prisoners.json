@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797562915,
- "generated_iso": "2026-12-18T11:01:55+08:00",
+ "generated_at": 1797564786,
+ "generated_iso": "2026-12-18T11:33:06+08:00",
  "demo": false,
- "count": 112,
+ "count": 114,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -243,6 +243,34 @@
    "title": "[公告] supercilious 2-1 2-2 排斥視頻",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311199.A.57C.html",
    "aid": "M.1796311199.A.57C",
+   "source": "llm"
+  },
+  {
+   "user": "My1979",
+   "days": 7,
+   "lifetime": false,
+   "start": 1797562145,
+   "end": 1798166945,
+   "start_iso": "2026-12-18T10:49:05+08:00",
+   "end_iso": "2026-12-25T10:49:05+08:00",
+   "reason": "2-1",
+   "title": "[公告] My1979 2-1 最清楚的就是水桶你",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797562145.A.6A3.html",
+   "aid": "M.1797562145.A.6A3",
+   "source": "llm"
+  },
+  {
+   "user": "smile0215",
+   "days": 7,
+   "lifetime": false,
+   "start": 1797562392,
+   "end": 1798167192,
+   "start_iso": "2026-12-18T10:53:12+08:00",
+   "end_iso": "2026-12-25T10:53:12+08:00",
+   "reason": "2-2",
+   "title": "[公告] smile0215 2-2 水桶也加了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797562392.A.CBF.html",
+   "aid": "M.1797562392.A.CBF",
    "source": "llm"
   },
   {
