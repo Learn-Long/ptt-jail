@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797608943,
- "generated_iso": "2026-12-18T23:49:03+08:00",
+ "generated_at": 1797611276,
+ "generated_iso": "2026-12-19T00:27:56+08:00",
  "demo": false,
  "count": 113,
  "lifers": 5,
@@ -1690,26 +1690,6 @@
    "title": "[公告] Behind4 4-4   嘴砲也該有個限度",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1789634251.A.FE2.html",
    "aid": "M.1789634251.A.FE2"
-  },
-  {
-   "user": "omanorboyo",
-   "days": 14,
-   "released_at": 1797351285,
-   "released_iso": "2026-12-16T00:14:45+08:00",
-   "reason": "2-2",
-   "title": "[公告] omanorboyo 2-2 選完還離不開沈伯洋",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141685.A.085.html",
-   "aid": "M.1796141685.A.085"
-  },
-  {
-   "user": "myIDis7",
-   "days": 14,
-   "released_at": 1797350837,
-   "released_iso": "2026-12-16T00:07:17+08:00",
-   "reason": "2-9",
-   "title": "[公告] myIDis7 2-9 選完放個假",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796141237.A.CC3.html",
-   "aid": "M.1796141237.A.CC3"
   }
  ]
 }
