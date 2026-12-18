@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797550488,
- "generated_iso": "2026-12-18T07:34:48+08:00",
+ "generated_at": 1797553557,
+ "generated_iso": "2026-12-18T08:25:57+08:00",
  "demo": false,
- "count": 113,
+ "count": 112,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "piggybill",
-   "days": 35,
-   "lifetime": false,
-   "start": 1794528173,
-   "end": 1797552173,
-   "start_iso": "2026-11-13T08:02:53+08:00",
-   "end_iso": "2026-12-18T08:02:53+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] piggybill 2-5-d 掰掰!!!選後見!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794528173.A.31E.html",
-   "aid": "M.1794528173.A.31E",
-   "source": "llm"
-  },
   {
    "user": "traintravel",
    "days": 21,
@@ -1591,6 +1577,16 @@
   }
  ],
  "released": [
+  {
+   "user": "piggybill",
+   "days": 35,
+   "released_at": 1797552173,
+   "released_iso": "2026-12-18T08:02:53+08:00",
+   "reason": "2-5-d",
+   "title": "[公告] piggybill 2-5-d 掰掰!!!選後見!!",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794528173.A.31E.html",
+   "aid": "M.1794528173.A.31E"
+  },
   {
    "user": "G4321",
    "days": 14,
