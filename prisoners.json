@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797690694,
- "generated_iso": "2026-12-19T22:31:34+08:00",
+ "generated_at": 1797692681,
+ "generated_iso": "2026-12-19T23:04:41+08:00",
  "demo": false,
  "count": 113,
  "lifers": 5,
@@ -1660,16 +1660,6 @@
    "title": "[公告] aponla 暫行板規 水桶要不要反對",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795058956.A.29B.html",
    "aid": "M.1795058956.A.29B"
-  },
-  {
-   "user": "teeo",
-   "days": 28,
-   "released_at": 1797431695,
-   "released_iso": "2026-12-16T22:34:55+08:00",
-   "reason": "2-5-e",
-   "title": "[公告] teeo 2-5-e 嗚嗚，門票飛了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795012495.A.106.html",
-   "aid": "M.1795012495.A.106"
   }
  ]
 }
