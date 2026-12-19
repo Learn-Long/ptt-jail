@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797668553,
- "generated_iso": "2026-12-19T16:22:33+08:00",
+ "generated_at": 1797670655,
+ "generated_iso": "2026-12-19T16:57:35+08:00",
  "demo": false,
  "count": 113,
  "lifers": 5,
@@ -1680,16 +1680,6 @@
    "title": "[公告] Akun 2-1",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796220587.A.D61.html",
    "aid": "M.1796220587.A.D61"
-  },
-  {
-   "user": "Behind4",
-   "days": 90,
-   "released_at": 1797410251,
-   "released_iso": "2026-12-16T16:37:31+08:00",
-   "reason": "4-4",
-   "title": "[公告] Behind4 4-4   嘴砲也該有個限度",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1789634251.A.FE2.html",
-   "aid": "M.1789634251.A.FE2"
   }
  ]
 }
