@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797687277,
- "generated_iso": "2026-12-19T21:34:37+08:00",
+ "generated_at": 1797690694,
+ "generated_iso": "2026-12-19T22:31:34+08:00",
  "demo": false,
  "count": 113,
  "lifers": 5,
@@ -1670,16 +1670,6 @@
    "title": "[公告] teeo 2-5-e 嗚嗚，門票飛了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795012495.A.106.html",
    "aid": "M.1795012495.A.106"
-  },
-  {
-   "user": "Akun",
-   "days": 14,
-   "released_at": 1797430187,
-   "released_iso": "2026-12-16T22:09:47+08:00",
-   "reason": "2-1",
-   "title": "[公告] Akun 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796220587.A.D61.html",
-   "aid": "M.1796220587.A.D61"
   }
  ]
 }
