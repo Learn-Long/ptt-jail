@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797768971,
- "generated_iso": "2026-12-20T20:16:11+08:00",
+ "generated_at": 1797772582,
+ "generated_iso": "2026-12-20T21:16:22+08:00",
  "demo": false,
  "count": 112,
  "lifers": 5,
@@ -1616,16 +1616,6 @@
    "title": "[公告] G4321 2-5-d 村長好會告",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796310741.A.BA1.html",
    "aid": "M.1796310741.A.BA1"
-  },
-  {
-   "user": "Supasizeit",
-   "days": 7,
-   "released_at": 1797512878,
-   "released_iso": "2026-12-17T21:07:58+08:00",
-   "reason": "2-2",
-   "title": "[公告] Supasizeit 2-2 字數不夠準只能水桶",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796908078.A.809.html",
-   "aid": "M.1796908078.A.809"
   }
  ]
 }
