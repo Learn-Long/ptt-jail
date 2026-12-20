@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797772582,
- "generated_iso": "2026-12-20T21:16:22+08:00",
+ "generated_at": 1797776173,
+ "generated_iso": "2026-12-20T22:16:13+08:00",
  "demo": false,
- "count": 112,
+ "count": 111,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "iLeyaSin365",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795355278,
-   "end": 1797774478,
-   "start_iso": "2026-11-22T21:47:58+08:00",
-   "end_iso": "2026-12-20T21:47:58+08:00",
-   "reason": "2-9",
-   "title": "[公告] iLeyaSin365 2-9 慘，沒地方去了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795355278.A.161.html",
-   "aid": "M.1795355278.A.161",
-   "source": "llm"
-  },
   {
    "user": "show9202",
    "days": 42,
@@ -1577,6 +1563,16 @@
   }
  ],
  "released": [
+  {
+   "user": "iLeyaSin365",
+   "days": 28,
+   "released_at": 1797774478,
+   "released_iso": "2026-12-20T21:47:58+08:00",
+   "reason": "2-9",
+   "title": "[公告] iLeyaSin365 2-9 慘，沒地方去了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795355278.A.161.html",
+   "aid": "M.1795355278.A.161"
+  },
   {
    "user": "Taiwan007",
    "days": 42,
