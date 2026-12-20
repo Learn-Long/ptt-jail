@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797778040,
- "generated_iso": "2026-12-20T22:47:20+08:00",
+ "generated_at": 1797780975,
+ "generated_iso": "2026-12-20T23:36:15+08:00",
  "demo": false,
  "count": 111,
  "lifers": 5,
@@ -1602,16 +1602,6 @@
    "title": "[公告] piggybill 2-5-d 掰掰!!!選後見!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794528173.A.31E.html",
    "aid": "M.1794528173.A.31E"
-  },
-  {
-   "user": "G4321",
-   "days": 14,
-   "released_at": 1797520341,
-   "released_iso": "2026-12-17T23:12:21+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] G4321 2-5-d 村長好會告",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796310741.A.BA1.html",
-   "aid": "M.1796310741.A.BA1"
   }
  ]
 }
