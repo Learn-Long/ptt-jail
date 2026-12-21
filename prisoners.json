@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797812168,
- "generated_iso": "2026-12-21T08:16:08+08:00",
+ "generated_at": 1797815590,
+ "generated_iso": "2026-12-21T09:13:10+08:00",
  "demo": false,
- "count": 111,
+ "count": 110,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "show9202",
-   "days": 42,
-   "lifetime": false,
-   "start": 1794184068,
-   "end": 1797812868,
-   "start_iso": "2026-11-09T08:27:48+08:00",
-   "end_iso": "2026-12-21T08:27:48+08:00",
-   "reason": "",
-   "title": "[公告] show9202 暫行板規 3組 選完再回來洗了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794184068.A.D13.html",
-   "aid": "M.1794184068.A.D13",
-   "source": "llm"
-  },
   {
    "user": "shirman",
    "days": 14,
@@ -1563,6 +1549,16 @@
   }
  ],
  "released": [
+  {
+   "user": "show9202",
+   "days": 42,
+   "released_at": 1797812868,
+   "released_iso": "2026-12-21T08:27:48+08:00",
+   "reason": "",
+   "title": "[公告] show9202 暫行板規 3組 選完再回來洗了",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794184068.A.D13.html",
+   "aid": "M.1794184068.A.D13"
+  },
   {
    "user": "iLeyaSin365",
    "days": 28,
