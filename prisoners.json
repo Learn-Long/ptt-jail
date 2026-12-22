@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797949023,
- "generated_iso": "2026-12-22T22:17:03+08:00",
+ "generated_at": 1797951974,
+ "generated_iso": "2026-12-22T23:06:14+08:00",
  "demo": false,
- "count": 110,
+ "count": 109,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "bart9425",
-   "days": 35,
-   "lifetime": false,
-   "start": 1794927399,
-   "end": 1797951399,
-   "start_iso": "2026-11-17T22:56:39+08:00",
-   "end_iso": "2026-12-22T22:56:39+08:00",
-   "reason": "3-1 3-2",
-   "title": "[公告] bart9425 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794927399.A.CFC.html",
-   "aid": "M.1794927399.A.CFC",
-   "source": "llm"
-  },
   {
    "user": "ga023630",
    "days": 70,
@@ -1549,6 +1535,16 @@
   }
  ],
  "released": [
+  {
+   "user": "bart9425",
+   "days": 35,
+   "released_at": 1797951399,
+   "released_iso": "2026-12-22T22:56:39+08:00",
+   "reason": "3-1 3-2",
+   "title": "[公告] bart9425 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794927399.A.CFC.html",
+   "aid": "M.1794927399.A.CFC"
+  },
   {
    "user": "virginmary",
    "days": 7,
