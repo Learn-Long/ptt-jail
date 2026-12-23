@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1797984831,
- "generated_iso": "2026-12-23T08:13:51+08:00",
+ "generated_at": 1797988194,
+ "generated_iso": "2026-12-23T09:09:54+08:00",
  "demo": false,
- "count": 109,
+ "count": 108,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "ga023630",
-   "days": 70,
-   "lifetime": false,
-   "start": 1791940172,
-   "end": 1797988172,
-   "start_iso": "2026-10-14T09:09:32+08:00",
-   "end_iso": "2026-12-23T09:09:32+08:00",
-   "reason": "3-1 3-2",
-   "title": "[公告] ga023630 多篇 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791940172.A.EA7.html",
-   "aid": "M.1791940172.A.EA7",
-   "source": "llm"
-  },
   {
    "user": "abcd5566",
    "days": 14,
@@ -1535,6 +1521,16 @@
   }
  ],
  "released": [
+  {
+   "user": "ga023630",
+   "days": 70,
+   "released_at": 1797988172,
+   "released_iso": "2026-12-23T09:09:32+08:00",
+   "reason": "3-1 3-2",
+   "title": "[公告] ga023630 多篇 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791940172.A.EA7.html",
+   "aid": "M.1791940172.A.EA7"
+  },
   {
    "user": "bart9425",
    "days": 35,
