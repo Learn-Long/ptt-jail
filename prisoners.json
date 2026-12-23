@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798005045,
- "generated_iso": "2026-12-23T13:50:45+08:00",
+ "generated_at": 1798007873,
+ "generated_iso": "2026-12-23T14:37:53+08:00",
  "demo": false,
- "count": 107,
+ "count": 106,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "kuso2005",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795588021,
-   "end": 1798007221,
-   "start_iso": "2026-11-25T14:27:01+08:00",
-   "end_iso": "2026-12-23T14:27:01+08:00",
-   "reason": "2-1",
-   "title": "[公告] kuso2005 2-1 進進出出不累嗎?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588021.A.765.html",
-   "aid": "M.1795588021.A.765",
-   "source": "llm"
-  },
   {
    "user": "Justlan",
    "days": 7,
@@ -1507,6 +1493,16 @@
   }
  ],
  "released": [
+  {
+   "user": "kuso2005",
+   "days": 28,
+   "released_at": 1798007221,
+   "released_iso": "2026-12-23T14:27:01+08:00",
+   "reason": "2-1",
+   "title": "[公告] kuso2005 2-1 進進出出不累嗎?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588021.A.765.html",
+   "aid": "M.1795588021.A.765"
+  },
   {
    "user": "abcd5566",
    "days": 14,
