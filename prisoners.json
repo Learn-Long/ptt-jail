@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798031671,
- "generated_iso": "2026-12-23T21:14:31+08:00",
+ "generated_at": 1798033927,
+ "generated_iso": "2026-12-23T21:52:07+08:00",
  "demo": false,
  "count": 105,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "Jaline5566",
-   "days": 7,
-   "lifetime": false,
-   "start": 1797428702,
-   "end": 1798033502,
-   "start_iso": "2026-12-16T21:45:02+08:00",
-   "end_iso": "2026-12-23T21:45:02+08:00",
-   "reason": "2-1",
-   "title": "[公告] Jaline5566 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428702.A.8FE.html",
-   "aid": "M.1797428702.A.8FE",
-   "source": "llm"
-  },
   {
    "user": "defu",
    "days": 28,
@@ -257,6 +243,20 @@
    "title": "[公告] gerojeng 2-9 氣成這樣發6篇",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797897554.A.3E1.html",
    "aid": "M.1797897554.A.3E1",
+   "source": "llm"
+  },
+  {
+   "user": "gn01881106",
+   "days": 7,
+   "lifetime": false,
+   "start": 1798027575,
+   "end": 1798632375,
+   "start_iso": "2026-12-23T20:06:15+08:00",
+   "end_iso": "2026-12-30T20:06:15+08:00",
+   "reason": "2-2",
+   "title": "[公告] gn01881106 2-2 數學沒學好?",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798027575.A.7D2.html",
+   "aid": "M.1798027575.A.7D2",
    "source": "llm"
   },
   {
@@ -1480,6 +1480,16 @@
  ],
  "released": [
   {
+   "user": "Jaline5566",
+   "days": 7,
+   "released_at": 1798033502,
+   "released_iso": "2026-12-23T21:45:02+08:00",
+   "reason": "2-1",
+   "title": "[公告] Jaline5566 2-1",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428702.A.8FE.html",
+   "aid": "M.1797428702.A.8FE"
+  },
+  {
    "user": "Justlan",
    "days": 7,
    "released_at": 1798030180,
@@ -1568,16 +1578,6 @@
    "title": "[公告] show9202 暫行板規 3組 選完再回來洗了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794184068.A.D13.html",
    "aid": "M.1794184068.A.D13"
-  },
-  {
-   "user": "iLeyaSin365",
-   "days": 28,
-   "released_at": 1797774478,
-   "released_iso": "2026-12-20T21:47:58+08:00",
-   "reason": "2-9",
-   "title": "[公告] iLeyaSin365 2-9 慘，沒地方去了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795355278.A.161.html",
-   "aid": "M.1795355278.A.161"
   }
  ]
 }
