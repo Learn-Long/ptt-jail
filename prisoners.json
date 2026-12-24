@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798081901,
- "generated_iso": "2026-12-24T11:11:41+08:00",
+ "generated_at": 1798085259,
+ "generated_iso": "2026-12-24T12:07:39+08:00",
  "demo": false,
- "count": 104,
+ "count": 103,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "k1025hung",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795663486,
-   "end": 1798082686,
-   "start_iso": "2026-11-26T11:24:46+08:00",
-   "end_iso": "2026-12-24T11:24:46+08:00",
-   "reason": "",
-   "title": "[公告] k1025hung 暫行板規 洗圖仔88",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663486.A.5B2.html",
-   "aid": "M.1795663486.A.5B2",
-   "source": "llm"
-  },
   {
    "user": "wolf125",
    "days": 7,
@@ -1465,6 +1451,16 @@
   }
  ],
  "released": [
+  {
+   "user": "k1025hung",
+   "days": 28,
+   "released_at": 1798082686,
+   "released_iso": "2026-12-24T11:24:46+08:00",
+   "reason": "",
+   "title": "[公告] k1025hung 暫行板規 洗圖仔88",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663486.A.5B2.html",
+   "aid": "M.1795663486.A.5B2"
+  },
   {
    "user": "defu",
    "days": 28,
