@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798120431,
- "generated_iso": "2026-12-24T21:53:51+08:00",
+ "generated_at": 1798122350,
+ "generated_iso": "2026-12-24T22:25:50+08:00",
  "demo": false,
  "count": 102,
  "lifers": 5,
@@ -1546,16 +1546,6 @@
    "title": "[公告] pigpigcom123 2-5-d  慟!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796083529.A.F50.html",
    "aid": "M.1796083529.A.F50"
-  },
-  {
-   "user": "shirman",
-   "days": 14,
-   "released_at": 1797862450,
-   "released_iso": "2026-12-21T22:14:10+08:00",
-   "reason": "2-1",
-   "title": "[公告] shirman 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796652850.A.5DC.html",
-   "aid": "M.1796652850.A.5DC"
   }
  ]
 }
