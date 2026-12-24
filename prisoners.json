@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798122350,
- "generated_iso": "2026-12-24T22:25:50+08:00",
+ "generated_at": 1798125791,
+ "generated_iso": "2026-12-24T23:23:11+08:00",
  "demo": false,
- "count": 102,
+ "count": 101,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "supercilious",
-   "days": 21,
-   "lifetime": false,
-   "start": 1796311199,
-   "end": 1798125599,
-   "start_iso": "2026-12-03T23:19:59+08:00",
-   "end_iso": "2026-12-24T23:19:59+08:00",
-   "reason": "2-1 2-2",
-   "title": "[公告] supercilious 2-1 2-2 排斥視頻",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311199.A.57C.html",
-   "aid": "M.1796311199.A.57C",
-   "source": "llm"
-  },
   {
    "user": "My1979",
    "days": 7,
@@ -1437,6 +1423,16 @@
   }
  ],
  "released": [
+  {
+   "user": "supercilious",
+   "days": 21,
+   "released_at": 1798125599,
+   "released_iso": "2026-12-24T23:19:59+08:00",
+   "reason": "2-1 2-2",
+   "title": "[公告] supercilious 2-1 2-2 排斥視頻",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311199.A.57C.html",
+   "aid": "M.1796311199.A.57C"
+  },
   {
    "user": "wolf125",
    "days": 7,
