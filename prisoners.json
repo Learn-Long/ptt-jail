@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798072061,
- "generated_iso": "2026-12-24T08:27:41+08:00",
+ "generated_at": 1798074768,
+ "generated_iso": "2026-12-24T09:12:48+08:00",
  "demo": false,
  "count": 104,
  "lifers": 5,
@@ -1564,16 +1564,6 @@
    "title": "[公告] shirman 2-1",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796652850.A.5DC.html",
    "aid": "M.1796652850.A.5DC"
-  },
-  {
-   "user": "show9202",
-   "days": 42,
-   "released_at": 1797812868,
-   "released_iso": "2026-12-21T08:27:48+08:00",
-   "reason": "",
-   "title": "[公告] show9202 暫行板規 3組 選完再回來洗了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794184068.A.D13.html",
-   "aid": "M.1794184068.A.D13"
   }
  ]
 }
