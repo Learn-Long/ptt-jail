@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798181371,
- "generated_iso": "2026-12-25T14:49:31+08:00",
+ "generated_at": 1798183234,
+ "generated_iso": "2026-12-25T15:20:34+08:00",
  "demo": false,
- "count": 99,
+ "count": 98,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "charles0939",
-   "days": 35,
-   "lifetime": false,
-   "start": 1795157892,
-   "end": 1798181892,
-   "start_iso": "2026-11-20T14:58:12+08:00",
-   "end_iso": "2026-12-25T14:58:12+08:00",
-   "reason": "2-9",
-   "title": "[公告] charles0939 2-9 倒在最後一刻",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157892.A.7BC.html",
-   "aid": "M.1795157892.A.7BC",
-   "source": "llm"
-  },
   {
    "user": "lovepork",
    "days": 14,
@@ -1395,6 +1381,16 @@
   }
  ],
  "released": [
+  {
+   "user": "charles0939",
+   "days": 35,
+   "released_at": 1798181892,
+   "released_iso": "2026-12-25T14:58:12+08:00",
+   "reason": "2-9",
+   "title": "[公告] charles0939 2-9 倒在最後一刻",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157892.A.7BC.html",
+   "aid": "M.1795157892.A.7BC"
+  },
   {
    "user": "smile0215",
    "days": 7,
