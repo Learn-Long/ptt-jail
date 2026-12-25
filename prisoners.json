@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798211438,
- "generated_iso": "2026-12-25T23:10:38+08:00",
+ "generated_at": 1798214011,
+ "generated_iso": "2026-12-25T23:53:31+08:00",
  "demo": false,
- "count": 96,
+ "count": 95,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "bring777",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795792631,
-   "end": 1798211831,
-   "start_iso": "2026-11-27T23:17:11+08:00",
-   "end_iso": "2026-12-25T23:17:11+08:00",
-   "reason": "1-1",
-   "title": "[公告] bring777 暫行板規 誰說統一貨幣的？",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795792631.A.810.html",
-   "aid": "M.1795792631.A.810",
-   "source": "llm"
-  },
   {
    "user": "sunyeah",
    "days": 14,
@@ -1353,6 +1339,16 @@
   }
  ],
  "released": [
+  {
+   "user": "bring777",
+   "days": 28,
+   "released_at": 1798211831,
+   "released_iso": "2026-12-25T23:17:11+08:00",
+   "reason": "1-1",
+   "title": "[公告] bring777 暫行板規 誰說統一貨幣的？",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795792631.A.810.html",
+   "aid": "M.1795792631.A.810"
+  },
   {
    "user": "jacky844a",
    "days": 35,
