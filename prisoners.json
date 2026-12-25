@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798208095,
- "generated_iso": "2026-12-25T22:14:55+08:00",
+ "generated_at": 1798211438,
+ "generated_iso": "2026-12-25T23:10:38+08:00",
  "demo": false,
- "count": 97,
+ "count": 96,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "jacky844a",
-   "days": 35,
-   "lifetime": false,
-   "start": 1795184117,
-   "end": 1798208117,
-   "start_iso": "2026-11-20T22:15:17+08:00",
-   "end_iso": "2026-12-25T22:15:17+08:00",
-   "reason": "3-1,3-2",
-   "title": "[公告]jacky844a 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795184117.A.CBB.html",
-   "aid": "M.1795184117.A.CBB",
-   "source": "llm"
-  },
   {
    "user": "bring777",
    "days": 28,
@@ -1368,6 +1354,16 @@
  ],
  "released": [
   {
+   "user": "jacky844a",
+   "days": 35,
+   "released_at": 1798208117,
+   "released_iso": "2026-12-25T22:15:17+08:00",
+   "reason": "3-1,3-2",
+   "title": "[公告]jacky844a 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795184117.A.CBB.html",
+   "aid": "M.1795184117.A.CBB"
+  },
+  {
    "user": "lovepork",
    "days": 14,
    "released_at": 1798207040,
@@ -1496,16 +1492,6 @@
    "title": "[公告] ga023630 多篇 3-1 3-2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1791940172.A.EA7.html",
    "aid": "M.1791940172.A.EA7"
-  },
-  {
-   "user": "bart9425",
-   "days": 35,
-   "released_at": 1797951399,
-   "released_iso": "2026-12-22T22:56:39+08:00",
-   "reason": "3-1 3-2",
-   "title": "[公告] bart9425 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1794927399.A.CFC.html",
-   "aid": "M.1794927399.A.CFC"
   }
  ]
 }
