@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798155103,
- "generated_iso": "2026-12-25T07:31:43+08:00",
+ "generated_at": 1798158216,
+ "generated_iso": "2026-12-25T08:23:36+08:00",
  "demo": false,
  "count": 101,
  "lifers": 5,
@@ -1532,16 +1532,6 @@
    "title": "[公告] virginmary 2-1 搜索!!!!",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797302630.A.9B9.html",
    "aid": "M.1797302630.A.9B9"
-  },
-  {
-   "user": "pigpigcom123",
-   "days": 21,
-   "released_at": 1797897929,
-   "released_iso": "2026-12-22T08:05:29+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] pigpigcom123 2-5-d  慟!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796083529.A.F50.html",
-   "aid": "M.1796083529.A.F50"
   }
  ]
 }
