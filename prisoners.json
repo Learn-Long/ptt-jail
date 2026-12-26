@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798294620,
- "generated_iso": "2026-12-26T22:17:00+08:00",
+ "generated_at": 1798296734,
+ "generated_iso": "2026-12-26T22:52:14+08:00",
  "demo": false,
- "count": 93,
+ "count": 92,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "weli23119",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795876926,
-   "end": 1798296126,
-   "start_iso": "2026-11-28T22:42:06+08:00",
-   "end_iso": "2026-12-26T22:42:06+08:00",
-   "reason": "2-2",
-   "title": "[公告] weli23119 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876926.A.EEC.html",
-   "aid": "M.1795876926.A.EEC",
-   "source": "llm"
-  },
   {
    "user": "danny2451",
    "days": 28,
@@ -1311,6 +1297,16 @@
   }
  ],
  "released": [
+  {
+   "user": "weli23119",
+   "days": 28,
+   "released_at": 1798296126,
+   "released_iso": "2026-12-26T22:42:06+08:00",
+   "reason": "2-2",
+   "title": "[公告] weli23119 2-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876926.A.EEC.html",
+   "aid": "M.1795876926.A.EEC"
+  },
   {
    "user": "jiaweikoo",
    "days": 35,
