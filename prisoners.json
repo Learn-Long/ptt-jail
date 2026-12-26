@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798249525,
- "generated_iso": "2026-12-26T09:45:25+08:00",
+ "generated_at": 1798251857,
+ "generated_iso": "2026-12-26T10:24:17+08:00",
  "demo": false,
  "count": 95,
  "lifers": 5,
@@ -1468,16 +1468,6 @@
    "title": "[公告] kuso2005 2-1 進進出出不累嗎?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588021.A.765.html",
    "aid": "M.1795588021.A.765"
-  },
-  {
-   "user": "abcd5566",
-   "days": 14,
-   "released_at": 1797991006,
-   "released_iso": "2026-12-23T09:56:46+08:00",
-   "reason": "2-9",
-   "title": "[公告] abcd5566 2-9 算術還好嗎?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796781406.A.8ED.html",
-   "aid": "M.1796781406.A.8ED"
   }
  ]
 }
