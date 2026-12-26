@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798292230,
- "generated_iso": "2026-12-26T21:37:10+08:00",
+ "generated_at": 1798294620,
+ "generated_iso": "2026-12-26T22:17:00+08:00",
  "demo": false,
  "count": 93,
  "lifers": 5,
@@ -1430,16 +1430,6 @@
    "title": "[公告] defu 暫行版規 X2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795618423.A.1AF.html",
    "aid": "M.1795618423.A.1AF"
-  },
-  {
-   "user": "Jaline5566",
-   "days": 7,
-   "released_at": 1798033502,
-   "released_iso": "2026-12-23T21:45:02+08:00",
-   "reason": "2-1",
-   "title": "[公告] Jaline5566 2-1",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428702.A.8FE.html",
-   "aid": "M.1797428702.A.8FE"
   }
  ]
 }
