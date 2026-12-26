@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798296734,
- "generated_iso": "2026-12-26T22:52:14+08:00",
+ "generated_at": 1798300023,
+ "generated_iso": "2026-12-26T23:47:03+08:00",
  "demo": false,
  "count": 92,
  "lifers": 5,
@@ -1416,16 +1416,6 @@
    "title": "[公告] k1025hung 暫行板規 洗圖仔88",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795663486.A.5B2.html",
    "aid": "M.1795663486.A.5B2"
-  },
-  {
-   "user": "defu",
-   "days": 28,
-   "released_at": 1798037623,
-   "released_iso": "2026-12-23T22:53:43+08:00",
-   "reason": "",
-   "title": "[公告] defu 暫行版規 X2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795618423.A.1AF.html",
-   "aid": "M.1795618423.A.1AF"
   }
  ]
 }
