@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798264393,
- "generated_iso": "2026-12-26T13:53:13+08:00",
+ "generated_at": 1798267389,
+ "generated_iso": "2026-12-26T14:43:09+08:00",
  "demo": false,
  "count": 94,
  "lifers": 5,
@@ -1454,16 +1454,6 @@
    "title": "[公告] Justlan 2-5-d 遵守板規很難?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797425380.A.950.html",
    "aid": "M.1797425380.A.950"
-  },
-  {
-   "user": "kuso2005",
-   "days": 28,
-   "released_at": 1798007221,
-   "released_iso": "2026-12-23T14:27:01+08:00",
-   "reason": "2-1",
-   "title": "[公告] kuso2005 2-1 進進出出不累嗎?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795588021.A.765.html",
-   "aid": "M.1795588021.A.765"
   }
  ]
 }
