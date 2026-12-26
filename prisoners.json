@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798288683,
- "generated_iso": "2026-12-26T20:38:03+08:00",
+ "generated_at": 1798292230,
+ "generated_iso": "2026-12-26T21:37:10+08:00",
  "demo": false,
- "count": 94,
+ "count": 93,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "jiaweikoo",
-   "days": 35,
-   "lifetime": false,
-   "start": 1795267875,
-   "end": 1798291875,
-   "start_iso": "2026-11-21T21:31:15+08:00",
-   "end_iso": "2026-12-26T21:31:15+08:00",
-   "reason": "3-1,3-2",
-   "title": "[公告] jiaweikoo 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795267875.A.73B.html",
-   "aid": "M.1795267875.A.73B",
-   "source": "llm"
-  },
   {
    "user": "weli23119",
    "days": 28,
@@ -1326,6 +1312,16 @@
  ],
  "released": [
   {
+   "user": "jiaweikoo",
+   "days": 35,
+   "released_at": 1798291875,
+   "released_iso": "2026-12-26T21:31:15+08:00",
+   "reason": "3-1,3-2",
+   "title": "[公告] jiaweikoo 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795267875.A.73B.html",
+   "aid": "M.1795267875.A.73B"
+  },
+  {
    "user": "sunyeah",
    "days": 14,
    "released_at": 1798256876,
@@ -1444,16 +1440,6 @@
    "title": "[公告] Jaline5566 2-1",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428702.A.8FE.html",
    "aid": "M.1797428702.A.8FE"
-  },
-  {
-   "user": "Justlan",
-   "days": 7,
-   "released_at": 1798030180,
-   "released_iso": "2026-12-23T20:49:40+08:00",
-   "reason": "2-5-d",
-   "title": "[公告] Justlan 2-5-d 遵守板規很難?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797425380.A.950.html",
-   "aid": "M.1797425380.A.950"
   }
  ]
 }
