@@ -1,40 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798378631,
- "generated_iso": "2026-12-27T21:37:11+08:00",
+ "generated_at": 1798381480,
+ "generated_iso": "2026-12-27T22:24:40+08:00",
  "demo": false,
- "count": 92,
+ "count": 90,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "danny2451",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795961101,
-   "end": 1798380301,
-   "start_iso": "2026-11-29T22:05:01+08:00",
-   "end_iso": "2026-12-27T22:05:01+08:00",
-   "reason": "",
-   "title": "[公告] danny2451 暫行板規 無法溝通",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961101.A.557.html",
-   "aid": "M.1795961101.A.557",
-   "source": "llm"
-  },
-  {
-   "user": "jansan",
-   "days": 28,
-   "lifetime": false,
-   "start": 1795961654,
-   "end": 1798380854,
-   "start_iso": "2026-11-29T22:14:14+08:00",
-   "end_iso": "2026-12-27T22:14:14+08:00",
-   "reason": "",
-   "title": "[公告] jansan 暫行板規 洗文開心",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961654.A.ED3.html",
-   "aid": "M.1795961654.A.ED3",
-   "source": "llm"
-  },
   {
    "user": "iamstrong706",
    "days": 28,
@@ -1297,6 +1269,26 @@
   }
  ],
  "released": [
+  {
+   "user": "jansan",
+   "days": 28,
+   "released_at": 1798380854,
+   "released_iso": "2026-12-27T22:14:14+08:00",
+   "reason": "",
+   "title": "[公告] jansan 暫行板規 洗文開心",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961654.A.ED3.html",
+   "aid": "M.1795961654.A.ED3"
+  },
+  {
+   "user": "danny2451",
+   "days": 28,
+   "released_at": 1798380301,
+   "released_iso": "2026-12-27T22:05:01+08:00",
+   "reason": "",
+   "title": "[公告] danny2451 暫行板規 無法溝通",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961101.A.557.html",
+   "aid": "M.1795961101.A.557"
+  },
   {
    "user": "weli23119",
    "days": 28,
