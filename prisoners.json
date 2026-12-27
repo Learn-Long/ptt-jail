@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798366423,
- "generated_iso": "2026-12-27T18:13:43+08:00",
+ "generated_at": 1798369725,
+ "generated_iso": "2026-12-27T19:08:45+08:00",
  "demo": false,
  "count": 92,
  "lifers": 5,
@@ -1396,16 +1396,6 @@
    "title": "[公告] supercilious 2-1 2-2 排斥視頻",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311199.A.57C.html",
    "aid": "M.1796311199.A.57C"
-  },
-  {
-   "user": "wolf125",
-   "days": 7,
-   "released_at": 1798108874,
-   "released_iso": "2026-12-24T18:41:14+08:00",
-   "reason": "2-2",
-   "title": "[公告] wolf125 2-2 水桶也沒人挑戰",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797504074.A.F32.html",
-   "aid": "M.1797504074.A.F32"
   }
  ]
 }
