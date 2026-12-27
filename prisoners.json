@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798384299,
- "generated_iso": "2026-12-27T23:11:39+08:00",
+ "generated_at": 1798387049,
+ "generated_iso": "2026-12-27T23:57:29+08:00",
  "demo": false,
  "count": 90,
  "lifers": 5,
@@ -1378,16 +1378,6 @@
    "title": "[公告] My1979 2-1 最清楚的就是水桶你",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797562145.A.6A3.html",
    "aid": "M.1797562145.A.6A3"
-  },
-  {
-   "user": "supercilious",
-   "days": 21,
-   "released_at": 1798125599,
-   "released_iso": "2026-12-24T23:19:59+08:00",
-   "reason": "2-1 2-2",
-   "title": "[公告] supercilious 2-1 2-2 排斥視頻",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796311199.A.57C.html",
-   "aid": "M.1796311199.A.57C"
   }
  ]
 }
