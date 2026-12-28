@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798424129,
- "generated_iso": "2026-12-28T10:15:29+08:00",
+ "generated_at": 1798426887,
+ "generated_iso": "2026-12-28T11:01:27+08:00",
  "demo": false,
  "count": 89,
  "lifers": 5,
@@ -1354,26 +1354,6 @@
    "title": "[公告] charles0939 2-9 倒在最後一刻",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795157892.A.7BC.html",
    "aid": "M.1795157892.A.7BC"
-  },
-  {
-   "user": "smile0215",
-   "days": 7,
-   "released_at": 1798167192,
-   "released_iso": "2026-12-25T10:53:12+08:00",
-   "reason": "2-2",
-   "title": "[公告] smile0215 2-2 水桶也加了",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797562392.A.CBF.html",
-   "aid": "M.1797562392.A.CBF"
-  },
-  {
-   "user": "My1979",
-   "days": 7,
-   "released_at": 1798166945,
-   "released_iso": "2026-12-25T10:49:05+08:00",
-   "reason": "2-1",
-   "title": "[公告] My1979 2-1 最清楚的就是水桶你",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797562145.A.6A3.html",
-   "aid": "M.1797562145.A.6A3"
   }
  ]
 }
