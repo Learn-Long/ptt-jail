@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798465412,
- "generated_iso": "2026-12-28T21:43:32+08:00",
+ "generated_at": 1798467535,
+ "generated_iso": "2026-12-28T22:18:55+08:00",
  "demo": false,
  "count": 89,
  "lifers": 5,
@@ -1324,26 +1324,6 @@
    "title": "[公告] bring777 暫行板規 誰說統一貨幣的？",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795792631.A.810.html",
    "aid": "M.1795792631.A.810"
-  },
-  {
-   "user": "jacky844a",
-   "days": 35,
-   "released_at": 1798208117,
-   "released_iso": "2026-12-25T22:15:17+08:00",
-   "reason": "3-1,3-2",
-   "title": "[公告]jacky844a 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795184117.A.CBB.html",
-   "aid": "M.1795184117.A.CBB"
-  },
-  {
-   "user": "lovepork",
-   "days": 14,
-   "released_at": 1798207040,
-   "released_iso": "2026-12-25T21:57:20+08:00",
-   "reason": "2-1",
-   "title": "[公告] lovepork 2-1 暴戾之氣啊!!!",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796997440.A.70B.html",
-   "aid": "M.1796997440.A.70B"
   }
  ]
 }
