@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798554454,
- "generated_iso": "2026-12-29T22:27:34+08:00",
+ "generated_at": 1798556825,
+ "generated_iso": "2026-12-29T23:07:05+08:00",
  "demo": false,
  "count": 88,
  "lifers": 5,
@@ -1280,16 +1280,6 @@
    "title": "[公告] danny2451 暫行板規 無法溝通",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961101.A.557.html",
    "aid": "M.1795961101.A.557"
-  },
-  {
-   "user": "weli23119",
-   "days": 28,
-   "released_at": 1798296126,
-   "released_iso": "2026-12-26T22:42:06+08:00",
-   "reason": "2-2",
-   "title": "[公告] weli23119 2-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795876926.A.EEC.html",
-   "aid": "M.1795876926.A.EEC"
   }
  ]
 }
