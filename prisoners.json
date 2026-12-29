@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798499752,
- "generated_iso": "2026-12-29T07:15:52+08:00",
+ "generated_at": 1798502993,
+ "generated_iso": "2026-12-29T08:09:53+08:00",
  "demo": false,
- "count": 89,
+ "count": 88,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
-  {
-   "user": "gerojeng",
-   "days": 7,
-   "lifetime": false,
-   "start": 1797897554,
-   "end": 1798502354,
-   "start_iso": "2026-12-22T07:59:14+08:00",
-   "end_iso": "2026-12-29T07:59:14+08:00",
-   "reason": "2-9",
-   "title": "[公告] gerojeng 2-9 氣成這樣發6篇",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797897554.A.3E1.html",
-   "aid": "M.1797897554.A.3E1",
-   "source": "llm"
-  },
   {
    "user": "gn01881106",
    "days": 7,
@@ -1255,6 +1241,16 @@
   }
  ],
  "released": [
+  {
+   "user": "gerojeng",
+   "days": 7,
+   "released_at": 1798502354,
+   "released_iso": "2026-12-29T07:59:14+08:00",
+   "reason": "2-9",
+   "title": "[公告] gerojeng 2-9 氣成這樣發6篇",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797897554.A.3E1.html",
+   "aid": "M.1797897554.A.3E1"
+  },
   {
    "user": "iamstrong706",
    "days": 28,
