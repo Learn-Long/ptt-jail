@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798514811,
- "generated_iso": "2026-12-29T11:26:51+08:00",
+ "generated_at": 1798517267,
+ "generated_iso": "2026-12-29T12:07:47+08:00",
  "demo": false,
  "count": 88,
  "lifers": 5,
@@ -1300,16 +1300,6 @@
    "title": "[公告] jiaweikoo 3-1 3-2",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795267875.A.73B.html",
    "aid": "M.1795267875.A.73B"
-  },
-  {
-   "user": "sunyeah",
-   "days": 14,
-   "released_at": 1798256876,
-   "released_iso": "2026-12-26T11:47:56+08:00",
-   "reason": "2-9",
-   "title": "[公告] sunyeah 2-9 沒錯，真的天龍人",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797047276.A.361.html",
-   "aid": "M.1797047276.A.361"
   }
  ]
 }
