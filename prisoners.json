@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798639335,
- "generated_iso": "2026-12-30T22:02:15+08:00",
+ "generated_at": 1798642527,
+ "generated_iso": "2026-12-30T22:55:27+08:00",
  "demo": false,
  "count": 86,
  "lifers": 5,
@@ -1252,26 +1252,6 @@
    "title": "[公告] iamstrong706 暫行板規 2組 可以下去等2028了",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796004376.A.AFF.html",
    "aid": "M.1796004376.A.AFF"
-  },
-  {
-   "user": "jansan",
-   "days": 28,
-   "released_at": 1798380854,
-   "released_iso": "2026-12-27T22:14:14+08:00",
-   "reason": "",
-   "title": "[公告] jansan 暫行板規 洗文開心",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961654.A.ED3.html",
-   "aid": "M.1795961654.A.ED3"
-  },
-  {
-   "user": "danny2451",
-   "days": 28,
-   "released_at": 1798380301,
-   "released_iso": "2026-12-27T22:05:01+08:00",
-   "reason": "",
-   "title": "[公告] danny2451 暫行板規 無法溝通",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795961101.A.557.html",
-   "aid": "M.1795961101.A.557"
   }
  ]
 }
