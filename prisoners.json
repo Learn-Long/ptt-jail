@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798709831,
- "generated_iso": "2026-12-31T17:37:11+08:00",
+ "generated_at": 1798711828,
+ "generated_iso": "2026-12-31T18:10:28+08:00",
  "demo": false,
- "count": 86,
+ "count": 92,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -201,6 +201,34 @@
    "title": "[公告] aass5566 2-1 2-4-e 新年快樂",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798694428.A.C2E.html",
    "aid": "M.1798694428.A.C2E",
+   "source": "llm_second"
+  },
+  {
+   "user": "cxas",
+   "days": 14,
+   "lifetime": false,
+   "start": 1798707508,
+   "end": 1799917108,
+   "start_iso": "2026-12-31T16:58:28+08:00",
+   "end_iso": "2027-01-14T16:58:28+08:00",
+   "reason": "4-7",
+   "title": "[公告] cxas 4-7",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798707508.A.0E4.html",
+   "aid": "M.1798707508.A.0E4",
+   "source": "llm_second"
+  },
+  {
+   "user": "guemao",
+   "days": 14,
+   "lifetime": false,
+   "start": 1798707635,
+   "end": 1799917235,
+   "start_iso": "2026-12-31T17:00:35+08:00",
+   "end_iso": "2027-01-14T17:00:35+08:00",
+   "reason": "4-6",
+   "title": "[公告] guemao 4-6",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798707635.A.004.html",
+   "aid": "M.1798707635.A.004",
    "source": "llm_second"
   },
   {
@@ -428,6 +456,34 @@
    "source": "llm"
   },
   {
+   "user": "symeng",
+   "days": 35,
+   "lifetime": false,
+   "start": 1798707729,
+   "end": 1801731729,
+   "start_iso": "2026-12-31T17:02:09+08:00",
+   "end_iso": "2027-02-04T17:02:09+08:00",
+   "reason": "3-1 3-2",
+   "title": "[公告] symeng 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798707729.A.1AD.html",
+   "aid": "M.1798707729.A.1AD",
+   "source": "llm_second"
+  },
+  {
+   "user": "Mazda6680",
+   "days": 35,
+   "lifetime": false,
+   "start": 1798708119,
+   "end": 1801732119,
+   "start_iso": "2026-12-31T17:08:39+08:00",
+   "end_iso": "2027-02-04T17:08:39+08:00",
+   "reason": "3-1 3-2",
+   "title": "[公告] Mazda6680 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798708119.A.04B.html",
+   "aid": "M.1798708119.A.04B",
+   "source": "llm_second"
+  },
+  {
    "user": "IBIZA",
    "days": 144,
    "lifetime": false,
@@ -468,6 +524,34 @@
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796890141.A.1AD.html",
    "aid": "M.1796890141.A.1AD",
    "source": "llm"
+  },
+  {
+   "user": "todao",
+   "days": 56,
+   "lifetime": false,
+   "start": 1798709620,
+   "end": 1803548020,
+   "start_iso": "2026-12-31T17:33:40+08:00",
+   "end_iso": "2027-02-25T17:33:40+08:00",
+   "reason": "1-6",
+   "title": "[公告] todao  teke 1-6",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798709620.A.B58.html",
+   "aid": "M.1798709620.A.B58",
+   "source": "llm_second"
+  },
+  {
+   "user": "teke",
+   "days": 56,
+   "lifetime": false,
+   "start": 1798709620,
+   "end": 1803548020,
+   "start_iso": "2026-12-31T17:33:40+08:00",
+   "end_iso": "2027-02-25T17:33:40+08:00",
+   "reason": "1-6",
+   "title": "[公告] todao  teke 1-6",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798709620.A.B58.html",
+   "aid": "M.1798709620.A.B58",
+   "source": "llm_second"
   },
   {
    "user": "Sky77777777",
