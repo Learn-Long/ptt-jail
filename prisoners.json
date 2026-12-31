@@ -1,9 +1,9 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798693806,
- "generated_iso": "2026-12-31T13:10:06+08:00",
+ "generated_at": 1798696149,
+ "generated_iso": "2026-12-31T13:49:09+08:00",
  "demo": false,
- "count": 85,
+ "count": 86,
  "lifers": 5,
  "review_count": 4,
  "prisoners": [
@@ -188,6 +188,20 @@
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796653545.A.30F.html",
    "aid": "M.1796653545.A.30F",
    "source": "llm"
+  },
+  {
+   "user": "aass5566",
+   "days": 14,
+   "lifetime": false,
+   "start": 1798694428,
+   "end": 1799904028,
+   "start_iso": "2026-12-31T13:20:28+08:00",
+   "end_iso": "2027-01-14T13:20:28+08:00",
+   "reason": "2-1 2-4-e",
+   "title": "[公告] aass5566 2-1 2-4-e 新年快樂",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798694428.A.C2E.html",
+   "aid": "M.1798694428.A.C2E",
+   "source": "llm_second"
   },
   {
    "user": "dct817",
