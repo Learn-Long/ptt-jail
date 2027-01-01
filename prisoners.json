@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798759575,
- "generated_iso": "2027-01-01T07:26:15+08:00",
+ "generated_at": 1798761740,
+ "generated_iso": "2027-01-01T08:02:20+08:00",
  "demo": false,
  "count": 92,
  "lifers": 5,
@@ -1326,16 +1326,6 @@
    "title": "[公告] gn01881106 2-2 數學沒學好?",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798027575.A.7D2.html",
    "aid": "M.1798027575.A.7D2"
-  },
-  {
-   "user": "gerojeng",
-   "days": 7,
-   "released_at": 1798502354,
-   "released_iso": "2026-12-29T07:59:14+08:00",
-   "reason": "2-9",
-   "title": "[公告] gerojeng 2-9 氣成這樣發6篇",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797897554.A.3E1.html",
-   "aid": "M.1797897554.A.3E1"
   }
  ]
 }
