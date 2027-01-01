@@ -1,26 +1,12 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798797621,
- "generated_iso": "2027-01-01T18:00:21+08:00",
+ "generated_at": 1798799957,
+ "generated_iso": "2027-01-01T18:39:17+08:00",
  "demo": false,
- "count": 92,
+ "count": 91,
  "lifers": 5,
  "review_count": 12,
  "prisoners": [
-  {
-   "user": "Metuzi",
-   "days": 70,
-   "lifetime": false,
-   "start": 1792751622,
-   "end": 1798799622,
-   "start_iso": "2026-10-23T18:33:42+08:00",
-   "end_iso": "2027-01-01T18:33:42+08:00",
-   "reason": "3-1",
-   "title": "[公告] Metuzi 3-1 3-2",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792751622.A.8B1.html",
-   "aid": "M.1792751622.A.8B1",
-   "source": "llm"
-  },
   {
    "user": "kaminari22tw",
    "days": 35,
@@ -1297,6 +1283,16 @@
   }
  ],
  "released": [
+  {
+   "user": "Metuzi",
+   "days": 70,
+   "released_at": 1798799622,
+   "released_iso": "2027-01-01T18:33:42+08:00",
+   "reason": "3-1",
+   "title": "[公告] Metuzi 3-1 3-2",
+   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1792751622.A.8B1.html",
+   "aid": "M.1792751622.A.8B1"
+  },
   {
    "user": "beoneg",
    "days": 42,
