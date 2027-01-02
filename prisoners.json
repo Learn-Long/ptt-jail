@@ -1,7 +1,7 @@
 {
  "board": "HatePolitics",
- "generated_at": 1798891226,
- "generated_iso": "2027-01-02T20:00:26+08:00",
+ "generated_at": 1798893443,
+ "generated_iso": "2027-01-02T20:37:23+08:00",
  "demo": false,
  "count": 91,
  "lifers": 5,
@@ -1312,16 +1312,6 @@
    "title": "[公告] ssisters 4-7",
    "url": "https://www.ptt.cc/bbs/HatePolitics/M.1797428866.A.031.html",
    "aid": "M.1797428866.A.031"
-  },
-  {
-   "user": "gn01881106",
-   "days": 7,
-   "released_at": 1798632375,
-   "released_iso": "2026-12-30T20:06:15+08:00",
-   "reason": "2-2",
-   "title": "[公告] gn01881106 2-2 數學沒學好?",
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1798027575.A.7D2.html",
-   "aid": "M.1798027575.A.7D2"
   }
  ]
 }
